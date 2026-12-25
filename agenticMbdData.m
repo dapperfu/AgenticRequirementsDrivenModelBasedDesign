@@ -25,6 +25,7 @@ cals = {
     'cal_pot_override',    'single', 0,             0, 1
     'cal_pot_override_en', 'uint8',  0,             0, 1
     'cal_stall_task',      'uint8',  0,             0, 5
+    'cal_can1_tx_request', 'uint8',  0,             0, 255
     };
 for k = 1:size(cals, 1)
     p = Simulink.Parameter(cast(cals{k, 3}, cals{k, 2}));
@@ -71,6 +72,7 @@ meas = {
     'capture_valid',         'uint8',  2
     'can1_tx_count',         'uint32', 1
     'can1_rx_overflow',      'uint32', 1
+    'can1_tx_oneshot_count', 'uint32', 1
     'wdg_service_count',     'uint32', 1
     'init_done',             'uint8',  1
     };
