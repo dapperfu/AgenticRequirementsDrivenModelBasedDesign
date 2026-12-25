@@ -80,6 +80,6 @@ Follow repo commit rules: save this plan under `plans/` as its own commit before
 - [x] Stage project-root build/ from DevkitBench artifacts, _rtw sources, and pins.csv; set SIL_* env; uv sync the tests suite; confirm vcan and SIL tools
 - [x] Derive test_cases.csv and traceability.csv and copy only those two files into tests/docs/design/
 - [x] Run the full tests/ pytest suite including GUI and benchmarks, then requirement verdicts and the HTML report
-- [ ] Classify each failure as DevkitBench, Path A library, SIL tool, or frozen-suite mismatch
+- [x] Classify each failure as DevkitBench, Path A library, SIL tool, or frozen-suite mismatch
 - [ ] Fix DevkitBench failures, add missing design XCP objects when the library can support them, MATLAB-rebuild, restage, and re-run
 - [ ] Write build/BLOCKERS.md for SIL-tool and Path A library failures with test ids, evidence, and requested changes
