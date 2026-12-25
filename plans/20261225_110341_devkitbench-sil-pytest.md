@@ -81,5 +81,5 @@ Follow repo commit rules: save this plan under `plans/` as its own commit before
 - [x] Derive test_cases.csv and traceability.csv and copy only those two files into tests/docs/design/
 - [x] Run the full tests/ pytest suite including GUI and benchmarks, then requirement verdicts and the HTML report
 - [x] Classify each failure as DevkitBench, Path A library, SIL tool, or frozen-suite mismatch
-- [ ] Fix DevkitBench failures, add missing design XCP objects when the library can support them, MATLAB-rebuild, restage, and re-run
-- [ ] Write build/BLOCKERS.md for SIL-tool and Path A library failures with test ids, evidence, and requested changes
+- [x] Fix DevkitBench failures, add missing design XCP objects when the library can support them, MATLAB-rebuild, restage, and re-run
+- [x] Write build/BLOCKERS.md for SIL-tool and Path A library failures with test ids, evidence, and requested changes
