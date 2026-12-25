@@ -1,0 +1,683 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd"><THE-HEADER>
+    <REQ-IF-HEADER IDENTIFIER="REQ-IF-HEADER-8eba0328-f070-44f1-ae00-b04ce11f8b0d">
+      <CREATION-TIME>2026-12-24T23:39:25.898425-05:00</CREATION-TIME>
+      <REQ-IF-TOOL-ID>strictdoc</REQ-IF-TOOL-ID>
+      <REQ-IF-VERSION>1.0</REQ-IF-VERSION>
+      <SOURCE-TOOL-ID>strictdoc</SOURCE-TOOL-ID>
+      <TITLE>Documentation export by StrictDoc</TITLE>
+    </REQ-IF-HEADER>
+  </THE-HEADER>
+  <CORE-CONTENT><REQ-IF-CONTENT><DATATYPES>
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_SINGLE_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:25Z" MAX-LENGTH="10000" />
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_MULTI_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:25Z" MAX-LENGTH="10000" />
+      </DATATYPES>
+      <SPEC-TYPES><SPECIFICATION-TYPE IDENTIFIER="SDOC_SPECIFICATION_TYPE_SINGLETON" LAST-CHANGE="2026-12-24T23:39:25.898425-05:00" LONG-NAME="SDOC_SPECIFICATION_TYPE_SINGLETON" />
+        <SPEC-OBJECT-TYPE IDENTIFIER="SECTION_4bb240fd740e48179af9f328fa2c48aa" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="SECTION">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_4bb240fd740e48179af9f328fa2c48aa_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_4bb240fd740e48179af9f328fa2c48aa_LEVEL" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_4bb240fd740e48179af9f328fa2c48aa_PREFIX" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="PREFIX">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_4bb240fd740e48179af9f328fa2c48aa_ReqIF.ChapterName" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ChapterName">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="TEXT_0d801710061442ec93d1275f72e354da" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TEXT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_0d801710061442ec93d1275f72e354da_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_0d801710061442ec93d1275f72e354da_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="REQUIREMENT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_LEVEL" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="STATUS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_TAGS" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TAGS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Name">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="RATIONALE">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="NOTES">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        </SPEC-TYPES><SPEC-OBJECTS><SPEC-OBJECT IDENTIFIER="TEXT-8800e4b7-b310-462f-b57d-ca45c476d43e" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="This Interface Requirements Specification defines pin, CAN, UART, XCP, A2L, DBC, and flash interfaces. Pin data come from docs/design/pins.csv and are provisional until schematic verification.\n\nDiese Interface Requirements Specification definiert Pin-, CAN-, UART-, XCP-, A2L-, DBC- und Flash-Schnittstellen. Die Pin-Daten stammen aus docs/design/pins.csv und sind vorlaeufig, bis das Schematic verifiziert ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>TEXT_0d801710061442ec93d1275f72e354da_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>TEXT_0d801710061442ec93d1275f72e354da</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-11812cd2-5933-4115-b105-4219846b0a51" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Connector allocation">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_4bb240fd740e48179af9f328fa2c48aa_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_4bb240fd740e48179af9f328fa2c48aa</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-9bbddfe5-f018-4aa6-ab81-1bd5c661eef3" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS001">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Provisional Rev E J pin map">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The item shall use this provisional connector allocation until each pad, mux selector, direction, ground, and onboard connection is verified against the NXP Rev E schematic and quick start guide: PWM0 J1-05 PD10 FlexPWM0_A0 out 1000 Hz; PWM1 J2-09 PC7 FlexPWM0_A1 out 2000 Hz; PWM2 J1-13 PG3 FlexPWM0_A2 out 3000 Hz; PWM3 J4-14 PG6 FlexPWM0_A3 out 4000 Hz; CAP0 J5-01 PA0 eTimer0_0 in; CAP1 J5-03 PA1 eTimer0_1 in; COMPARE0 J1-10 PA7 eTimer2_3 out 100 Hz; COMPARE1 J1-12 PA8 eTimer2_4 out 200 Hz; TRACE_ADC J6-01 PF4 GPIO out; TRACE_CONTROL J6-02 PF5 GPIO out; TRACE_SLOW J6-03 PF6 GPIO out; TRACE_XCP J6-04 PF7 GPIO out; GPIO_IN0 J1-14 PE7 GPIO in; GPIO_IN1 J4-02 PE0 GPIO in; GPIO_IN2 J4-04 PE6 GPIO in; GPIO_IN3 J4-08 PE2 GPIO in; GPIO_OUT0 J5-02 PD5 GPIO out; GPIO_OUT1 J5-04 PD6 GPIO out; GPIO_OUT2 J5-06 PD7 GPIO out; GPIO_OUT3 J5-08 PD8 GPIO out; ADC_EXT0 J4-01 PB8 ADC0_1 in; ADC_EXT1 J4-03 PB12 ADC0_14 in; UART_TX J3-14 PF14 LIN1_TXD out; UART_RX J3-16 PF15 LIN1_RXD in; CAN0_TX J6-15 PB0 CAN0_TXD out; CAN0_RX J6-13 PB1 CAN0_RXD in; CAN1_TX J5-15 PA14 CAN1_TXD out; CAN1_RX J5-13 PA15 CAN1_RXD in; GND J6-12 GND reference. Onboard POT PE12 / ADC1_AN6 is provisional. RGB and user switch pads shall be confirmed from the schematic. CAN TX/RX are logic signals, not CANH/CANL.\n\nDas Item muss diese vorlaeufige Steckerbelegung verwenden, bis jedes Pad, jeder Mux-Selektor, jede Richtung, Masse und Onboard-Verbindung gegen das NXP-Rev-E-Schematic und die Quick Start Guide verifiziert ist: PWM0 J1-05 PD10 FlexPWM0_A0 out 1000 Hz; PWM1 J2-09 PC7 FlexPWM0_A1 out 2000 Hz; PWM2 J1-13 PG3 FlexPWM0_A2 out 3000 Hz; PWM3 J4-14 PG6 FlexPWM0_A3 out 4000 Hz; CAP0 J5-01 PA0 eTimer0_0 in; CAP1 J5-03 PA1 eTimer0_1 in; COMPARE0 J1-10 PA7 eTimer2_3 out 100 Hz; COMPARE1 J1-12 PA8 eTimer2_4 out 200 Hz; TRACE_ADC J6-01 PF4 GPIO out; TRACE_CONTROL J6-02 PF5 GPIO out; TRACE_SLOW J6-03 PF6 GPIO out; TRACE_XCP J6-04 PF7 GPIO out; GPIO_IN0 J1-14 PE7 GPIO in; GPIO_IN1 J4-02 PE0 GPIO in; GPIO_IN2 J4-04 PE6 GPIO in; GPIO_IN3 J4-08 PE2 GPIO in; GPIO_OUT0 J5-02 PD5 GPIO out; GPIO_OUT1 J5-04 PD6 GPIO out; GPIO_OUT2 J5-06 PD7 GPIO out; GPIO_OUT3 J5-08 PD8 GPIO out; ADC_EXT0 J4-01 PB8 ADC0_1 in; ADC_EXT1 J4-03 PB12 ADC0_14 in; UART_TX J3-14 PF14 LIN1_TXD out; UART_RX J3-16 PF15 LIN1_RXD in; CAN0_TX J6-15 PB0 CAN0_TXD out; CAN0_RX J6-13 PB1 CAN0_RXD in; CAN1_TX J5-15 PA14 CAN1_TXD out; CAN1_RX J5-13 PA15 CAN1_RXD in; GND J6-12 GND reference. Onboard-POT PE12 / ADC1_AN6 ist vorlaeufig. RGB- und Benutzerschalter-Pads muessen aus dem Schematic bestaetigt werden. CAN TX/RX sind Logiksignale, nicht CANH/CANL.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS005 requires verified J routing. The design states the allocation is provisional.\n\nSRS005 fordert verifizierte J-Belegung. Das Design stellt fest, dass die Belegung vorlaeufig ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: pin review in TD003 before wiring tests. Parent: SRS005.\n\nVerifikation: Pin-Review in TD003 vor Verdrahtungstests. Parent: SRS005.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-efb06365-3617-419d-b500-8d1907889fe3" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS002">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Pin verification gate">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Target wiring tests shall not start until IRS001 pins, voltage, direction, and ground are confirmed. Test equipment shall share a common ground and compatible logic thresholds, and shall not drive an output externally.\n\nZiel-Verdrahtungstests duerfen nicht beginnen, bevor die Pins, Spannung, Richtung und Masse aus IRS001 bestaetigt sind. Pruefgeraete muessen eine gemeinsame Masse und kompatible Logikschwellen verwenden und duerfen einen Ausgang nicht extern treiben.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Design sections 4 and 9.\n\nDesign Abschnitte 4 und 9.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: inspection of the pin-review record. Parent: SRS005.\n\nVerifikation: Inspektion des Pin-Review-Protokolls. Parent: SRS005.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-b8cd17bf-07fc-45ac-ae9a-a2ce7062acaa" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="CAN UART and XCP">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_4bb240fd740e48179af9f328fa2c48aa_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_4bb240fd740e48179af9f328fa2c48aa</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-5a2cb025-98a7-41de-a361-eb2ebf4ca948" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS003">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FlexCAN0 XCP transport">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FlexCAN0 shall carry XCP at 500 kbit/s. CRO shall be 0x555. CRM/DTO shall be 0x556. Byte order shall be big-endian. The interface shall use classical CAN with 11-bit identifiers.\n\nFlexCAN0 muss XCP mit 500 kbit/s tragen. CRO muss 0x555 sein. CRM/DTO muss 0x556 sein. Die Byte-Reihenfolge muss Big-Endian sein. Die Schnittstelle muss Classical CAN mit 11-Bit-Identifiern verwenden.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS009 and design section 7.\n\nSRS009 und Design Abschnitt 7.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: host protocol test. Parent: SRS009.\n\nVerifikation: Host-Protokolltest. Parent: SRS009.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-73d621ec-8bf1-4b06-af2b-4aed43cad22d" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS004">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Heartbeat CAN frame">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The heartbeat frame shall use CAN ID 0x100, DLC 1, and a 100 ms period on FlexCAN0.\n\nDer Heartbeat-Frame muss CAN-ID 0x100, DLC 1 und eine Periode von 100 ms auf FlexCAN0 verwenden.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS010.\n\nSRS010.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: CAN capture. Parent: SRS010.\n\nVerifikation: CAN-Aufzeichnung. Parent: SRS010.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-861e16d1-57de-4ae3-9e3b-ea41654fa094" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS005">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FlexCAN1 application interface">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FlexCAN1 shall provide transmit and receive of application frames on CAN1_TX and CAN1_RX using transceivers and a terminated bus.\n\nFlexCAN1 muss Senden und Empfangen von Anwendungsframes auf CAN1_TX und CAN1_RX mit Transceivern und terminiertem Bus bereitstellen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS008.\n\nSRS008.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: CAN1 RX/TX test. Parent: SRS008.\n\nVerifikation: CAN1-RX/TX-Test. Parent: SRS008.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-756d617a-21e1-41be-b196-cd94deedf27a" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS006">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="UART loopback interface">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="LINFlexD UART shall transmit on UART_TX and receive on UART_RX. The UART loopback test shall connect J3-14 to J3-16 with echo disabled.\n\nLINFlexD UART muss auf UART_TX senden und auf UART_RX empfangen. Der UART-Loopback-Test muss J3-14 mit J3-16 verbinden, wobei Echo deaktiviert ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS008 and design section 9.\n\nSRS008 und Design Abschnitt 9.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: known pattern received once. Parent: SRS008.\n\nVerifikation: bekanntes Muster einmal empfangen. Parent: SRS008.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-a3a791e4-8869-4281-86cb-e42a41286a6f" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS007">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP command set">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP shall implement CONNECT, DISCONNECT, status, MTA, upload/download, and DAQ commands consistent with the selected XCP version. Memory access shall be restricted to declared objects. Out-of-range, nonfinite, or partial invalid writes shall be rejected.\n\nXCP muss CONNECT, DISCONNECT, Status, MTA, Upload/Download und DAQ-Befehle entsprechend der gewaehlten XCP-Version implementieren. Speicherzugriff muss auf deklarierte Objekte beschraenkt sein. Schreibzugriffe ausserhalb des Bereichs, nichtendlich oder teilweise ungueltig muessen abgelehnt werden.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Design section 7 and SRS011.\n\nDesign Abschnitt 7 und SRS011.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: host protocol and boundary tests. Parent: SRS011.\n\nVerifikation: Host-Protokoll- und Grenztests. Parent: SRS011.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-142ae41a-74c2-4660-a7e3-7ebe8a7cd2ba" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Calibration measurement and deliverable interfaces">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_4bb240fd740e48179af9f328fa2c48aa_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_4bb240fd740e48179af9f328fa2c48aa</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-d1df2ba8-b5c2-4e63-8eb3-999d94badc53" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS008">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="A2L from linked ELF">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The A2L file shall be generated from final ELF and map symbols with correct byte order, types, and dimensions. Each MEASUREMENT and CHARACTERISTIC address shall match the linked ELF.\n\nDie A2L-Datei muss aus den endgueltigen ELF- und Map-Symbolen mit korrekter Byte-Reihenfolge, Typen und Dimensionen erzeugt werden. Jede MEASUREMENT- und CHARACTERISTIC-Adresse muss zum gelinkten ELF passen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS011 and SRS004.\n\nSRS011 und SRS004.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: A2L versus ELF comparison. Parent: SRS004.\n\nVerifikation: Vergleich A2L gegen ELF. Parent: SRS004.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-4082b9c6-384e-4c9e-bb2b-9ec7d5fa57fd" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS009">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="DBC CAN map">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The DBC file shall describe heartbeat ID 0x100 DLC 1, XCP CRO 0x555, XCP CRM/DTO 0x556, and FlexCAN1 application frames used by the item. DBC identifiers shall match this IRS.\n\nDie DBC-Datei muss Heartbeat-ID 0x100 DLC 1, XCP CRO 0x555, XCP CRM/DTO 0x556 und die vom Item verwendeten FlexCAN1-Anwendungsframes beschreiben. DBC-Identifier muessen dieser IRS entsprechen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS004 requires a DBC deliverable that matches the CAN map.\n\nSRS004 fordert einen DBC-Liefergegenstand, der zur CAN-Abbildung passt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: DBC versus IRS identifier check in TD002 and TD004. Parent: SRS004.\n\nVerifikation: DBC-gegen-IRS-Identifier-Pruefung in TD002 und TD004. Parent: SRS004.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ada7e6e8-0f16-40c0-a3c6-2902f4cbf84d" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS010">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HEX flash image">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The HEX file shall be an Intel HEX image of the linked ELF suitable for OpenSDA programming.\n\nDie HEX-Datei muss ein Intel-HEX-Abbild des gelinkten ELF sein, das fuer die OpenSDA-Programmierung geeignet ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SRS003 and SRS004.\n\nSRS003 und SRS004.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: HEX versus ELF image comparison and flash. Parent: SRS004.\n\nVerifikation: Vergleich HEX gegen ELF-Abbild und Flash. Parent: SRS004.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-3e79390a-402f-4878-8b75-2c2c99770cb5" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS011">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Measurement set">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The XCP measurement set shall include heartbeat uint8, pot_raw uint16, adc_ext uint16[2], gpio_in uint8 bitmask, capture_hz uint32[2], capture_permille uint32[2], algorithm_out float32, slow_ticks slow_max_ticks slow_overruns uint32, can1_rx_count uart_rx_count uint32, and per-task task_response_us, task_max_us, task_deadline_miss, task_jitter_us, task_cpu_utilization, and task_stack_high_water.\n\nDer XCP-Messsatz muss heartbeat uint8, pot_raw uint16, adc_ext uint16[2], gpio_in uint8 Bitmaske, capture_hz uint32[2], capture_permille uint32[2], algorithm_out float32, slow_ticks slow_max_ticks slow_overruns uint32, can1_rx_count uart_rx_count uint32 sowie je Task task_response_us, task_max_us, task_deadline_miss, task_jitter_us, task_cpu_utilization und task_stack_high_water enthalten.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Design section 7 measurements table.\n\nDesign Abschnitt 7 Messtabelle.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: A2L measurement list inspection and XCP read. Parent: SRS011.\n\nVerifikation: Inspektion der A2L-Messliste und XCP-Lesen. Parent: SRS011.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-07fd75ef-db55-41b9-b5bc-a7cce456ff86" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="IRS012">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Calibration set">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The calibration set shall include rgb_mode uint8 default 0 range 0-2; rgb_r rgb_g rgb_b uint8 defaults 32/0/0 range 0-255; pwm uint16[4] defaults 100,250,500,750 range 0-1000 permille; pwm_hz uint32[4] defaults 1000,2000,3000,4000 range 1-20000 Hz; compare_hz uint32[2] defaults 100,200 range 1-20000 Hz; gpio_out uint8 default 0 range 0-15; gain float32 default 1 range 0-10; workload uint32 default 64 range 0-256.\n\nDer Kalibriersatz muss rgb_mode uint8 Standard 0 Bereich 0-2; rgb_r rgb_g rgb_b uint8 Standard 32/0/0 Bereich 0-255; pwm uint16[4] Standard 100,250,500,750 Bereich 0-1000 Promille; pwm_hz uint32[4] Standard 1000,2000,3000,4000 Bereich 1-20000 Hz; compare_hz uint32[2] Standard 100,200 Bereich 1-20000 Hz; gpio_out uint8 Standard 0 Bereich 0-15; gain float32 Standard 1 Bereich 0-10; workload uint32 Standard 64 Bereich 0-256 enthalten.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Design section 7 calibration table.\n\nDesign Abschnitt 7 Kalibriertabelle.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: boundary writes. Parent: SRS011.\n\nVerifikation: Grenzschreibzugriffe. Parent: SRS011.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_b37528431b5c49d9846b2a94a4f1dd3c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        </SPEC-OBJECTS><SPECIFICATIONS><SPECIFICATION IDENTIFIER="SPECIFICATION-79716778-117e-4ceb-ade6-b4506eb6e6a7" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="IRS001 DEVKIT-MPC5744P Interface Requirements">
+          <TYPE>
+            <SPECIFICATION-TYPE-REF>SDOC_SPECIFICATION_TYPE_SINGLETON</SPECIFICATION-TYPE-REF>
+          </TYPE>
+          <CHILDREN>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f96cd225-e8c2-4e46-9280-3560f99ed1d8" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>TEXT-8800e4b7-b310-462f-b57d-ca45c476d43e</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-e57103ef-b950-4c62-9af7-464938c87acd" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-11812cd2-5933-4115-b105-4219846b0a51</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f0ed4e26-a720-46fa-8548-8c5d471e922d" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-9bbddfe5-f018-4aa6-ab81-1bd5c661eef3</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-a64706db-fb37-42a8-a7c5-1e9545101c06" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-efb06365-3617-419d-b500-8d1907889fe3</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-25b9a757-53ec-44a2-996e-e4c33e9c8ecd" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-b8cd17bf-07fc-45ac-ae9a-a2ce7062acaa</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-85fa9531-2917-4963-b795-7090786cc93f" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-5a2cb025-98a7-41de-a361-eb2ebf4ca948</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-0ad14c9e-1a97-4886-be91-c368e5685a32" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-73d621ec-8bf1-4b06-af2b-4aed43cad22d</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-165a0698-87a5-4913-8531-ae5509027d8c" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-861e16d1-57de-4ae3-9e3b-ea41654fa094</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-944bd922-6b8d-4873-b272-e0edbaf74f34" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-756d617a-21e1-41be-b196-cd94deedf27a</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-335edccd-6b23-43d4-abd4-f82be70ce5b1" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-a3a791e4-8869-4281-86cb-e42a41286a6f</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-02fa96be-fe1f-4dbc-9091-4b57aa92c6e6" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-142ae41a-74c2-4660-a7e3-7ebe8a7cd2ba</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-bfc43f6c-247d-46b4-8f42-50fc8f74edf3" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-d1df2ba8-b5c2-4e63-8eb3-999d94badc53</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-0ea28c9f-55cd-4836-8fec-1930ea332153" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-4082b9c6-384e-4c9e-bb2b-9ec7d5fa57fd</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-51a08073-f4be-4b09-ba00-603edda3eea4" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ada7e6e8-0f16-40c0-a3c6-2902f4cbf84d</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-15ff28a5-de26-4497-856b-2331c3eb8512" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-3e79390a-402f-4878-8b75-2c2c99770cb5</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-639e1e53-d980-495e-9394-e75ca15dc619" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-07fd75ef-db55-41b9-b5bc-a7cce456ff86</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+          </CHILDREN>
+        </SPECIFICATION>
+        </SPECIFICATIONS></REQ-IF-CONTENT></CORE-CONTENT></REQ-IF>
