@@ -3,15 +3,15 @@
 #include "dk_xcp.h"
 
 const dk_xcp_limit_t dk_xcp_limits[10] = {
-    { (const void *)&compare_hz, 2U, DK_XCP_T_U32, 1f, 20000f },
-    { (const void *)&gain, 1U, DK_XCP_T_F32, 0f, 10f },
-    { (const void *)&gpio_out, 1U, DK_XCP_T_U8, 0f, 15f },
-    { (const void *)&pwm, 4U, DK_XCP_T_U16, 0f, 1000f },
-    { (const void *)&pwm_hz, 4U, DK_XCP_T_U32, 1f, 20000f },
-    { (const void *)&rgb_b, 1U, DK_XCP_T_U8, 0f, 255f },
-    { (const void *)&rgb_g, 1U, DK_XCP_T_U8, 0f, 255f },
-    { (const void *)&rgb_mode, 1U, DK_XCP_T_U8, 0f, 2f },
-    { (const void *)&rgb_r, 1U, DK_XCP_T_U8, 0f, 255f },
-    { (const void *)&workload, 1U, DK_XCP_T_U32, 0f, 256f },
+    { (const void *)&compare_hz, 2U, DK_XCP_T_U32, 1.000000000e+00f, 2.000000000e+04f },
+    { (const void *)&gain, 1U, DK_XCP_T_F32, 0.000000000e+00f, 1.000000000e+01f },
+    { (const void *)&gpio_out, 1U, DK_XCP_T_U8, 0.000000000e+00f, 1.500000000e+01f },
+    { (const void *)&pwm, 4U, DK_XCP_T_U16, 0.000000000e+00f, 1.000000000e+03f },
+    { (const void *)&pwm_hz, 4U, DK_XCP_T_U32, 1.000000000e+00f, 2.000000000e+04f },
+    { (const void *)&rgb_b, 1U, DK_XCP_T_U8, 0.000000000e+00f, 2.550000000e+02f },
+    { (const void *)&rgb_g, 1U, DK_XCP_T_U8, 0.000000000e+00f, 2.550000000e+02f },
+    { (const void *)&rgb_mode, 1U, DK_XCP_T_U8, 0.000000000e+00f, 2.000000000e+00f },
+    { (const void *)&rgb_r, 1U, DK_XCP_T_U8, 0.000000000e+00f, 2.550000000e+02f },
+    { (const void *)&workload, 1U, DK_XCP_T_U32, 0.000000000e+00f, 2.560000000e+02f },
 };
 const uint16_t dk_xcp_limit_count = 10U;
