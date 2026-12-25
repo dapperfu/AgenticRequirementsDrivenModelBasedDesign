@@ -22,6 +22,9 @@ cals = {
     'gpio_out',   'uint8',  0,                      0, 15
     'gain',       'single', 1,                      0, 10
     'workload',   'uint32', 64,                     0, 256
+    'cal_pot_override',    'single', 0,             0, 1
+    'cal_pot_override_en', 'uint8',  0,             0, 1
+    'cal_stall_task',      'uint8',  0,             0, 5
     };
 for k = 1:size(cals, 1)
     p = Simulink.Parameter(cast(cals{k, 3}, cals{k, 2}));
@@ -33,6 +36,9 @@ for k = 1:size(cals, 1)
 end
 
 % IRS011 measurements (plus reset_cause and rgb_active for SSS012 and SRS016): name, type, width.
+% The rows from pot_norm on are the SIL verification observables of docs/design (SIL-08, SIL-10,
+% SIL-12, SIL-24..31); cal_pot_override* and cal_stall_task above are its stimulus calibrations.
+% Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
 taskCount = 7;   % six model rates and the background (XCP) task
 meas = {
     'heartbeat',             'uint8',  1
@@ -57,6 +63,15 @@ meas = {
     'task_jitter_us',        'uint32', taskCount
     'task_cpu_utilization',  'uint32', taskCount
     'task_stack_high_water', 'uint32', taskCount
+    'pot_norm',              'single', 1
+    'rgb_out',               'uint8',  3
+    'alg_iir_out',           'single', 1
+    'alg_solver_out',        'single', 1
+    'rt_stm_now',            'uint32', 1
+    'capture_valid',         'uint8',  2
+    'can1_tx_count',         'uint32', 1
+    'wdg_service_count',     'uint32', 1
+    'init_done',             'uint8',  1
     };
 for k = 1:size(meas, 1)
     s = Simulink.Signal;
