@@ -270,6 +270,9 @@ add_block([L 'FlexCAN Transmit'], [s '/Can1Tx'], 'module', 'FlexCAN_1', 'id', '7
     'extended', 'Standard (11-bit)', 'dlc', '8 bytes', 'sample_time', '0.02');
 add_line(s, 'Can1Rx/3', 'Can1Logic/1');
 terms(s, {'Can1Rx/1', 'Can1Rx/2', 'Can1Rx/4'});
+% Data output names the DBC receive frame (IRS009).
+% Reference: Req: IRS009, plans/20261225_014957_library-tofix-closeout.md
+nameLine(s, 'Can1Rx', 1, 'Can1RxApp');
 add_line(s, 'Can1Logic/1', 'Can1Tx/1');
 nameLine(s, 'Can1Logic', 1, 'Can1App');
 term(s, 'Can1Tx/1');
