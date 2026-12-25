@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 17:27:29 2026
+ * C source code generated on : Fri Dec 25 17:41:38 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -33,6 +33,7 @@ uint32_T capture_hz[2];                /* '<S7>/CaptureCalc' */
 extern __typeof__(capture_permille) XCP_MEAS(capture_permille, "rate_20ms");
 uint32_T capture_permille[2];          /* '<S7>/CaptureCalc' */
 uint32_T XCP_MEAS(can1_rx_overflow, "rate_20ms");             /* '<S7>/Can1Overflow' */
+uint32_T XCP_MEAS(can1_tx_oneshot_count, "rate_20ms");        /* '<S7>/Can1OneShot' */
 uint32_T XCP_MEAS(can1_rx_count, "rate_20ms");                /* '<S7>/Can1Logic' */
 uint32_T XCP_MEAS(can1_tx_count, "rate_20ms");                /* '<S7>/Can1Logic' */
 uint32_T XCP_MEAS(stm_now, "rate_100ms");                      /* '<S2>/StmEnd' */
@@ -103,6 +104,10 @@ uint16_T pwm[4] = { 100U, 250U, 500U, 750U } ;/* Variable: pwm
                                                * Referenced by: '<S3>/PwmCal'
                                                */
 
+extern __typeof__(cal_can1_tx_request) XCP_CAL(cal_can1_tx_request);
+uint8_T cal_can1_tx_request = 0U;      /* Variable: cal_can1_tx_request
+                                        * Referenced by: '<S7>/Can1OneShot'
+                                        */
 extern __typeof__(cal_pot_override_en) XCP_CAL(cal_pot_override_en);
 uint8_T cal_pot_override_en = 0U;      /* Variable: cal_pot_override_en
                                         * Referenced by:
@@ -865,7 +870,7 @@ void AgenticMBD_step1(void)            /* Sample time: [0.005s, 0.0s] */
   }
 
   /* Outputs for Atomic SubSystem: '<Root>/Rate5ms_Fast' */
-  /* UnitDelay: '<S53>/Output' */
+  /* UnitDelay: '<S55>/Output' */
   rtb_Output = AgenticMBD_DW.Output_DSTATE;
 
   /* MATLAB Function: '<S8>/FastModel' incorporates:
@@ -913,9 +918,9 @@ void AgenticMBD_step1(void)            /* Sample time: [0.005s, 0.0s] */
 
   /* End of MATLAB Function: '<S8>/FastModel' */
 
-  /* Update for UnitDelay: '<S53>/Output' incorporates:
-   *  Constant: '<S55>/FixPt Constant'
-   *  Sum: '<S55>/FixPt Sum1'
+  /* Update for UnitDelay: '<S55>/Output' incorporates:
+   *  Constant: '<S57>/FixPt Constant'
+   *  Sum: '<S57>/FixPt Sum1'
    */
   AgenticMBD_DW.Output_DSTATE++;
 
@@ -1314,6 +1319,7 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
   uint32_T rtb_Output;
   int16_T hz_idx_0;
   uint8_T age;
+  boolean_T send;
 
   /* Update the flag to indicate when data transfers from
    *  Sample time: [0.02s, 0.0s] to Sample time: [1.0s, 0.0s]  */
@@ -1324,7 +1330,7 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
 
   /* Outputs for Atomic SubSystem: '<Root>/Rate20ms_Periph' */
   /* UnitDelay: '<S45>/Output' */
-  rtb_Output = AgenticMBD_DW.Output_DSTATE_e;
+  rtb_Output = AgenticMBD_DW.Output_DSTATE_c;
 
   /* S-Function (sfun_dk5744p_can_receive): '<S7>/Can1Rx' */
   /* DK-0010 FlexCAN Receive */
@@ -1387,6 +1393,43 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
   /* DK-0009 FlexCAN Transmit */
   dk_blk_can_transmit_step((uint8_t)1U, (uint32_t)768U, (uint8_t)0U, (uint8_t)8U,
     (const uint8_t *)&AgenticMBD_B.tx_m[0], (uint8_t *)&AgenticMBD_B.Can1Tx);
+
+  /* MATLAB Function: '<S7>/Can1OneShot' */
+  send = ((cal_can1_tx_request != AgenticMBD_DW.last) && (cal_can1_tx_request !=
+           0));
+  AgenticMBD_DW.last = cal_can1_tx_request;
+  if (send) {
+    qY = AgenticMBD_DW.c_g + 1U;
+    if (AgenticMBD_DW.c_g + 1U < AgenticMBD_DW.c_g) {
+      qY = MAX_uint32_T;
+    }
+
+    AgenticMBD_DW.c_g = qY;
+  }
+
+  for (i = 0; i < 8; i++) {
+    AgenticMBD_B.tx_a[i] = 0U;
+  }
+
+  AgenticMBD_B.tx_a[0] = cal_can1_tx_request;
+  AgenticMBD_B.tx_a[4] = (uint8_T)(AgenticMBD_DW.c_g >> 24);
+  AgenticMBD_B.tx_a[5] = (uint8_T)(AgenticMBD_DW.c_g >> 16 & 255U);
+  AgenticMBD_B.tx_a[6] = (uint8_T)(AgenticMBD_DW.c_g >> 8 & 255U);
+  AgenticMBD_B.tx_a[7] = (uint8_T)(AgenticMBD_DW.c_g & 255U);
+  can1_tx_oneshot_count = AgenticMBD_DW.c_g;
+
+  /* Outputs for Enabled SubSystem: '<S7>/Can1OneShotTx' incorporates:
+   *  EnablePort: '<S48>/Enable'
+   */
+  if (send) {
+    /* S-Function (sfun_dk5744p_can_transmit): '<S48>/Tx' */
+    /* DK-0009 FlexCAN Transmit */
+    dk_blk_can_transmit_step((uint8_t)1U, (uint32_t)770U, (uint8_t)0U, (uint8_t)
+      8U, (const uint8_t *)&AgenticMBD_B.tx_a[0], (uint8_t *)&AgenticMBD_B.Tx);
+  }
+
+  /* End of MATLAB Function: '<S7>/Can1OneShot' */
+  /* End of Outputs for SubSystem: '<S7>/Can1OneShotTx' */
 
   /* S-Function (sfun_dk5744p_etimer_capture): '<S7>/Cap0' */
   /* DK-0016 eTimer Capture */
@@ -1525,10 +1568,10 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
     &AgenticMBD_B.UartTx_o2);
 
   /* Update for UnitDelay: '<S45>/Output' incorporates:
-   *  Constant: '<S51>/FixPt Constant'
-   *  Sum: '<S51>/FixPt Sum1'
+   *  Constant: '<S53>/FixPt Constant'
+   *  Sum: '<S53>/FixPt Sum1'
    */
-  AgenticMBD_DW.Output_DSTATE_e++;
+  AgenticMBD_DW.Output_DSTATE_c++;
 
   /* End of Outputs for SubSystem: '<Root>/Rate20ms_Periph' */
 
@@ -1566,14 +1609,14 @@ void AgenticMBD_step4(void)            /* Sample time: [0.1s, 0.0s] */
   dk_gpio_write(86, 1);
 
   /* MATLAB Function: '<S2>/HeartbeatCounter' */
-  tmp = (uint16_T)((AgenticMBD_DW.c_a - (uint32_T)(((AgenticMBD_DW.c_a + 1) >> 8)
+  tmp = (uint16_T)((AgenticMBD_DW.c_j - (uint32_T)(((AgenticMBD_DW.c_j + 1) >> 8)
     << 8)) + 1U);
   if (tmp > 255) {
     tmp = 255U;
   }
 
-  AgenticMBD_DW.c_a = (uint8_T)tmp;
-  heartbeat = AgenticMBD_DW.c_a;
+  AgenticMBD_DW.c_j = (uint8_T)tmp;
+  heartbeat = AgenticMBD_DW.c_j;
 
   /* End of MATLAB Function: '<S2>/HeartbeatCounter' */
 
@@ -1592,7 +1635,7 @@ void AgenticMBD_step4(void)            /* Sample time: [0.1s, 0.0s] */
     &AgenticMBD_B.HeartbeatTx);
 
   /* UnitDelay: '<S16>/Output' */
-  rtb_Output = AgenticMBD_DW.Output_DSTATE_ib;
+  rtb_Output = AgenticMBD_DW.Output_DSTATE_e;
 
   /* S-Function (sfun_dk5744p_stm_counter): '<S2>/StmStart' */
   /* DK-0008 STM Free-running Counter */
@@ -1720,7 +1763,7 @@ void AgenticMBD_step4(void)            /* Sample time: [0.1s, 0.0s] */
    *  Constant: '<S22>/FixPt Constant'
    *  Sum: '<S22>/FixPt Sum1'
    */
-  AgenticMBD_DW.Output_DSTATE_ib++;
+  AgenticMBD_DW.Output_DSTATE_e++;
 
   /* End of Outputs for SubSystem: '<Root>/Rate100ms_Slow' */
 
@@ -1810,7 +1853,7 @@ void AgenticMBD_step5(void)            /* Sample time: [1.0s, 0.0s] */
   rtb_TmpSignalConversionAtSFunct[2] = AgenticMBD_DW.RtAlive2_Buffer;
   rtb_TmpSignalConversionAtSFunct[3] = AgenticMBD_DW.RtAlive3_Buffer;
   rtb_TmpSignalConversionAtSFunct[4] = AgenticMBD_DW.RtAlive4_Buffer;
-  rtb_TmpSignalConversionAtSFunct[5] = AgenticMBD_DW.Output_DSTATE_h;
+  rtb_TmpSignalConversionAtSFunct[5] = AgenticMBD_DW.Output_DSTATE_k;
 
   /* MATLAB Function: '<S1>/StallInject' */
   if (!AgenticMBD_DW.held_not_empty) {
@@ -1877,15 +1920,15 @@ void AgenticMBD_step5(void)            /* Sample time: [1.0s, 0.0s] */
 
   /* MATLAB Function: '<S1>/WdgCount' */
   if (AgenticMBD_B.kick) {
-    rtb_TmpSignalConversionAtSFun_0 = AgenticMBD_DW.c_p + 1U;
-    if (AgenticMBD_DW.c_p + 1U < AgenticMBD_DW.c_p) {
+    rtb_TmpSignalConversionAtSFun_0 = AgenticMBD_DW.c_e + 1U;
+    if (AgenticMBD_DW.c_e + 1U < AgenticMBD_DW.c_e) {
       rtb_TmpSignalConversionAtSFun_0 = MAX_uint32_T;
     }
 
-    AgenticMBD_DW.c_p = rtb_TmpSignalConversionAtSFun_0;
+    AgenticMBD_DW.c_e = rtb_TmpSignalConversionAtSFun_0;
   }
 
-  wdg_service_count = AgenticMBD_DW.c_p;
+  wdg_service_count = AgenticMBD_DW.c_e;
   init_done = 1U;
 
   /* End of MATLAB Function: '<S1>/WdgCount' */
@@ -1904,7 +1947,7 @@ void AgenticMBD_step5(void)            /* Sample time: [1.0s, 0.0s] */
    *  Constant: '<S14>/FixPt Constant'
    *  Sum: '<S14>/FixPt Sum1'
    */
-  AgenticMBD_DW.Output_DSTATE_h++;
+  AgenticMBD_DW.Output_DSTATE_k++;
 
   /* End of Outputs for SubSystem: '<Root>/Rate1000ms_Diag' */
 }
@@ -1937,6 +1980,7 @@ void AgenticMBD_initialize(void)
   capture_permille[0] = 0U;
   capture_permille[1] = 0U;
   can1_rx_overflow = 0U;
+  can1_tx_oneshot_count = 0U;
   can1_rx_count = 0U;
   can1_tx_count = 0U;
   stm_now = 0U;
@@ -2021,7 +2065,6 @@ void AgenticMBD_initialize(void)
   AgenticMBD_B.RtDuty3 = 0.0F;
 
   /* Start for Atomic SubSystem: '<Root>/Rate1ms_RgbPwm' */
-
   /* Start for S-Function (sfun_dk5744p_rgb_led): '<S5>/LedRed' */
 
   /* DK-0003 Board RGB LED Channel: initialize before the first output (DP-010) */
@@ -2040,7 +2083,6 @@ void AgenticMBD_initialize(void)
   /* End of Start for SubSystem: '<Root>/Rate1ms_RgbPwm' */
 
   /* Start for Atomic SubSystem: '<Root>/Rate1ms_Adc' */
-
   /* Start for S-Function (sfun_dk5744p_potentiometer): '<S4>/Pot' */
 
   /* DK-0005 Board Potentiometer: initialize before the first output (DP-010) */
@@ -2059,7 +2101,6 @@ void AgenticMBD_initialize(void)
   /* End of Start for SubSystem: '<Root>/Rate1ms_Adc' */
 
   /* Start for Atomic SubSystem: '<Root>/Rate1ms_Xcp' */
-
   /* Start for S-Function (sfun_dk5744p_xcp_can): '<S6>/XcpCan' */
 
   /* DK-0027 XCP Server on CAN: initialize before the first output (DP-010) */
@@ -2072,7 +2113,6 @@ void AgenticMBD_initialize(void)
   AgenticMBD_B.RtHeartbeat = 0U;
 
   /* Start for Atomic SubSystem: '<Root>/Rate10ms_Control' */
-
   /* Start for S-Function (sfun_dk5744p_user_switch): '<S3>/Sw1' */
 
   /* DK-0004 Board User Switch: initialize before the first output (DP-010) */
@@ -2150,7 +2190,6 @@ void AgenticMBD_initialize(void)
   /* End of Start for SubSystem: '<Root>/Rate10ms_Control' */
 
   /* Start for Atomic SubSystem: '<Root>/Rate20ms_Periph' */
-
   /* Start for S-Function (sfun_dk5744p_can_receive): '<S7>/Can1Rx' */
 
   /* DK-0010 FlexCAN Receive: initialize before the first output (DP-010) */
@@ -2162,6 +2201,15 @@ void AgenticMBD_initialize(void)
   /* DK-0009 FlexCAN Transmit: initialize before the first output (DP-010) */
   (void)dk_blk_can_transmit_init((uint8_t)1U, (uint32_t)768U, (uint8_t)0U,
     (uint8_t)8U);
+
+  /* Start for Enabled SubSystem: '<S7>/Can1OneShotTx' */
+  /* Start for S-Function (sfun_dk5744p_can_transmit): '<S48>/Tx' */
+
+  /* DK-0009 FlexCAN Transmit: initialize before the first output (DP-010) */
+  (void)dk_blk_can_transmit_init((uint8_t)1U, (uint32_t)770U, (uint8_t)0U,
+    (uint8_t)8U);
+
+  /* End of Start for SubSystem: '<S7>/Can1OneShotTx' */
 
   /* Start for S-Function (sfun_dk5744p_etimer_capture): '<S7>/Cap0' */
 
@@ -2196,7 +2244,6 @@ void AgenticMBD_initialize(void)
   /* End of Start for SubSystem: '<Root>/Rate20ms_Periph' */
 
   /* Start for Atomic SubSystem: '<Root>/Rate100ms_Slow' */
-
   /* Start for S-Function (sfun_dk5744p_can_transmit): '<S2>/HeartbeatTx' */
 
   /* DK-0009 FlexCAN Transmit: initialize before the first output (DP-010) */
@@ -2216,7 +2263,6 @@ void AgenticMBD_initialize(void)
   /* End of Start for SubSystem: '<Root>/Rate100ms_Slow' */
 
   /* Start for Atomic SubSystem: '<Root>/Rate1000ms_Diag' */
-
   /* Start for S-Function (sfun_dk5744p_rt_profile): '<S1>/Prof0' */
 
   /* DK-0032 Runtime Task Profile: initialize before the first output (DP-010) */
@@ -2285,7 +2331,7 @@ void AgenticMBD_initialize(void)
 
     /* SystemInitialize for Atomic SubSystem: '<Root>/Rate1000ms_Diag' */
     /* InitializeConditions for UnitDelay: '<S9>/Output' */
-    AgenticMBD_DW.Output_DSTATE_h = 0U;
+    AgenticMBD_DW.Output_DSTATE_k = 0U;
 
     /* SystemInitialize for MATLAB Function: '<S1>/StallInject' */
     AgenticMBD_DW.held_not_empty = false;
@@ -2301,7 +2347,7 @@ void AgenticMBD_initialize(void)
     /* End of SystemInitialize for MATLAB Function: '<S1>/WatchdogHealth' */
 
     /* SystemInitialize for MATLAB Function: '<S1>/WdgCount' */
-    AgenticMBD_DW.c_p = 0U;
+    AgenticMBD_DW.c_e = 0U;
 
     /* End of SystemInitialize for SubSystem: '<Root>/Rate1000ms_Diag' */
 
@@ -2319,10 +2365,10 @@ void AgenticMBD_initialize(void)
 
     /* SystemInitialize for Atomic SubSystem: '<Root>/Rate100ms_Slow' */
     /* InitializeConditions for UnitDelay: '<S16>/Output' */
-    AgenticMBD_DW.Output_DSTATE_ib = 0U;
+    AgenticMBD_DW.Output_DSTATE_e = 0U;
 
     /* SystemInitialize for MATLAB Function: '<S2>/HeartbeatCounter' */
-    AgenticMBD_DW.c_a = MAX_uint8_T;
+    AgenticMBD_DW.c_j = MAX_uint8_T;
 
     /* SystemInitialize for MATLAB Function: '<S2>/SlowTiming' */
     AgenticMBD_DW.mx = 0U;
@@ -2362,7 +2408,7 @@ void AgenticMBD_initialize(void)
 
     /* SystemInitialize for Atomic SubSystem: '<Root>/Rate20ms_Periph' */
     /* InitializeConditions for UnitDelay: '<S45>/Output' */
-    AgenticMBD_DW.Output_DSTATE_e = 0U;
+    AgenticMBD_DW.Output_DSTATE_c = 0U;
 
     /* SystemInitialize for MATLAB Function: '<S7>/Can1Logic' */
     AgenticMBD_DW.seq_h = 0U;
@@ -2371,6 +2417,10 @@ void AgenticMBD_initialize(void)
 
     /* SystemInitialize for MATLAB Function: '<S7>/Can1Overflow' */
     AgenticMBD_DW.c = 0U;
+
+    /* SystemInitialize for MATLAB Function: '<S7>/Can1OneShot' */
+    AgenticMBD_DW.last = 0U;
+    AgenticMBD_DW.c_g = 0U;
 
     /* SystemInitialize for MATLAB Function: '<S7>/CaptureCalc' */
     AgenticMBD_DW.age[0] = MAX_uint8_T;
@@ -2383,7 +2433,7 @@ void AgenticMBD_initialize(void)
     /* End of SystemInitialize for SubSystem: '<Root>/Rate20ms_Periph' */
 
     /* SystemInitialize for Atomic SubSystem: '<Root>/Rate5ms_Fast' */
-    /* InitializeConditions for UnitDelay: '<S53>/Output' */
+    /* InitializeConditions for UnitDelay: '<S55>/Output' */
     AgenticMBD_DW.Output_DSTATE = 0U;
 
     /* SystemInitialize for MATLAB Function: '<S8>/FastModel' */
