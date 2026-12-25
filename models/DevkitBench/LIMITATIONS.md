@@ -41,3 +41,7 @@ The watchdog timeout stays at the library default 100 ms until SRS017 is confirm
 ## Pin map (IRS001, IRS002)
 
 `reqs/docs/design/pins.csv` is provisional. Board flash, logic analyzer, and wiring tests are out of scope for this Build.
+
+## DBC generation (SRS004, IRS004, IRS009)
+
+Path A `FlexCAN Transmit` takes an 8-byte `uint8` vector. IRS004 requires heartbeat DLC 1. Library `dbcGenerator` counts that 8-byte input against DLC and stops `slbuild`. `DkGenerateDbc` stays off. The application writes `DevkitBench.dbc` with heartbeat `0x100` DLC 1, FlexCAN1 `0x200`/`0x201`, and XCP CRO `0x555` / DTO `0x556`.
