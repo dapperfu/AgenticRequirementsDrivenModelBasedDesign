@@ -2,7 +2,7 @@
 ## Makefile generated for component 'AgenticMBD'. 
 ## 
 ## Makefile     : AgenticMBD.mk
-## Generated on : Fri Dec 25 11:41:22 2026
+## Generated on : Fri Dec 25 17:29:01 2026
 ## Final product: $(RELATIVE_PATH_TO_ANCHOR)/AgenticMBD.elf
 ## Product type : executable
 ## 
@@ -46,7 +46,7 @@ CPP_STANDARD_OPTS         =
 #-----------
 
 DK_LLVM      = /opt/e200-toolchain
-DK_XCP_TOOLS = /projects/xcp-tools-rs/prefix
+DK_XCP_TOOLS = /opt/xcp-tools
 
 TOOLCHAIN_SRCS = 
 TOOLCHAIN_INCS = 
