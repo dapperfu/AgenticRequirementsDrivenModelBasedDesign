@@ -1,0 +1,37 @@
+Recorded: 2026-12-24 23:24 America/New_York
+Host: Linux 7.0.0-44-generic x86_64
+
+MATLAB
+  Release: R2026b Update 3
+  Version: 26.2.0.3476561
+  Root: /opt/MATLAB/R2026b
+  License: DEMO
+
+Simulink
+  Version: 26.2 (R2026b)
+
+Simulink Coder
+  Version: 26.2 (R2026b)
+
+MATLAB Coder
+  Version: 26.2 (R2026b)
+
+LLVM PowerPC e200 EABI
+  Package: powerpc-vle-llvm 24.0.0~git20261223.575de68f5
+  Compiler: /opt/e200-toolchain/bin/powerpc-unknown-eabi-clang
+  clang: 24.0.0git (https://github.com/dapperfu/llvm-powerpc-e200-eabi 575de68f54d88301df21fc3ff27af50a76f5df8b)
+  Target: powerpc-unknown-unknown-eabi
+
+OpenSDA
+  Binary: /opt/e200-toolchain/bin/opensda
+  Installed: 2026-12-24 00:01:46 -0500
+  Commands: flash, verify, erase, reset
+
+XCP / A2L
+  Package: xcp-tools 0.1.0
+  Binary: /opt/xcp-tools/bin/xcp-a2l
+  Installed: 2026-12-24 19:19 -0500
+
+QEMU e200 SIL (not required for this ELF build)
+  Package: powerpc-vle-qemu 11.2.50~git20261223.0489843411
+  Package: qemu-eabivle-sil 0.1.0~git20261224.cc4a206.dirty
