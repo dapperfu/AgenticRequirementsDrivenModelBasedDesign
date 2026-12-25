@@ -304,7 +304,9 @@ s = newRate(m, 'Rate100ms_Slow', 0.1, [860 200]);
 inport(s, 'PotBuf', 1);
 inport(s, 'PotRaw', 2);
 mlFcn(s, 'HeartbeatCounter', ['function hb = f()\npersistent c\nif isempty(c)\n' ...
-    '    c = uint8(255);\nend\nc = c + uint8(1);\nhb = c;'], {}, {'hb', 'uint8'});
+    '    c = uint8(255);\nend\nc = uint8(mod(uint16(c) + uint16(1), uint16(256)));\nhb = c;'], {}, {'hb', 'uint8'});
+% uint8 addition saturates in MATLAB; widen and take mod 256 so 0xFF wraps to 0x00 (SRS010).
+% Reference: Req: SRS010, plans/20261225_094930_sil-test-failure-fixes.md
 % DLC 1 frame: byte 0 is the counter, the Constant pads the block's fixed 8-byte input (IRS004).
 add_block('simulink/Sources/Constant', [s '/HeartbeatPad'], 'Value', 'zeros(7, 1)', ...
     'OutDataTypeStr', 'uint8', 'SampleTime', '0.1');
