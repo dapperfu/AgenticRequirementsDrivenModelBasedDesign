@@ -8,3 +8,6 @@
 [submodule "third-party/simulink_DEVKIT-MPC5744P"]
 	path = third-party/simulink_DEVKIT-MPC5744P
 	url = https://github.com/dapperfu/simulink_DEVKIT-MPC5744P.git
+[submodule "tests"]
+	path = tests
+	url = https://github.com/dapperfu/RequirementsDrivenModelBasedDesign_tests.git
