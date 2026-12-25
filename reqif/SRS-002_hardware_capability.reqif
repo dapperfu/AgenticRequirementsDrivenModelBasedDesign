@@ -1,0 +1,1973 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd"><THE-HEADER>
+    <REQ-IF-HEADER IDENTIFIER="REQ-IF-HEADER-0831b4d7-4204-43c1-a0f9-7cd62b83ac5d">
+      <CREATION-TIME>2026-12-24T23:39:26.213157-05:00</CREATION-TIME>
+      <REQ-IF-TOOL-ID>strictdoc</REQ-IF-TOOL-ID>
+      <REQ-IF-VERSION>1.0</REQ-IF-VERSION>
+      <SOURCE-TOOL-ID>strictdoc</SOURCE-TOOL-ID>
+      <TITLE>Documentation export by StrictDoc</TITLE>
+    </REQ-IF-HEADER>
+  </THE-HEADER>
+  <CORE-CONTENT><REQ-IF-CONTENT><DATATYPES>
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_SINGLE_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:26Z" MAX-LENGTH="10000" />
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_MULTI_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:26Z" MAX-LENGTH="10000" />
+      </DATATYPES>
+      <SPEC-TYPES><SPECIFICATION-TYPE IDENTIFIER="SDOC_SPECIFICATION_TYPE_SINGLETON" LAST-CHANGE="2026-12-24T23:39:26.213157-05:00" LONG-NAME="SDOC_SPECIFICATION_TYPE_SINGLETON" />
+        <SPEC-OBJECT-TYPE IDENTIFIER="SECTION_b5248a7fc200405d9a479ac31ccbbb96" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="SECTION">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_b5248a7fc200405d9a479ac31ccbbb96_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_b5248a7fc200405d9a479ac31ccbbb96_LEVEL" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_b5248a7fc200405d9a479ac31ccbbb96_PREFIX" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="PREFIX">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_b5248a7fc200405d9a479ac31ccbbb96_ReqIF.ChapterName" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ChapterName">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="TEXT_0ad7bd821ddc4b06af52141bac95bc31" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="TEXT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_0ad7bd821ddc4b06af52141bac95bc31_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_0ad7bd821ddc4b06af52141bac95bc31_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="REQUIREMENT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_LEVEL" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="STATUS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="TAGS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.Name">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_RATIONALE" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="RATIONALE">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_NOTES" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="NOTES">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-RELATION-TYPE IDENTIFIER="Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="Parent" />
+        </SPEC-TYPES><SPEC-OBJECTS><SPEC-OBJECT IDENTIFIER="TEXT-f000660f-6f06-44f3-a3ad-3002e85b2ace" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Source: plans/00_DEVKIT-MPC5744P-Dual-Path-v1.2.md, section 2, minimum capability matrix.\nCounts refer to silicon resources in NXP MPC5744P data sheet Table 1. Connector availability requires separate evidence. Each requirement applies equally to Path A and Path B. Requirements tagged ``derived`` were added during formalization.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>TEXT_0ad7bd821ddc4b06af52141bac95bc31_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>TEXT_0ad7bd821ddc4b06af52141bac95bc31</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-4b2106eb-6ca4-43b8-b054-af741612db29" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Capability rows">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_b5248a7fc200405d9a479ac31ccbbb96_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_b5248a7fc200405d9a479ac31ccbbb96</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SIUL2 and digital I/O">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall configure all valid pad functions, input routes, pulls, drive settings, grouped I/O and external interrupts of SIUL2. Verification shall cover input, output, edge capture and invalid direction rejection on the mapped headers.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-e3d66743-33e6-4161-b290-e0762cd2a875" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-02">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Board controls and indicators">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall address each controllable RGB channel, user switch, potentiometer and other fitted user I/O by board alias and by underlying resource. Verification shall cover polarity, analog endpoints, reset state and alias conflicts.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-53f99e94-5839-4555-8483-f5ec589a3878" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-02-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Board alias and resource claim are one resource">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="A board alias and its underlying pad shall resolve to one resource for DP-009. A model that uses both the alias and the pad for incompatible purposes shall be rejected.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-dcc5e7ce-fd70-4192-9966-31344d125c32" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-03">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Four 12-bit ADC modules">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall expose external, shared and internal channels, references, timing, calibration, normal and injected sequences, thresholds, triggers and result handling of the four 12-bit ADC modules. Verification shall compare raw and scaled readings against known inputs.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-4c5732da-19dd-41ba-8ec2-42076277d0df" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-04">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="CTU and FlexPWM">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall support, for two CTUs and two FlexPWM modules of four submodules each, synchronized conversions, trigger lists, queues, independent and complementary outputs, phase, dead time, reload, masking and fault handling. Verification shall measure edges and sample timing together.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-201d6555-f3b9-4499-8e55-e17516c4c405" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-04-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="PWM safe state on fault and halt">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Every FlexPWM output shall have a configured safe state that is applied at reset, on a fault input, and on debugger halt where the hardware supports it. The safe state shall be a mandatory block parameter with no implicit default for complementary pairs.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ea6ff477-7e70-45d7-a3e8-dd59a8f94b76" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-05">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="eTimer, PIT and STM">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall supply counting, compare, capture, period, duty, quadrature, chaining, timebase and event functions as applicable for three six-channel eTimers, four PIT channels and four STM channels. Verification shall cover rollover and compare measured timing against a reference.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-24c2913d-e23a-4fde-8845-49c28373903c" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-06">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Three FlexCAN modules">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall support timing, standard and extended IDs, mailboxes, filtering, FIFO where available, timestamps, error reporting, bus-off handling and loopback for the three FlexCAN modules. Each routed CAN port shall be exercised with an external peer, including simultaneous application and XCP traffic.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-db2a8f97-ea94-48cc-b57c-f8ad92405e12" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-07">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Two LINFlexD modules">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall provide LIN master and slave operation, frame scheduling, checksums, diagnostics and UART operation for the two LINFlexD modules. Verification shall cover the OpenSDA serial route and each available physical LIN route with a peer.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-07b12881-0b74-4827-9731-ca1f2fa9cc2c" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-08">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Four SPI modules">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall provide controller and peripheral modes, chip selects, framing, clock modes, queues and transfer completion for the four SPI modules. Verification shall cover each available route and any board device sharing the bus.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-5e84d9da-5652-4802-96a3-957286b3c7d1" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-09">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FlexRay, Ethernet, SENT and SIPI">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall implement the documented modes, data, timing, events, errors and recovery of the dual-channel FlexRay controller, the Ethernet controller, two two-channel SENT modules and SIPI. Verification shall use an appropriate peer or signal source wherever routed. Required PHYs and fixtures shall be documented.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-9701b269-b867-47c7-a290-b388a3ff29c8" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-10">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SGEN, temperature sensing and CRC">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall support SGEN waveform configuration, internal temperature sensor conversion and all CRC modes. Verification shall compare outputs with reference waveforms, conversion data and known vectors.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-c455016d-cc8c-4f6e-8b1c-035ef9a4375a" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-11">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Interrupt controller and eDMA">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall configure interrupt priorities, vector ownership, trigger sources, eDMA descriptors for the 32 channels, request routing, completion, cancellation and faults. Verification shall exercise concurrent requests and contention.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-0540fe36-2e84-47a6-8238-1b44a49292b4" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-11-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Single owner per vector and DMA channel">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each interrupt vector, DMAMUX source and eDMA channel shall have exactly one owner in the resource allocation. The generated vector table shall route every unused vector to a handler that records the vector number as an unexpected-interrupt fault.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ef1d7a68-c949-4128-8799-6a125160e5a3" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-12">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Clocks, modes, reset, power and board support">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall configure the oscillator, PLLs, clock distribution, clock output, mode changes, wakeup, reset cause, SBC and transceiver controls where fitted. Verification shall cover startup and restart with the documented board power configurations.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-a0b4502c-53d4-4f6f-819f-95f16b65736b" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-11-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Software interrupts">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall offer the INTC software-settable interrupts 1 to 15; channel 0 is the FreeRTOS yield and shall not be offered (the MPC5744P has 16, SSCIR0 to SSCIR15). A Software Interrupt Trigger block shall select the channel from a dropdown and set INTC SSCIRn on a rising edge of its input. A Software Interrupt block shall select the same channel and its INTC priority. In Path A it shall have a function-call output: the generated ISR shall clear SSCIRn and then run the function-call subsystem it drives, preempting the model rates; it needs the FreeRTOS runtime, and a bare-metal build shall stop naming the block, since that runtime keeps external interrupts disabled. In Path B, whose System objects cannot emit function calls, the ISR shall clear SSCIRn and count, and the block shall output the number of interrupts since its last step, for a triggered or enabled subsystem that runs at the next step. Each channel shall have one Software Interrupt block in the resource allocation; two on one channel, or a trigger whose channel has none, shall stop the build naming the blocks.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-d67e1e67-3d74-4903-824e-b523a3e29688" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-12-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Clock configuration validated at build time">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The build shall compute every derived peripheral clock from the selected clock configuration and reject any configuration that exceeds a data sheet frequency limit or yields a peripheral setting (baud rate, bit timing, PWM period, ADC conversion time) outside its requested tolerance.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-7aa7ec0d-e7e9-44bb-8417-af3a666726c2" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-12-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Clock Config block">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall offer one Clock Config block per model. Its system clock dropdown shall offer 16 MHz IRC (no PLL) and 160 MHz PLL0 from the 40 MHz crystal. Without the block the system clock shall be 160 MHz PLL0, as before. Peripheral clocks follow the system clock; a block whose required clock does not exist at 16 MHz IRC (FlexPWM 160 MHz, ADC 80 MHz, SENT 80 MHz) shall stop the build naming that block. The bridge clock (PIT, STM, DSPI) shall be 40 MHz at 160 MHz and 8 MHz at 16 MHz IRC, and the LINFlexD baud clock half the system clock; a DSPI or UART rate that the 8 MHz or 8 MHz half-system clock cannot produce (DSPI exactly, UART within 2 %) shall stop the build at 16 MHz IRC naming the block. A CLKOUT0 dropdown shall offer Off or a source (16 MHz IRC, 40 MHz XOSC, PLL0 PHI) with a divider in one choice, each shown with the resulting frequency (for example PLL0 / 10 = 16 MHz), PLL0 only at 160 MHz and at most 40 MHz; when on, CLKOUT0 drives PB6, which joins the pin interlock. PLL1 is not offered: the runtime does not start it.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-dd0b4c11-5094-417b-97d2-ace771855d4f" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-13">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Watchdog, FCCU, monitoring, diagnostics and protection">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall implement watchdog timing, fault reporting, reactions, diagnostics, error injection and protection controls as documented. Verification shall use isolated fixtures and recoverable test cases.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-676cee4e-02d4-4259-a987-19e9afeddddc" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-13-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Irreversible protection settings guarded">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Any setting that is irreversible on the device, such as one-time-programmable fields, censorship or permanent lock bits, shall require an explicit confirmation parameter and shall never be written by examples, tests or default configurations.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-2835859d-d3da-4409-a9ba-e08bcb1f96de" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-14">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Flash, SRAM, ECC, overlay and memory services">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall provide initialization, status, error reporting, calibration layout and supported memory operations for flash, SRAM, ECC and overlay. Verification shall perform writes in dedicated test regions and preserve the boot image.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-55401d41-59a5-4cba-b86a-619aa54a5c01" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-15">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Programming, debug and expansion">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The target shall support repeatable OpenSDA deployment, reset, serial access and connector-level expansion. External debug access and exclusive pin reservations shall be documented. Verification shall confirm both path images after a cold restart.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-0656107e-f5ff-404a-8282-8384725f638c" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-15-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Deployment verification">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="After programming, the deployment tool shall verify the written image against the ELF and shall report the board identity, image identity and programming result. A failed verification shall leave the run in a failed state.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-c9963ca5-9d55-4ded-8b4d-8936d3788af0" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Register map checked against the device header">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Every peripheral base address and register offset used by the target HAL shall equal the module instance address and struct member offset in the NXP MPC5744P.h device header. A host test shall check each one and fail on any difference.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ad19078b-956c-405b-bb6d-e32eaa1cdf97" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each driver routes its own pins">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each peripheral initialization shall program the SIUL2 MSCR source, output and input buffer, analog switch and IMCR input select for the pads it uses, using values from the reference manual pin table. No driver shall rely on another module or on start-up code to route its pins.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-c36bcd69-c959-48b3-96d7-93d91a887b45" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-3">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="External interrupt pad and line pairs">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The External Interrupt block shall select its input with one dropdown that lists only the pad and REQ line pairs of the reference manual pin table on the 144 LQFP package, labelled by pin name and line, for example &quot;PF12 (EIRQ[30])&quot;, and shall offer the pad pull as a dropdown (none, pull-up, pull-down). The HAL shall derive the pad from the line, program IMCR[173+n] with the table's source select and the pad's input buffer and pull, and reject a line with no pad.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-e9075680-bc65-4d59-8c0d-2ce4b73e6d4c" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-4">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Pin interlock">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Every block shall declare each pad it routes and the function it routes there. The build shall fail, in both paths, when two blocks route the same pad, unless both declare the identical function on the same peripheral instance. The error shall name the pad and both blocks.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ca4d0319-a914-4a48-b9c7-bb5b71ce6a74" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-5">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Pin and peripheral validation before code generation">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Before code generation, both paths shall validate every block's pad, peripheral instance, channel and setting against the device tables: the pad must offer the requested function, the channel must exist on the instance, the setting must be reachable from the configured clocks, and reserved resources (such as PIT_0 channel 0 and LINFlexD_0 for LIN) must not be used for anything else. Any failure shall stop the build with an error naming the block and the check.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-c6902ce0-3793-4d4e-b8e1-639b14dab9ec" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-6">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Peripheral configuration blocks">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each configurable peripheral module (FlexCAN, LINFlexD, DSPI, SAR ADC, FlexPWM, eTimer, SRX) shall have a configuration block in both paths that holds the module's settings: bit rate or baud, frame format, clock prescaler, alignment, pins and similar. I/O blocks shall select the module and shall take its settings from that module's configuration block, with no module setting hard-coded in the HAL or repeated in an I/O block. The build shall fail when an I/O block uses a module that has no configuration block, or when two configuration blocks configure the same module.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-b1876d83-b8de-4da0-b910-5de7c94a9ebc" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-7">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Dropdown settings with readable labels">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Every peripheral setting with a fixed set of valid values, including FlexPWM frequency, alignment, prescaler and pad, shall be a mask dropdown in both paths. Labels shall be human readable with units, for example &quot;500 kbit/s&quot; or &quot;20 kHz&quot;, not raw register or integer values. Only values the HAL accepts and the configured clocks can produce shall be listed.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-9a07da00-2beb-4452-a284-1b8597b873c9" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-01-8">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Edit-time configuration feedback">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="In both paths, every I/O block that selects a configurable module shall show, below the block, the configuration it resolves to: the module, its main setting and the configuration block's name, for example &quot;FlexCAN_0 \xb7 500 kbit/s (FlexCanConfig)&quot;. When the model has no configuration block for the selected module, the block shall show that in a warning colour, and updating the diagram shall raise a warning that names the module and the configuration blocks that exist. The feedback shall update when the I/O block's module changes, when the diagram is updated, when the model opens, and when a configuration block is added, removed, renamed or changed. An I/O block placed in a model with exactly one configuration block for its module type shall default to that module. Placed blocks shall stay linked to the library, and the build-time check of HW-01-6 shall remain.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-8f370bd8-17f8-492a-ac84-1cf0c06724dc" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-03-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="ADC clock, calibration and analog pads">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The ADC clock shall be 80 MHz (auxiliary clock 0 divider 2 from PLL0). ADC initialization shall run the reference-manual calibration and set the analog switch of the selected pad. Only channels that exist on the selected ADC module shall be accepted.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ca637f72-6b45-45e8-8234-ca12101783b5" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-03-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="ADC configuration block">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each SAR ADC module shall be configured by an ADC Config block in both paths that holds, as dropdowns with readable labels, the conversion clock (AD_clk 80 MHz or 40 MHz), the sample phase (8 to 255 AD_clk cycles, shown with its duration at both clocks) and the result alignment (12-bit right-aligned, 0 to 4095, or left-aligned in 16 bits, 0 to 65520). Every block that samples a module, including ADC Read, ADC Injected, the board potentiometer and the temperature sensor, shall take these settings from that module's Config block, and the build shall fail without it. Calibration shall always run at power-up. The temperature sensor shall sample its bandgap and sensor channels with the longest sample phase and restore the configured one afterwards, and shall compute from right-aligned codes whatever the alignment.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-8f1f8cde-dec4-47df-8c81-0316f96e103b" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-04-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FlexPWM clock and frequency range">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FlexPWM shall count on the 160 MHz motor-control clock (auxiliary clock 0 divider 0 from PLL0). The FlexPWM Output block shall cover 1 Hz to 1 MHz using the prescaler, run channel A or channel B independently with zero deadtime, and route its output pad from the pin table, rejecting a pad that does not carry the selected channel. The frequency shall be settable at run time from a block input and shall take effect at the next PWM reload with the duty fraction kept.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-4205680f-7375-47d1-bca8-714642f5e8ef" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-05-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Base-rate PIT channel reserved">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="PIT_0 channel 0 drives the base-rate tick and shall not be offered by the PIT Counter block. Initializing another PIT channel shall not change the PIT debug-freeze setting.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-4da5e15c-205d-40df-abeb-4f27e03cab41" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-05-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="eTimer PWM output">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall supply an eTimer PWM Output block that drives one eTimer channel output in the variable-frequency PWM mode of the reference manual (OUTMODE 0100, count to compare, COMP1 and COMP2 reloaded from CMPLD1 and CMPLD2 at their own compares), so a new duty takes effect at a period boundary. One dropdown shall list only the valid pairs of eTimer channel and output pin, for example &quot;eTimer_0 ETC5 on PC12&quot;, and that choice shall claim the channel and the pin in the pin interlock. The PWM frequency shall be a dropdown from 50 Hz to 100 kHz; the driver shall choose the channel's own prescaler for the finest resolution. A polarity dropdown shall offer active high and active low. The duty input is a fraction from 0 to 1, clamped; 0 and 1 shall hold the output steadily inactive and active.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-b934c981-20a0-4430-bd85-3b6497b5f5b4" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-06-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="CAN bit rate and ID type selection">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="CAN blocks shall select the bit rate from a list that includes 1 Mbit/s and the ID type (standard or extended) from a list. Every listed bit rate shall produce valid bit timing from the CAN protocol clock. Receive filters shall be written while the module is in Freeze mode, before it joins the bus.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-0f41aeef-4869-4f47-abb3-f226d3063a0a" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-07-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="LINFlexD instance roles">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="LINFlexD_0 (PB2/PB3) shall be used only for LIN. LINFlexD_1 (PD9/PD12) shall be the PC serial link used by UART blocks and XCP on UART by default. A LIN master frame shall use a break of at least 13 bits.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ba57999a-95b9-4a0d-a05d-400626527b24" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-07-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="UART receive without byte loss">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="UART receive on each LINFlexD instance shall be interrupt driven: the LINFlexD RX interrupt shall copy received bytes (buffer mode, RX depth 1 byte, since buffer mode has no receive timeout to flush a partial buffer) into a ring buffer per instance, so that no byte is lost at 115200 baud or above when the reading block steps every 1 ms. dk_uart_rx shall drain that ring buffer. When the ring buffer overflowed, dk_uart_rx shall report DK_E_OVERFLOW and still return the bytes it holds, and XCP on UART shall feed those bytes to its deframer before acting on the status. XCP on UART shall discard the echo of its own transmissions that a LIN transceiver puts on RXD (DEVKIT J175 on the SBC); received bytes that only partly match the expected echo shall be passed on unchanged, so a link without echo loses nothing, unless the receiver reported an overrun since the echo was expected; then the partly matched bytes are an echo whose tail was overwritten and shall be discarded.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-6ea521f0-32c7-4496-a871-46e63450e7c5" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-09-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="SENT receive">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both paths shall support both SRX modules (SENT_0 and SENT_1), two channels each. A SENT Config block per module shall hold, per channel, the input pin (a dropdown of the 144 LQFP pads that reach that channel, or Not used), the clock tick in microseconds, the number of data nibbles (1 to 6), the fast-message CRC (recommended or legacy, with or without the status nibble, or off), pause-pulse detection and the calibration-pulse tolerance (20 % or 25 %). The SENT Receive block shall select module and channel and take these settings from that Config block; the build shall fail when the channel's input pin is Not used. The HAL shall program them before enabling the channel, read the fast-message data, CRC and time stamp registers, and clear the ready flag after each read.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-30b69757-7941-4195-b619-c77c287b7751" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-10-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Temperature sensor conversion">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The Temperature Sensor block shall compute temperature with the reference-manual method from the TSENS and bandgap conversions and the factory calibration constants.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-915bd66a-c3c7-4e1c-804e-4e2d9f6ab53a" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HW-13-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Watchdog timeout resets the device">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="When the Watchdog block is used, its initialization shall configure the FCCU reaction to NCF[14] as a functional reset, so a watchdog timeout resets the device.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_be98a0ca7c1340eb9f0c31963d77a417</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        </SPEC-OBJECTS><SPEC-RELATIONS><SPEC-RELATION IDENTIFIER="SPEC-RELATION-f343b484-eac3-44e7-9efc-72c662dd5b4b" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-53f99e94-5839-4555-8483-f5ec589a3878</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-e3d66743-33e6-4161-b290-e0762cd2a875</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-31538c67-d2d9-443d-9fce-c59aeaa2a661" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-201d6555-f3b9-4499-8e55-e17516c4c405</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-4c5732da-19dd-41ba-8ec2-42076277d0df</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-6f133c03-15dc-43d9-844a-b99bc29d9935" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-0540fe36-2e84-47a6-8238-1b44a49292b4</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c455016d-cc8c-4f6e-8b1c-035ef9a4375a</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-51f6898a-ee66-4710-98e6-5626d5ecb630" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-a0b4502c-53d4-4f6f-819f-95f16b65736b</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c455016d-cc8c-4f6e-8b1c-035ef9a4375a</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-b60b2a24-3b66-46fd-937d-5321cb789b94" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-d67e1e67-3d74-4903-824e-b523a3e29688</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-ef1d7a68-c949-4128-8799-6a125160e5a3</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-033dd9a6-6f25-4eec-9184-e2caa7b6d2ab" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-7aa7ec0d-e7e9-44bb-8417-af3a666726c2</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-ef1d7a68-c949-4128-8799-6a125160e5a3</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-d8709e6a-b3d2-4600-aec5-fcdf2574ae9f" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-676cee4e-02d4-4259-a987-19e9afeddddc</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-dd0b4c11-5094-417b-97d2-ace771855d4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-02cdf9c5-9c4b-48d3-897d-ed3227c7126b" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-676cee4e-02d4-4259-a987-19e9afeddddc</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-2835859d-d3da-4409-a9ba-e08bcb1f96de</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-5be67d1c-c409-48f3-bbc5-82b9ce9ecd7e" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-0656107e-f5ff-404a-8282-8384725f638c</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-55401d41-59a5-4cba-b86a-619aa54a5c01</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-3e44425f-14c5-4dc6-909a-61819fd48177" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-c9963ca5-9d55-4ded-8b4d-8936d3788af0</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-ba12837c-b193-48a1-880a-17fddc5f0c09" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-ad19078b-956c-405b-bb6d-e32eaa1cdf97</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-e4ba2b66-845c-4838-b6b7-446c5d1c810e" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-c36bcd69-c959-48b3-96d7-93d91a887b45</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-260566b2-fa20-4860-b254-11132460ff04" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-e9075680-bc65-4d59-8c0d-2ce4b73e6d4c</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-6613e613-f5fc-48cc-9bbb-79a1799c41d4" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-ca4d0319-a914-4a48-b9c7-bb5b71ce6a74</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-46fbda1e-c361-4526-9cef-3c1f2dee4272" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-ca4d0319-a914-4a48-b9c7-bb5b71ce6a74</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-d67e1e67-3d74-4903-824e-b523a3e29688</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-91245366-4d30-4a06-84c4-e1ad9fd2a508" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-c6902ce0-3793-4d4e-b8e1-639b14dab9ec</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-fe02f275-16be-4d3c-8e38-8c2ea7055447" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-c6902ce0-3793-4d4e-b8e1-639b14dab9ec</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-d67e1e67-3d74-4903-824e-b523a3e29688</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-82cbc599-a44e-44f9-8228-5994545bfbd2" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-b1876d83-b8de-4da0-b910-5de7c94a9ebc</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-ba1b0f3c-452b-42df-ab74-be8e33d762fb" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-9a07da00-2beb-4452-a284-1b8597b873c9</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-7bbe18f7-216a-4675-9e1f-15c50995609a" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-9a07da00-2beb-4452-a284-1b8597b873c9</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c6902ce0-3793-4d4e-b8e1-639b14dab9ec</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-96a8d28b-3296-418c-8ec4-df05be21d8d3" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-8f370bd8-17f8-492a-ac84-1cf0c06724dc</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-dcc5e7ce-fd70-4192-9966-31344d125c32</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-57f8d848-37eb-4d85-bfe4-7d17a0856417" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-ca637f72-6b45-45e8-8234-ca12101783b5</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-dcc5e7ce-fd70-4192-9966-31344d125c32</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-b5e0d503-a894-437d-bd9d-091457ae1c1f" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-ca637f72-6b45-45e8-8234-ca12101783b5</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c6902ce0-3793-4d4e-b8e1-639b14dab9ec</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-ffc69258-0335-4592-a5ae-f1b0a32476c8" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-8f1f8cde-dec4-47df-8c81-0316f96e103b</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-4c5732da-19dd-41ba-8ec2-42076277d0df</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-b4be3957-20c7-4aef-b490-28a7d72ad0a9" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-4205680f-7375-47d1-bca8-714642f5e8ef</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-ea6ff477-7e70-45d7-a3e8-dd59a8f94b76</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-157d258c-53f8-44e3-acbf-ec07ef6c84f7" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-4da5e15c-205d-40df-abeb-4f27e03cab41</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-ea6ff477-7e70-45d7-a3e8-dd59a8f94b76</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-079afe7c-a491-4fce-9bcf-890608bbe1b0" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-b934c981-20a0-4430-bd85-3b6497b5f5b4</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-24c2913d-e23a-4fde-8845-49c28373903c</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-6baf2842-47d2-42c9-855d-12f24c3d99f4" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-0f41aeef-4869-4f47-abb3-f226d3063a0a</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-db2a8f97-ea94-48cc-b57c-f8ad92405e12</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-2fa0425f-b42a-40bf-9fe3-a13d915ad406" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-ba57999a-95b9-4a0d-a05d-400626527b24</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-db2a8f97-ea94-48cc-b57c-f8ad92405e12</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-c5243334-d88e-4dd6-8a3f-3a399cab1e0f" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-6ea521f0-32c7-4496-a871-46e63450e7c5</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-5e84d9da-5652-4802-96a3-957286b3c7d1</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-c825472d-a4b9-4a39-88d8-ca0be9e17b0b" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-30b69757-7941-4195-b619-c77c287b7751</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-9701b269-b867-47c7-a290-b388a3ff29c8</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-2b9e7afd-bb4d-40ef-afa2-19d63519bc44" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-915bd66a-c3c7-4e1c-804e-4e2d9f6ab53a</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-dd0b4c11-5094-417b-97d2-ace771855d4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        </SPEC-RELATIONS><SPECIFICATIONS><SPECIFICATION IDENTIFIER="SPECIFICATION-6160f154-b695-41cc-b951-84b3ccd06f59" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="SRS-002 MPC5744P Minimum Hardware Capability Matrix">
+          <TYPE>
+            <SPECIFICATION-TYPE-REF>SDOC_SPECIFICATION_TYPE_SINGLETON</SPECIFICATION-TYPE-REF>
+          </TYPE>
+          <CHILDREN>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-38685b84-d5cb-42e0-9c23-5fcbba73f520" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>TEXT-f000660f-6f06-44f3-a3ad-3002e85b2ace</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-af699044-b723-425f-a1a0-de9085a2e1e2" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-4b2106eb-6ca4-43b8-b054-af741612db29</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-9bb840e9-2e0d-432c-982e-8e24e63823a9" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-c5382148-b673-41a5-8626-a829a80bc463</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f05f911d-835e-4ce0-861e-5b1b610fa294" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-e3d66743-33e6-4161-b290-e0762cd2a875</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-9c1c52a4-baa2-4701-9e7b-a64d6aedb5c0" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-53f99e94-5839-4555-8483-f5ec589a3878</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-29c32086-6ab2-4bb2-8e9b-1a3dcd73eb9f" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-dcc5e7ce-fd70-4192-9966-31344d125c32</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-e340bcf8-5d01-461d-b8c8-fe9ae330fac1" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-4c5732da-19dd-41ba-8ec2-42076277d0df</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-1c7b0af7-8fc0-41b0-a962-09fd5b79e04b" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-201d6555-f3b9-4499-8e55-e17516c4c405</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-fe1ec764-bd4a-44c0-b8b0-68533c3a073b" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ea6ff477-7e70-45d7-a3e8-dd59a8f94b76</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-5bd1b07c-d68b-4b78-9791-5b5b4c78b132" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-24c2913d-e23a-4fde-8845-49c28373903c</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-cccd371f-039e-4ae0-a4e8-67dec729dd76" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-db2a8f97-ea94-48cc-b57c-f8ad92405e12</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-6dd66874-f908-402d-ab94-382547fff5f9" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-07b12881-0b74-4827-9731-ca1f2fa9cc2c</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-092a506d-6c3f-42c3-954c-858bae946d2a" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-5e84d9da-5652-4802-96a3-957286b3c7d1</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-b1acc72a-86e5-48ff-8803-9abdc24a0404" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-9701b269-b867-47c7-a290-b388a3ff29c8</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-dfbe3363-7d61-47b3-9313-63ff89515e23" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-c455016d-cc8c-4f6e-8b1c-035ef9a4375a</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-eac28b15-682c-40d5-8cfd-67118c778c8f" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-0540fe36-2e84-47a6-8238-1b44a49292b4</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-157d1d34-4389-4c20-83ec-dce2a478166e" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ef1d7a68-c949-4128-8799-6a125160e5a3</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-29301f1b-86b7-45be-a47f-744e423d72c3" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-a0b4502c-53d4-4f6f-819f-95f16b65736b</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-1da29f85-c312-4895-8af2-e5f8625eb63f" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-d67e1e67-3d74-4903-824e-b523a3e29688</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f2d83133-3361-4ea6-a2bd-d2fb0d3dfb91" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-7aa7ec0d-e7e9-44bb-8417-af3a666726c2</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-8d683267-3941-4675-85e9-856d1fc9aeab" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-dd0b4c11-5094-417b-97d2-ace771855d4f</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-8ad42db4-879c-4a39-af69-cf87c9db1033" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-676cee4e-02d4-4259-a987-19e9afeddddc</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-76ba435e-6afb-43a7-96a1-14039b5ee8cc" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-2835859d-d3da-4409-a9ba-e08bcb1f96de</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-1a7775d3-cb4d-4126-a416-89a82ccb2ac8" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-55401d41-59a5-4cba-b86a-619aa54a5c01</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-7287fb97-d17b-4805-bfac-45405fa79d7a" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-0656107e-f5ff-404a-8282-8384725f638c</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f42a18be-de70-4e4a-939c-26ecef291b7e" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-c9963ca5-9d55-4ded-8b4d-8936d3788af0</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-e1dd1430-33f0-40a3-abeb-5a43264913d1" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ad19078b-956c-405b-bb6d-e32eaa1cdf97</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-d5a09ce6-e4e6-40e4-a624-a179ba90098f" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-c36bcd69-c959-48b3-96d7-93d91a887b45</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-9ce3ccb5-fb2c-4421-9781-efab4a6da813" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-e9075680-bc65-4d59-8c0d-2ce4b73e6d4c</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-1d8c9fd9-cca3-40b3-8247-edd1a047d67a" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ca4d0319-a914-4a48-b9c7-bb5b71ce6a74</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-99407b71-e5d4-4257-b46e-244f0a451040" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-c6902ce0-3793-4d4e-b8e1-639b14dab9ec</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-5dc459b6-3fe8-4d58-a3f6-2eed00a293e9" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-b1876d83-b8de-4da0-b910-5de7c94a9ebc</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-3208fd84-b76f-44d1-823f-70546b281e5b" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-9a07da00-2beb-4452-a284-1b8597b873c9</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-5dc0e106-0550-4226-a9f4-470b2abbd7b1" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-8f370bd8-17f8-492a-ac84-1cf0c06724dc</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-8db7581b-77fe-48c9-8615-e338f9ff9d75" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ca637f72-6b45-45e8-8234-ca12101783b5</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f27be7ae-b35d-4310-97db-48d08be27d44" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-8f1f8cde-dec4-47df-8c81-0316f96e103b</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-eb372bd3-76f3-4bca-a57a-a00edf1cd860" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-4205680f-7375-47d1-bca8-714642f5e8ef</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-b6a2f02a-ddc6-4d6c-a382-e6c8aa00b4fc" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-4da5e15c-205d-40df-abeb-4f27e03cab41</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-d235b67d-bc75-40be-8231-914e7e11a72f" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-b934c981-20a0-4430-bd85-3b6497b5f5b4</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-d9950a74-7ace-4268-9574-8ba83afc014c" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-0f41aeef-4869-4f47-abb3-f226d3063a0a</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-4063e8ac-42fc-4d85-bef6-c09c2191a394" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ba57999a-95b9-4a0d-a05d-400626527b24</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-dc31c1a2-8d60-4e57-b3eb-01d390c2d7eb" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-6ea521f0-32c7-4496-a871-46e63450e7c5</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-7f3afbd2-4bcf-4bf8-87e8-c549cbc05cd9" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-30b69757-7941-4195-b619-c77c287b7751</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-207d871e-2ebc-402a-ab4b-3c0888d52525" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-915bd66a-c3c7-4e1c-804e-4e2d9f6ab53a</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+          </CHILDREN>
+        </SPECIFICATION>
+        </SPECIFICATIONS></REQ-IF-CONTENT></CORE-CONTENT></REQ-IF>
