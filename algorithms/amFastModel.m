@@ -1,4 +1,4 @@
-function y = amFastModel(potNorm, gain)
+function [y, iirOut] = amFastModel(potNorm, gain)
 % Purpose: 5 ms fast model (SSS008): second-order IIR low-pass on the normalized POT, then a PID
 %   loop that drives a first-order plant to gain times the filtered POT.
 % Rationale: Fixed coefficients and explicit state keep the step bounded; nonfinite inputs or
@@ -32,4 +32,5 @@ if ~(isfinite(x1) && isfinite(x2) && isfinite(integ) && isfinite(plant))
     x1 = single(0); x2 = single(0); integ = single(0); prevErr = single(0); plant = single(0);
 end
 y = plant;
+iirOut = f;   % IIR stage output, observed separately by SIL-24
 end

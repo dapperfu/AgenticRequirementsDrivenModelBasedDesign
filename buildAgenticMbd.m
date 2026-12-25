@@ -138,9 +138,13 @@ function buildFast(m)
 % Reference: Req: SSS008, plans/20261224_233358_agenticmbd-path-a-model-and-library-patches.md
 s = newRate(m, 'Rate5ms_Fast', 0.005, [560 20]);
 inport(s, 'PotRaw', 1);
-mlFcn(s, 'FastModel', ['function y = f(potRaw)\ng = gain;\nif ~isfinite(g)\n    g = single(1);\nend\n' ...
-    'g = min(max(g, single(0)), single(10));\ny = amFastModel(single(potRaw) / single(4095), g);'], ...
-    {'gain'}, {'y', 'single'});
+mlFcn(s, 'FastModel', ['function [y, iir] = f(potRaw)\ng = gain;\nif ~isfinite(g)\n    g = single(1);\nend\n' ...
+    'g = min(max(g, single(0)), single(10));\n[y, iir] = amFastModel(amPotNorm(potRaw, cal_pot_override_en, cal_pot_override), g);'], ...
+    {'gain', 'cal_pot_override_en', 'cal_pot_override'}, {'y', 'single'; 'iir', 'single'});
+% IIR stage observed for SIL-24.
+% Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
+meas(s, 'FastModel', 2, 'alg_iir_out');
+term(s, 'FastModel/2');
 add_line(s, 'PotRaw/1', 'FastModel/1');
 meas(s, 'FastModel', 1, 'algorithm_out');
 term(s, 'FastModel/1');
@@ -158,10 +162,16 @@ inport(s, 'PotRaw', 1);
 inport(s, 'Heartbeat', 2);
 add_block([L 'Board User Switch'], [s '/Sw1'], 'sw', 'SW1', 'sample_time', '0.01');
 add_block([L 'Board User Switch'], [s '/Sw2'], 'sw', 'SW2', 'sample_time', '0.01');
-mlFcn(s, 'RgbControl', ['function [dr, dg, db, active] = f(sw1, sw2, potRaw, hb)\n' ...
-    '[dr, dg, db, active] = amRgbControl(sw1, sw2, rgb_mode, rgb_r, rgb_g, rgb_b, ' ...
-    'single(potRaw) / single(4095), hb);'], {'rgb_mode', 'rgb_r', 'rgb_g', 'rgb_b'}, ...
-    {'dr', 'single'; 'dg', 'single'; 'db', 'single'; 'active', 'uint8'});
+mlFcn(s, 'RgbControl', ['function [dr, dg, db, active, out, pn] = f(sw1, sw2, potRaw, hb)\n' ...
+    'pn = amPotNorm(potRaw, cal_pot_override_en, cal_pot_override);\n' ...
+    '[dr, dg, db, active] = amRgbControl(sw1, sw2, rgb_mode, rgb_r, rgb_g, rgb_b, pn, hb);\n' ...
+    'out = uint8(round([dr; dg; db] * single(255)));'], {'rgb_mode', 'rgb_r', 'rgb_g', 'rgb_b', 'cal_pot_override_en', 'cal_pot_override'}, ...
+    {'dr', 'single'; 'dg', 'single'; 'db', 'single'; 'active', 'uint8'; 'out', 'uint8'; 'pn', 'single'});
+% LED duty as 0..255 and the POT the algorithms see, observed for SIL-08 and SIL-28.
+% Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
+meas(s, 'RgbControl', 5, 'rgb_out');
+meas(s, 'RgbControl', 6, 'pot_norm');
+terms(s, {'RgbControl/5', 'RgbControl/6'});
 add_line(s, 'Sw1/1', 'RgbControl/1');
 add_line(s, 'Sw2/1', 'RgbControl/2');
 add_line(s, 'PotRaw/1', 'RgbControl/3');
@@ -173,7 +183,7 @@ for k = 1:3
     outport(s, names{k}, k);
     add_line(s, sprintf('RgbControl/%d', k), [names{k} '/1']);
 end
-mlFcn(s, 'Kalman', 'function est = f(potRaw)\nest = amKalman(single(potRaw) / single(4095));', {}, ...
+mlFcn(s, 'Kalman', 'function est = f(potRaw)\nest = amKalman(amPotNorm(potRaw, cal_pot_override_en, cal_pot_override));', {'cal_pot_override_en', 'cal_pot_override'}, ...
     {'est', 'single'});
 add_line(s, 'PotRaw/1', 'Kalman/1');
 meas(s, 'Kalman', 1, 'kalman_est');
@@ -236,16 +246,26 @@ for k = 1:2
     add_block([L 'eTimer Capture'], sprintf('%s/Cap%d', s, k - 1), 'module', 'eTimer_0', ...
         'channel', sprintf('Channel %d', k - 1), 'sample_time', '0.02');
 end
-mlFcn(s, 'CaptureCalc', ['function [hz, permille] = f(p0, h0, p1, h1)\n' ...
+mlFcn(s, 'CaptureCalc', ['function [hz, permille, valid] = f(p0, h0, f0, p1, h1, f1)\n' ...
+    'persistent age\nif isempty(age)\n    age = uint8([255; 255]);\nend\n' ...
+    'fresh = [f0; f1];\nfor k = 1:2\n    if fresh(k)\n        age(k) = uint8(0);\n' ...
+    '    elseif age(k) < 255\n        age(k) = age(k) + uint8(1);\n    end\nend\n' ...
+    'valid = uint8(age <= 5);\n' ...
     'p = [p0; p1];\nh = [h0; h1];\nhz = zeros(2, 1, ''uint32'');\npermille = zeros(2, 1, ''uint32'');\n' ...
     'for k = 1:2\n    if p(k) ~= 0\n        hz(k) = uint32(1250000 / double(p(k)));\n' ...
     '        permille(k) = uint32(min(1000, double(h(k)) * 1000 / double(p(k))));\n    end\nend'], {}, ...
-    {'hz', 'uint32'; 'permille', 'uint32'});
+    {'hz', 'uint32'; 'permille', 'uint32'; 'valid', 'uint8'});
 add_line(s, 'Cap0/1', 'CaptureCalc/1');
 add_line(s, 'Cap0/2', 'CaptureCalc/2');
-add_line(s, 'Cap1/1', 'CaptureCalc/3');
-add_line(s, 'Cap1/2', 'CaptureCalc/4');
-terms(s, {'Cap0/3', 'Cap0/4', 'Cap1/3', 'Cap1/4'});
+add_line(s, 'Cap0/3', 'CaptureCalc/3');
+add_line(s, 'Cap1/1', 'CaptureCalc/4');
+add_line(s, 'Cap1/2', 'CaptureCalc/5');
+add_line(s, 'Cap1/3', 'CaptureCalc/6');
+terms(s, {'Cap0/4', 'Cap1/4'});
+% A capture is valid while an edge arrived in the last 5 jobs (100 ms), SIL-10 timeout policy.
+% Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
+meas(s, 'CaptureCalc', 3, 'capture_valid');
+term(s, 'CaptureCalc/3');
 meas(s, 'CaptureCalc', 1, 'capture_hz');
 meas(s, 'CaptureCalc', 2, 'capture_permille');
 terms(s, {'CaptureCalc/1', 'CaptureCalc/2'});
@@ -263,11 +283,12 @@ for k = 1:2
     term(s, sprintf('Compare%d/1', k - 1));
 end
 % FlexCAN1: TX 0x300 DLC 8 every 20 ms, RX 0x301 counted (user decision 7, IRS005).
-mlFcn(s, 'Can1Logic', ['function [tx, count] = f(fresh)\npersistent seq n\nif isempty(seq)\n' ...
-    '    seq = uint8(0);\n    n = uint32(0);\nend\nseq = seq + uint8(1);\nif fresh\n    n = n + uint32(1);\nend\n' ...
+mlFcn(s, 'Can1Logic', ['function [tx, count, txN] = f(fresh)\npersistent seq n txCount\nif isempty(seq)\n' ...
+    '    seq = uint8(0);\n    n = uint32(0);\n    txCount = uint32(0);\nend\nseq = seq + uint8(1);\nif fresh\n    n = n + uint32(1);\nend\n' ...
     'tx = zeros(8, 1, ''uint8'');\ntx(1) = seq;\ntx(5) = uint8(bitshift(n, -24));\n' ...
     'tx(6) = uint8(bitand(bitshift(n, -16), uint32(255)));\ntx(7) = uint8(bitand(bitshift(n, -8), uint32(255)));\n' ...
-    'tx(8) = uint8(bitand(n, uint32(255)));\ncount = n;'], {}, {'tx', 'uint8'; 'count', 'uint32'});
+    'tx(8) = uint8(bitand(n, uint32(255)));\ncount = n;\ntxCount = txCount + uint32(1);\ntxN = txCount;'], ...
+    {}, {'tx', 'uint8'; 'count', 'uint32'; 'txN', 'uint32'});
 add_block([L 'FlexCAN Receive'], [s '/Can1Rx'], 'module', 'FlexCAN_1', 'id', '769', ...
     'extended', 'Standard (11-bit)', 'id_mask', '2047', 'sample_time', '0.02');
 add_block([L 'FlexCAN Transmit'], [s '/Can1Tx'], 'module', 'FlexCAN_1', 'id', '768', ...
@@ -282,6 +303,10 @@ nameLine(s, 'Can1Logic', 1, 'Can1App');
 term(s, 'Can1Tx/1');
 meas(s, 'Can1Logic', 2, 'can1_rx_count');
 term(s, 'Can1Logic/2');
+% Frames handed to FlexCAN1 transmit, SIL-12.
+% Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
+meas(s, 'Can1Logic', 3, 'can1_tx_count');
+term(s, 'Can1Logic/3');
 % UART loopback pattern on J3-14/J3-16: 8 bytes out, received bytes counted (IRS006).
 mlFcn(s, 'UartLogic', ['function [tx, len, count] = f(rxCount)\npersistent seq n\nif isempty(seq)\n' ...
     '    seq = uint8(0);\n    n = uint32(0);\nend\ntx = zeros(8, 1, ''uint8'');\nfor k = 1:8\n' ...
@@ -327,9 +352,9 @@ outport(s, 'Heartbeat', 1);
 add_line(s, 'HeartbeatCounter/1', 'Heartbeat/1');
 % Slow model between two STM readings: slow_ticks is its run time in STM counts (IRS011).
 add_block([L 'STM Free-running Counter'], [s '/StmStart'], 'sample_time', '0.1', 'Priority', '10');
-mlFcn(s, 'SlowModel', ['function [peak, t0] = f(buf, potRaw, stmStart)\n' ...
-    '[peak, ~, ~] = amSlowModel(buf, single(potRaw) / single(4095), workload);\nt0 = stmStart;'], ...
-    {'workload'}, {'peak', 'uint32'; 't0', 'uint32'});
+mlFcn(s, 'SlowModel', ['function [peak, t0, root] = f(buf, potRaw, stmStart)\n' ...
+    '[peak, ~, root] = amSlowModel(buf, amPotNorm(potRaw, cal_pot_override_en, cal_pot_override), workload);\nt0 = stmStart;'], ...
+    {'workload', 'cal_pot_override_en', 'cal_pot_override'}, {'peak', 'uint32'; 't0', 'uint32'; 'root', 'single'});
 set_param([s '/SlowModel'], 'Priority', '20');
 add_block([L 'STM Free-running Counter'], [s '/StmEnd'], 'sample_time', '0.1', 'Priority', '30');
 mlFcn(s, 'SlowTiming', ['function [ticks, maxTicks] = f(t0, t1)\npersistent mx\nif isempty(mx)\n' ...
@@ -344,6 +369,11 @@ add_line(s, 'StmEnd/1', 'SlowTiming/2');
 terms(s, {'StmStart/2', 'StmEnd/2'});
 meas(s, 'SlowModel', 1, 'fft_peak_bin');
 term(s, 'SlowModel/1');
+% Solver result and STM time, observed for SIL-26 and SIL-32.
+% Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
+meas(s, 'SlowModel', 3, 'alg_solver_out');
+term(s, 'SlowModel/3');
+meas(s, 'StmEnd', 1, 'stm_now');
 meas(s, 'SlowTiming', 1, 'slow_ticks');
 meas(s, 'SlowTiming', 2, 'slow_max_ticks');
 terms(s, {'SlowTiming/1', 'SlowTiming/2'});
@@ -400,12 +430,26 @@ alive(s, '');
 add_line(s, 'AliveCounter/1', 'AliveMux/6');
 mlFcn(s, 'WatchdogHealth', 'function kick = f(alive, miss)\nkick = amWatchdogHealth(alive, miss(1:6));', ...
     {}, {'kick', 'boolean'});
-add_line(s, 'AliveMux/1', 'WatchdogHealth/1');
+% SIL-31 stall injection: cal_stall_task = k freezes rate k's alive counter, so supervision stops
+% servicing the watchdog as if that rate stalled.
+% Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
+mlFcn(s, 'StallInject', ['function a = f(alive)\npersistent held\nif isempty(held)\n    held = alive;\nend\n' ...
+    'k = double(cal_stall_task);\nif k >= 1 && k <= 5\n    alive(k) = held(k);\nend\nheld = alive;\na = alive;'], ...
+    {'cal_stall_task'}, {'a', 'uint32'});
+add_line(s, 'AliveMux/1', 'StallInject/1');
+add_line(s, 'StallInject/1', 'WatchdogHealth/1');
 add_line(s, 'ProfileSplit/3', 'WatchdogHealth/2');
 add_block([L 'SWT Watchdog'], [s '/Watchdog'], 'timeout_ms', num2str(evalin('base', 'AM_WDG_TIMEOUT_MS')), ...
     'sample_time', '1');
 add_line(s, 'WatchdogHealth/1', 'Watchdog/1');
 term(s, 'Watchdog/1');
+% Watchdog services counted, and init_done set once the first supervision step ran (SIL-30/31).
+mlFcn(s, 'WdgCount', ['function [n, done] = f(kick)\npersistent c\nif isempty(c)\n    c = uint32(0);\nend\n' ...
+    'if kick\n    c = c + uint32(1);\nend\nn = c;\ndone = uint8(1);'], {}, {'n', 'uint32'; 'done', 'uint8'});
+add_line(s, 'WatchdogHealth/1', 'WdgCount/1');
+meas(s, 'WdgCount', 1, 'wdg_service_count');
+meas(s, 'WdgCount', 2, 'init_done');
+terms(s, {'WdgCount/1', 'WdgCount/2'});
 end
 
 function connectRates(m)

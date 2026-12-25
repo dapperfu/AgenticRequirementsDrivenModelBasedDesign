@@ -67,7 +67,7 @@ meas = {
     'rgb_out',               'uint8',  3
     'alg_iir_out',           'single', 1
     'alg_solver_out',        'single', 1
-    'rt_stm_now',            'uint32', 1
+    'stm_now',            'uint32', 1
     'capture_valid',         'uint8',  2
     'can1_tx_count',         'uint32', 1
     'wdg_service_count',     'uint32', 1
