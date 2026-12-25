@@ -27,48 +27,48 @@
 #include <string.h>
 
 /* Exported block signals */
-uint32_T XCP_MEAS(uart_rx_count, "rate_1ms");                /* '<S7>/UartLogic' */
-extern __typeof__(capture_hz) XCP_MEAS(capture_hz, "rate_1ms");
+uint32_T XCP_MEAS(uart_rx_count, "rate_20ms");                /* '<S7>/UartLogic' */
+extern __typeof__(capture_hz) XCP_MEAS(capture_hz, "rate_20ms");
 uint32_T capture_hz[2];                /* '<S7>/CaptureCalc' */
-extern __typeof__(capture_permille) XCP_MEAS(capture_permille, "rate_1ms");
+extern __typeof__(capture_permille) XCP_MEAS(capture_permille, "rate_20ms");
 uint32_T capture_permille[2];          /* '<S7>/CaptureCalc' */
-uint32_T XCP_MEAS(can1_rx_count, "rate_1ms");                /* '<S7>/Can1Logic' */
-uint32_T XCP_MEAS(can1_tx_count, "rate_1ms");                /* '<S7>/Can1Logic' */
-uint32_T XCP_MEAS(stm_now, "rate_1ms");                      /* '<S2>/StmEnd' */
-uint32_T XCP_MEAS(slow_ticks, "rate_1ms");                   /* '<S2>/SlowTiming' */
-uint32_T XCP_MEAS(slow_max_ticks, "rate_1ms");               /* '<S2>/SlowTiming' */
-uint32_T XCP_MEAS(fft_peak_bin, "rate_1ms");                 /* '<S2>/SlowModel' */
-uint32_T XCP_MEAS(reset_cause, "rate_1ms");                  /* '<S1>/ResetCause' */
-uint32_T XCP_MEAS(wdg_service_count, "rate_1ms");            /* '<S1>/WdgCount' */
-extern __typeof__(task_response_us) XCP_MEAS(task_response_us, "rate_1ms");
+uint32_T XCP_MEAS(can1_rx_count, "rate_20ms");                /* '<S7>/Can1Logic' */
+uint32_T XCP_MEAS(can1_tx_count, "rate_20ms");                /* '<S7>/Can1Logic' */
+uint32_T XCP_MEAS(stm_now, "rate_100ms");                      /* '<S2>/StmEnd' */
+uint32_T XCP_MEAS(slow_ticks, "rate_100ms");                   /* '<S2>/SlowTiming' */
+uint32_T XCP_MEAS(slow_max_ticks, "rate_100ms");               /* '<S2>/SlowTiming' */
+uint32_T XCP_MEAS(fft_peak_bin, "rate_100ms");                 /* '<S2>/SlowModel' */
+uint32_T XCP_MEAS(reset_cause, "rate_1000ms");                  /* '<S1>/ResetCause' */
+uint32_T XCP_MEAS(wdg_service_count, "rate_1000ms");            /* '<S1>/WdgCount' */
+extern __typeof__(task_response_us) XCP_MEAS(task_response_us, "rate_1000ms");
 uint32_T task_response_us[7];          /* '<S1>/ProfileSplit' */
-extern __typeof__(task_max_us) XCP_MEAS(task_max_us, "rate_1ms");
+extern __typeof__(task_max_us) XCP_MEAS(task_max_us, "rate_1000ms");
 uint32_T task_max_us[7];               /* '<S1>/ProfileSplit' */
-extern __typeof__(task_deadline_miss) XCP_MEAS(task_deadline_miss, "rate_1ms");
+extern __typeof__(task_deadline_miss) XCP_MEAS(task_deadline_miss, "rate_1000ms");
 uint32_T task_deadline_miss[7];        /* '<S1>/ProfileSplit' */
-extern __typeof__(task_jitter_us) XCP_MEAS(task_jitter_us, "rate_1ms");
+extern __typeof__(task_jitter_us) XCP_MEAS(task_jitter_us, "rate_1000ms");
 uint32_T task_jitter_us[7];            /* '<S1>/ProfileSplit' */
-extern __typeof__(task_cpu_utilization) XCP_MEAS(task_cpu_utilization, "rate_1ms");
+extern __typeof__(task_cpu_utilization) XCP_MEAS(task_cpu_utilization, "rate_1000ms");
 uint32_T task_cpu_utilization[7];      /* '<S1>/ProfileSplit' */
-extern __typeof__(task_stack_high_water) XCP_MEAS(task_stack_high_water, "rate_1ms");
+extern __typeof__(task_stack_high_water) XCP_MEAS(task_stack_high_water, "rate_1000ms");
 uint32_T task_stack_high_water[7];     /* '<S1>/ProfileSplit' */
-uint32_T XCP_MEAS(slow_overruns, "rate_1ms");                /* '<S1>/ProfileSplit' */
-real32_T XCP_MEAS(algorithm_out, "rate_1ms");                /* '<S8>/FastModel' */
-real32_T XCP_MEAS(alg_iir_out, "rate_1ms");                  /* '<S8>/FastModel' */
-real32_T XCP_MEAS(pot_norm, "rate_1ms");                     /* '<S3>/RgbControl' */
-real32_T XCP_MEAS(kalman_est, "rate_1ms");                   /* '<S3>/Kalman' */
-real32_T XCP_MEAS(alg_solver_out, "rate_1ms");               /* '<S2>/SlowModel' */
+uint32_T XCP_MEAS(slow_overruns, "rate_1000ms");                /* '<S1>/ProfileSplit' */
+real32_T XCP_MEAS(algorithm_out, "rate_5ms");                /* '<S8>/FastModel' */
+real32_T XCP_MEAS(alg_iir_out, "rate_5ms");                  /* '<S8>/FastModel' */
+real32_T XCP_MEAS(pot_norm, "rate_10ms");                     /* '<S3>/RgbControl' */
+real32_T XCP_MEAS(kalman_est, "rate_10ms");                   /* '<S3>/Kalman' */
+real32_T XCP_MEAS(alg_solver_out, "rate_100ms");               /* '<S2>/SlowModel' */
 uint16_T XCP_MEAS(pot_raw, "rate_1ms");                      /* '<S4>/Pot' */
 extern __typeof__(adc_ext) XCP_MEAS(adc_ext, "rate_1ms");
 uint16_T adc_ext[2];                   /* '<S4>/AdcCopy' */
-extern __typeof__(capture_valid) XCP_MEAS(capture_valid, "rate_1ms");
+extern __typeof__(capture_valid) XCP_MEAS(capture_valid, "rate_20ms");
 uint8_T capture_valid[2];              /* '<S7>/CaptureCalc' */
-uint8_T XCP_MEAS(rgb_active, "rate_1ms");                    /* '<S3>/RgbControl' */
-extern __typeof__(rgb_out) XCP_MEAS(rgb_out, "rate_1ms");
+uint8_T XCP_MEAS(rgb_active, "rate_10ms");                    /* '<S3>/RgbControl' */
+extern __typeof__(rgb_out) XCP_MEAS(rgb_out, "rate_10ms");
 uint8_T rgb_out[3];                    /* '<S3>/RgbControl' */
-uint8_T XCP_MEAS(gpio_in, "rate_1ms");                       /* '<S3>/GpioPack' */
-uint8_T XCP_MEAS(heartbeat, "rate_1ms");                     /* '<S2>/HeartbeatCounter' */
-uint8_T XCP_MEAS(init_done, "rate_1ms");                     /* '<S1>/WdgCount' */
+uint8_T XCP_MEAS(gpio_in, "rate_10ms");                       /* '<S3>/GpioPack' */
+uint8_T XCP_MEAS(heartbeat, "rate_100ms");                     /* '<S2>/HeartbeatCounter' */
+uint8_T XCP_MEAS(init_done, "rate_1000ms");                     /* '<S1>/WdgCount' */
 
 /* Exported block parameters */
 extern __typeof__(cal_pot_override) XCP_CAL(cal_pot_override);
