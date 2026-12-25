@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 00:16:14 2026
+ * C source code generated on : Fri Dec 25 09:52:04 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -1260,7 +1260,7 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
   /* S-Function (sfun_dk5744p_can_receive): '<S7>/Can1Rx' */
   /* DK-0010 FlexCAN Receive */
   dk_blk_can_receive_step((uint8_t)1U, (uint32_t)769U, (uint8_t)0U, (uint32_t)
-    2047U, (uint8_t *)&AgenticMBD_B.Can1Rx_o1[0], (uint8_t *)
+    2047U, (uint8_t *)&AgenticMBD_B.Can1RxApp[0], (uint8_t *)
     &AgenticMBD_B.Can1Rx_o2, (uint8_t *)&AgenticMBD_B.Can1Rx_o3, (uint8_t *)
     &AgenticMBD_B.Can1Rx_o4);
 
@@ -1429,16 +1429,15 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
 /* Model step function for TID4 */
 void AgenticMBD_step4(void)            /* Sample time: [0.1s, 0.0s] */
 {
-  creal32_T y[128];
   int32_T c_k;
   int32_T d_k;
   int32_T i;
   real32_T x[128];
-  real32_T x_0[128];
   real32_T b_x;
-  real32_T x_1;
+  real32_T x_0;
   uint32_T qY;
   uint32_T rtb_Output;
+  uint16_T tmp;
 
   /* Update the flag to indicate when data transfers from
    *  Sample time: [0.1s, 0.0s] to Sample time: [1.0s, 0.0s]  */
@@ -1452,12 +1451,13 @@ void AgenticMBD_step4(void)            /* Sample time: [0.1s, 0.0s] */
   dk_gpio_write(86, 1);
 
   /* MATLAB Function: '<S2>/HeartbeatCounter' */
-  rtb_Output = AgenticMBD_DW.c + 1U;
-  if (AgenticMBD_DW.c + 1U > 255U) {
-    rtb_Output = 255U;
+  tmp = (uint16_T)((AgenticMBD_DW.c - (uint32_T)(((AgenticMBD_DW.c + 1) >> 8) <<
+    8)) + 1U);
+  if (tmp > 255) {
+    tmp = 255U;
   }
 
-  AgenticMBD_DW.c = (uint8_T)rtb_Output;
+  AgenticMBD_DW.c = (uint8_T)tmp;
   heartbeat = AgenticMBD_DW.c;
 
   /* End of MATLAB Function: '<S2>/HeartbeatCounter' */
@@ -1488,31 +1488,31 @@ void AgenticMBD_step4(void)            /* Sample time: [0.1s, 0.0s] */
    *  RateTransition: '<Root>/RtPotBuf'
    */
   for (i = 0; i < 128; i++) {
-    x[i] = (real32_T)AgenticMBD_DW.RtPotBuf_Buffer[i] / 4095.0F;
+    AgenticMBD_B.x[i] = (real32_T)AgenticMBD_DW.RtPotBuf_Buffer[i] / 4095.0F;
   }
 
-  b_x = x[0];
+  b_x = AgenticMBD_B.x[0];
   for (i = 0; i < 127; i++) {
-    b_x += x[i + 1];
+    b_x += AgenticMBD_B.x[i + 1];
   }
 
   b_x /= 128.0F;
   for (i = 0; i < 128; i++) {
-    x_0[i] = x[i] - b_x;
+    x[i] = AgenticMBD_B.x[i] - b_x;
   }
 
-  FFTImplementationCallback_doHal(x_0, 0, y);
+  FFTImplementationCallback_doHal(x, 0, AgenticMBD_B.y);
   for (i = 0; i < 128; i++) {
-    x[i] = rt_hypotf_snf(y[i].re, y[i].im);
+    AgenticMBD_B.x[i] = rt_hypotf_snf(AgenticMBD_B.y[i].re, AgenticMBD_B.y[i].im);
   }
 
-  if (!rtIsNaNF(x[1])) {
+  if (!rtIsNaNF(AgenticMBD_B.x[1])) {
     i = 1;
   } else {
     i = 0;
     c_k = 2;
     while (c_k < 64) {
-      if (!rtIsNaNF(x[c_k])) {
+      if (!rtIsNaNF(AgenticMBD_B.x[c_k])) {
         i = c_k;
         break;
       } else {
@@ -1524,12 +1524,12 @@ void AgenticMBD_step4(void)            /* Sample time: [0.1s, 0.0s] */
   if (i == 0) {
     c_k = 1;
   } else {
-    b_x = x[i];
+    b_x = AgenticMBD_B.x[i];
     c_k = i;
     for (d_k = i + 1; d_k < 64; d_k++) {
-      x_1 = x[d_k];
-      if (b_x < x_1) {
-        b_x = x_1;
+      x_0 = AgenticMBD_B.x[d_k];
+      if (b_x < x_0) {
+        b_x = x_0;
         c_k = d_k;
       }
     }

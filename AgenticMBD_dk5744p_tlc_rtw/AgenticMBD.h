@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 00:16:14 2026
+ * C source code generated on : Fri Dec 25 09:52:04 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -61,6 +61,8 @@ typedef struct {
 
 /* Block signals (default storage) */
 typedef struct {
+  creal32_T y[128];
+  real32_T x[128];
   uint32_T Cap0_o1;                    /* '<S7>/Cap0' */
   uint32_T Cap0_o2;                    /* '<S7>/Cap0' */
   uint32_T Cap1_o1;                    /* '<S7>/Cap1' */
@@ -80,7 +82,7 @@ typedef struct {
   uint16_T AdcExt0_o1;                 /* '<S4>/AdcExt0' */
   uint16_T AdcExt1_o1;                 /* '<S4>/AdcExt1' */
   uint8_T RtHeartbeat;                 /* '<Root>/RtHeartbeat' */
-  uint8_T Can1Rx_o1[8];                /* '<S7>/Can1Rx' */
+  uint8_T Can1RxApp[8];                /* '<S7>/Can1Rx' */
   uint8_T Can1Rx_o2;                   /* '<S7>/Can1Rx' */
   uint8_T Can1Rx_o4;                   /* '<S7>/Can1Rx' */
   uint8_T Can1Tx;                      /* '<S7>/Can1Tx' */
