@@ -2,7 +2,10 @@
 #include "AgenticMBD.h"
 #include "dk_xcp.h"
 
-const dk_xcp_limit_t dk_xcp_limits[10] = {
+const dk_xcp_limit_t dk_xcp_limits[13] = {
+    { (const void *)&cal_pot_override, 1U, DK_XCP_T_F32, 0.000000000e+00f, 1.000000000e+00f },
+    { (const void *)&cal_pot_override_en, 1U, DK_XCP_T_U8, 0.000000000e+00f, 1.000000000e+00f },
+    { (const void *)&cal_stall_task, 1U, DK_XCP_T_U8, 0.000000000e+00f, 5.000000000e+00f },
     { (const void *)&compare_hz, 2U, DK_XCP_T_U32, 1.000000000e+00f, 2.000000000e+04f },
     { (const void *)&gain, 1U, DK_XCP_T_F32, 0.000000000e+00f, 1.000000000e+01f },
     { (const void *)&gpio_out, 1U, DK_XCP_T_U8, 0.000000000e+00f, 1.500000000e+01f },
@@ -14,4 +17,4 @@ const dk_xcp_limit_t dk_xcp_limits[10] = {
     { (const void *)&rgb_r, 1U, DK_XCP_T_U8, 0.000000000e+00f, 2.550000000e+02f },
     { (const void *)&workload, 1U, DK_XCP_T_U32, 0.000000000e+00f, 2.560000000e+02f },
 };
-const uint16_t dk_xcp_limit_count = 10U;
+const uint16_t dk_xcp_limit_count = 13U;
