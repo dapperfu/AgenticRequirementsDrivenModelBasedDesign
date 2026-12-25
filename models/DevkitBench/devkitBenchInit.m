@@ -44,6 +44,7 @@ signals = {
     'capture_hz', 'uint32', [2 1], 'Capture frequency from period'
     'capture_permille', 'uint32', [2 1], 'Capture duty permille, library reports period only'
     'algorithm_out', 'single', [1 1], 'Fast-model output'
+    'slow_acc', 'single', [1 1], 'Slow-model accumulator, keeps workload live'
     'slow_ticks', 'uint32', [1 1], 'Slow-model step count'
     'slow_max_ticks', 'uint32', [1 1], 'Slow-model maximum STM ticks'
     'slow_overruns', 'uint32', [1 1], 'Slow-model deadline misses'
