@@ -54,16 +54,19 @@ uint8_T XCP_MEAS(heartbeat, "xcp");                     /* '<S6>/Heartbeat' */
 uint8_T XCP_MEAS(gpio_in, "xcp");                       /* '<S2>/RgbGpio' */
 
 /* Exported block states */
-real32_T gain;                         /* '<Root>/DSM_gain' */
+real32_T XCP_CAL(gain);                         /* '<Root>/DSM_gain' */
+extern __typeof__(compare_hz) XCP_CAL(compare_hz);
 uint32_T compare_hz[2];                /* '<Root>/DSM_compare_hz' */
+extern __typeof__(pwm_hz) XCP_CAL(pwm_hz);
 uint32_T pwm_hz[4];                    /* '<Root>/DSM_pwm_hz' */
-uint32_T workload;                     /* '<Root>/DSM_workload' */
+uint32_T XCP_CAL(workload);                     /* '<Root>/DSM_workload' */
+extern __typeof__(pwm) XCP_CAL(pwm);
 uint16_T pwm[4];                       /* '<Root>/DSM_pwm' */
-uint8_T gpio_out;                      /* '<Root>/DSM_gpio_out' */
-uint8_T rgb_b;                         /* '<Root>/DSM_rgb_b' */
-uint8_T rgb_g;                         /* '<Root>/DSM_rgb_g' */
-uint8_T rgb_mode;                      /* '<Root>/DSM_rgb_mode' */
-uint8_T rgb_r;                         /* '<Root>/DSM_rgb_r' */
+uint8_T XCP_CAL(gpio_out);                      /* '<Root>/DSM_gpio_out' */
+uint8_T XCP_CAL(rgb_b);                         /* '<Root>/DSM_rgb_b' */
+uint8_T XCP_CAL(rgb_g);                         /* '<Root>/DSM_rgb_g' */
+uint8_T XCP_CAL(rgb_mode);                      /* '<Root>/DSM_rgb_mode' */
+uint8_T XCP_CAL(rgb_r);                         /* '<Root>/DSM_rgb_r' */
 
 /* Block signals (default storage) */
 B_DevkitBench_T DevkitBench_B;
