@@ -1,0 +1,394 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd"><THE-HEADER>
+    <REQ-IF-HEADER IDENTIFIER="REQ-IF-HEADER-8eba0328-f070-44f1-ae00-b04ce11f8b0d">
+      <CREATION-TIME>2026-12-24T23:39:25.898425-05:00</CREATION-TIME>
+      <REQ-IF-TOOL-ID>strictdoc</REQ-IF-TOOL-ID>
+      <REQ-IF-VERSION>1.0</REQ-IF-VERSION>
+      <SOURCE-TOOL-ID>strictdoc</SOURCE-TOOL-ID>
+      <TITLE>Documentation export by StrictDoc</TITLE>
+    </REQ-IF-HEADER>
+  </THE-HEADER>
+  <CORE-CONTENT><REQ-IF-CONTENT><DATATYPES>
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_SINGLE_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:25Z" MAX-LENGTH="10000" />
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_MULTI_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:25Z" MAX-LENGTH="10000" />
+      </DATATYPES>
+      <SPEC-TYPES><SPECIFICATION-TYPE IDENTIFIER="SDOC_SPECIFICATION_TYPE_SINGLETON" LAST-CHANGE="2026-12-24T23:39:25.898425-05:00" LONG-NAME="SDOC_SPECIFICATION_TYPE_SINGLETON" />
+        <SPEC-OBJECT-TYPE IDENTIFIER="TEXT_6b7071a962b04e6ab4b3350f274a73e4" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TEXT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_6b7071a962b04e6ab4b3350f274a73e4_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_6b7071a962b04e6ab4b3350f274a73e4_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="REQUIREMENT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_LEVEL" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="STATUS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_TAGS" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TAGS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Name">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_RATIONALE" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="RATIONALE">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="NOTES">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        </SPEC-TYPES><SPEC-OBJECTS><SPEC-OBJECT IDENTIFIER="TEXT-812bcc78-88fb-46f0-9b5a-c8a6e5995905" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Integration tests for generated code, FreeRTOS rates, XCP, DBC, and HEX versus ELF. These tests may run on host-generated artifacts and, where needed, on the flashed target after IRS002.\n\nIntegrationstests fuer erzeugten Code, FreeRTOS-Raten, XCP, DBC und HEX gegen ELF. Diese Tests koennen auf host-erzeugten Artefakten und, wo noetig, auf dem geflashten Ziel nach IRS002 laufen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>TEXT_6b7071a962b04e6ab4b3350f274a73e4_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>TEXT_6b7071a962b04e6ab4b3350f274a73e4</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-b5b770b1-202e-4e40-b955-44c1a527afd4" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD201">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Clean Makefile LLVM build">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Perform a clean Makefile build with LLVM PowerPC e200 EABI. Pass if the build completes without Eclipse and produces ELF.\n\nEinen sauberen Makefile-Build mit LLVM PowerPC e200 EABI ausfuehren. Bestanden, wenn der Build ohne Eclipse abschliesst und ELF erzeugt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: SRS003.\n\nVerifikationsmethode: Test. Parent: SRS003.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-79f2e71d-75ea-474c-9284-967517581efb" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD202">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="FreeRTOS boot and rate tasks">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Boot the FreeRTOS image on one e200 core. Pass if the 1/5/10/20/100/1000 ms rates run, XCP service is present, and generated step functions are invoked by the library runtime.\n\nDas FreeRTOS-Abbild auf einem e200-Kern booten. Bestanden, wenn die Raten 1/5/10/20/100/1000 ms laufen, der XCP-Dienst vorhanden ist und erzeugte Step-Funktionen von der Bibliothekslaufzeit aufgerufen werden.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: SRS001.\n\nVerifikationsmethode: Test. Parent: SRS001.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-de9723db-0f33-4172-8e42-f79db8001426" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD203">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP connect polling and DAQ">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Connect a host XCP client at 500 kbit/s with CRO 0x555 and CRM 0x556. Poll heartbeat and run DAQ on the 1/10/100/1000 ms events. Pass if CONNECT succeeds, polling matches, DAQ samples arrive, and bus utilization stays within the recorded budget. BLOCKED until the DAQ utilization budget is recorded.\n\nEinen Host-XCP-Client mit 500 kbit/s, CRO 0x555 und CRM 0x556 verbinden. Heartbeat pollen und DAQ auf den Ereignissen 1/10/100/1000 ms ausfuehren. Bestanden, wenn CONNECT gelingt, Polling uebereinstimmt, DAQ-Abtastwerte ankommen und die Busauslastung innerhalb des erfassten Budgets bleibt. BLOCKED, bis das DAQ-Auslastungsbudget erfasst ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Open parameter: DAQ utilization budget. Parent: SRS012.\n\nVerifikationsmethode: Test. Offener Parameter: DAQ-Auslastungsbudget. Parent: SRS012.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-bcdea046-c601-4be4-8e53-8d8fb58f6863" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD204">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Heartbeat CAN and XCP snapshot">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Capture CAN ID 0x100 for at least 1 s and read the heartbeat measurement. Pass if DLC is 1, the counter increments modulo 256 every 100 ms, and the CAN payload matches the XCP snapshot.\n\nCAN-ID 0x100 mindestens 1 s aufzeichnen und die Heartbeat-Messgroesse lesen. Bestanden, wenn DLC 1 ist, der Zaehler alle 100 ms modulo 256 inkrementiert und die CAN-Nutzlast zum XCP-Snapshot passt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: SRS010.\n\nVerifikationsmethode: Test. Parent: SRS010.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-4056bb78-e0f5-4900-84cf-5298157e3b31" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD205">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="DBC identifiers match IRS">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Inspect the generated DBC. Pass if it contains heartbeat 0x100 DLC 1, CRO 0x555, CRM/DTO 0x556, and the FlexCAN1 application frames, and if those identifiers match IRS003, IRS004, and IRS005.\n\nDie erzeugte DBC inspizieren. Bestanden, wenn sie Heartbeat 0x100 DLC 1, CRO 0x555, CRM/DTO 0x556 und die FlexCAN1-Anwendungsframes enthaelt und diese Identifier IRS003, IRS004 und IRS005 entsprechen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: inspection. Parent: IRS009.\n\nVerifikationsmethode: Inspektion. Parent: IRS009.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-96cbea95-b6fe-4ad8-826e-105c18108756" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD206">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="HEX image matches ELF">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Compare the Intel HEX image with the linked ELF loadable contents. Pass if the HEX represents the same flash image as the ELF.\n\nDas Intel-HEX-Abbild mit dem ladbaren Inhalt des gelinkten ELF vergleichen. Bestanden, wenn HEX dasselbe Flash-Abbild wie das ELF darstellt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: IRS010.\n\nVerifikationsmethode: Test. Parent: IRS010.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-51789eda-50a5-450e-b0be-6792dce1b488" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD207">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Cross-rate calibration snapshot">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Write a calibration over XCP while rates are running. Pass if the new value is applied atomically at task release and readers do not observe a torn value.\n\nEine Kalibrierung ueber XCP schreiben, waehrend die Raten laufen. Bestanden, wenn der neue Wert bei Task-Freigabe atomar angewendet wird und Leser keinen zerrissenen Wert beobachten.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: SSS006.\n\nVerifikationsmethode: Test. Parent: SSS006.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-b8b4f8fc-2854-49df-9721-b2b02c886bf1" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD208">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Timing reports present">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Read task_response_us, task_jitter_us, and task_deadline_miss over XCP while sweeping workload. Pass if the measurements update, overruns are counted, and high-priority rates meet the recorded deadline budget. BLOCKED until the jitter and deadline budgets are recorded.\n\ntask_response_us, task_jitter_us und task_deadline_miss ueber XCP lesen, waehrend Workload variiert wird. Bestanden, wenn die Messgroessen aktualisiert werden, Ueberlaeufe gezaehlt werden und hochpriorisierte Raten das erfasste Deadline-Budget einhalten. BLOCKED, bis Jitter- und Deadline-Budgets erfasst sind.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Open parameter: jitter and deadline budgets. Parent: SRS013.\n\nVerifikationsmethode: Test. Offener Parameter: Jitter- und Deadline-Budgets. Parent: SRS013.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7e5517972ef04cf298057278bae51dbd</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        </SPEC-OBJECTS><SPECIFICATIONS><SPECIFICATION IDENTIFIER="SPECIFICATION-e6849405-4d88-459f-840d-cd4876535b3b" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TD002 Integration Tests">
+          <TYPE>
+            <SPECIFICATION-TYPE-REF>SDOC_SPECIFICATION_TYPE_SINGLETON</SPECIFICATION-TYPE-REF>
+          </TYPE>
+          <CHILDREN>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-0e0fe1ee-73b6-4309-8ddb-a8ac7aa2ea29" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>TEXT-812bcc78-88fb-46f0-9b5a-c8a6e5995905</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-6c13f72c-2f74-4304-b9a9-b278a16c2f99" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-b5b770b1-202e-4e40-b955-44c1a527afd4</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-ca78de41-707c-4dd2-9758-3c0ffd786cd1" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-79f2e71d-75ea-474c-9284-967517581efb</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-14ea27b7-22ed-4568-81c3-6fce1ff857f8" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-de9723db-0f33-4172-8e42-f79db8001426</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-adf29a6e-da0e-461b-aeea-c7f72c627fba" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-bcdea046-c601-4be4-8e53-8d8fb58f6863</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-c5a7c421-4384-4afe-927d-90f7eb26d85e" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-4056bb78-e0f5-4900-84cf-5298157e3b31</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-65645040-0b62-449b-8eb4-15432d571bcb" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-96cbea95-b6fe-4ad8-826e-105c18108756</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-a7dab3ee-d72f-49e6-9a26-41d18129d3d5" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-51789eda-50a5-450e-b0be-6792dce1b488</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f5fc4eb4-d932-4ea3-b277-6b0ff21b7d25" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-b8b4f8fc-2854-49df-9721-b2b02c886bf1</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+          </CHILDREN>
+        </SPECIFICATION>
+        </SPECIFICATIONS></REQ-IF-CONTENT></CORE-CONTENT></REQ-IF>
