@@ -128,7 +128,7 @@ MATLAB `.m` files: lowerCamelCase, one public function per file, MATLAB smart in
 - [x] Add root `.gitignore` that tracks `_rtw` source and ignores compiled outputs
 - [x] Record MATLAB, LLVM e200, OpenSDA, and xcp-a2l versions in `baseline/toolchain-versions.txt`
 - [x] Write `models/DevkitBench/LIMITATIONS.md` for library gaps versus IRS/SSS
-- [ ] Add `models/DevkitBench/devkitBenchInit.m` with IRS011/IRS012 XCP objects
+- [x] Add `models/DevkitBench/devkitBenchInit.m` with IRS011/IRS012 XCP objects
 - [ ] Generate `DevkitBench.slx` from Path A blocks, rates, pins, and application subsystems through MATLAB MCP
 - [ ] `slbuild` DevkitBench and produce elf, hex, a2l, and dbc with matching base names
 - [ ] Commit `_rtw` non-compiled sources plus a2l and dbc; leave elf and hex untracked
