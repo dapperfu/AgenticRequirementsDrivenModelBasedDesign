@@ -46,7 +46,7 @@ Anything that cannot be fixed goes in `TOFIX_<tool>.md` at the repo root.
 - [x] Record toolchain versions in `baseline/toolchain-versions.txt` (SSS011)
 - [ ] Library patches P1..P7, each its own commit in the submodule
 - [x] Data script `agenticMbdData.m` (IRS011/IRS012 objects, pins, rates)
-- [ ] Generator `buildAgenticMbd.m` producing `AgenticMBD.slx`
+- [x] Generator `buildAgenticMbd.m` producing `AgenticMBD.slx`
 - [ ] slbuild to ELF/HEX/A2L/DBC
 - [ ] `checkA2lAddresses.m` comparing A2L addresses with ELF symbols
 - [ ] Export StrictDoc requirements to ReqIF in `reqif/` (strictdoc export --formats reqif-sdoc)
