@@ -36,6 +36,7 @@ set_param(m, 'DkRuntime', 'FreeRTOS', 'DkMemory', 'Flash', 'DkGenerateDbc', 'off
 buildConfig(m, lib);
 addCalStores(m);
 buildAdc(m, lib);
+buildClamp(m);
 buildFast(m);
 buildControl(m, lib);
 buildPeriph(m, lib);
@@ -139,6 +140,43 @@ wire(s, 'IirPid/1', 'Out1/1');
 testPoint(s, 'IirPid', 1, 'algorithm_out');
 wire(m, 'Adc1ms/3', 'Fast5ms/1');
 termTop(m, 'Fast5ms/1', [460 200]);
+end
+
+function buildClamp(m)
+% Purpose: Restore rejected IRS012 calibrations at 1 ms so XCP reads see the last valid snapshot.
+% Reference: plans/20261225_110341_devkitbench-sil-pytest.md
+s = newSub(m, 'Clamp1ms', [260 20 440 120], 0, 0);
+dsRead(s, 'RgbMode', 'rgb_mode', 'Ts1ms', 0, 0);
+dsRead(s, 'RgbR', 'rgb_r', 'Ts1ms', 0, 1);
+dsRead(s, 'RgbG', 'rgb_g', 'Ts1ms', 0, 2);
+dsRead(s, 'RgbB', 'rgb_b', 'Ts1ms', 0, 3);
+dsRead(s, 'Pwm', 'pwm', 'Ts1ms', 0, 4);
+dsRead(s, 'PwmHz', 'pwm_hz', 'Ts1ms', 0, 5);
+dsRead(s, 'GpioOut', 'gpio_out', 'Ts1ms', 0, 6);
+dsRead(s, 'Gain', 'gain', 'Ts1ms', 0, 7);
+dsRead(s, 'Workload', 'workload', 'Ts1ms', 0, 8);
+dsRead(s, 'CompareHz', 'compare_hz', 'Ts1ms', 0, 9);
+mlFcn(s, 'Clamp', at(1, 0, 150, 120), clampScript());
+wire(s, 'RgbMode/1', 'Clamp/1');
+wire(s, 'RgbR/1', 'Clamp/2');
+wire(s, 'RgbG/1', 'Clamp/3');
+wire(s, 'RgbB/1', 'Clamp/4');
+wire(s, 'Pwm/1', 'Clamp/5');
+wire(s, 'PwmHz/1', 'Clamp/6');
+wire(s, 'GpioOut/1', 'Clamp/7');
+wire(s, 'Gain/1', 'Clamp/8');
+wire(s, 'Workload/1', 'Clamp/9');
+wire(s, 'CompareHz/1', 'Clamp/10');
+dsWrite(s, 'Clamp', 1, 'rgb_mode', 2, 0);
+dsWrite(s, 'Clamp', 2, 'rgb_r', 2, 1);
+dsWrite(s, 'Clamp', 3, 'rgb_g', 2, 2);
+dsWrite(s, 'Clamp', 4, 'rgb_b', 2, 3);
+dsWrite(s, 'Clamp', 5, 'pwm', 2, 4);
+dsWrite(s, 'Clamp', 6, 'pwm_hz', 2, 5);
+dsWrite(s, 'Clamp', 7, 'gpio_out', 2, 6);
+dsWrite(s, 'Clamp', 8, 'gain', 2, 7);
+dsWrite(s, 'Clamp', 9, 'workload', 2, 8);
+dsWrite(s, 'Clamp', 10, 'compare_hz', 2, 9);
 end
 
 function buildControl(m, lib)
@@ -428,6 +466,12 @@ mlFcn(s, 'SlowAlg', at(1, 0, 160, 80), [ ...
     '        df = single(2) * x;' newline ...
     '        if abs(df) > single(1e-6)' newline ...
     '            x = x - f / df;' newline ...
+    '        end' newline ...
+    '    end' newline ...
+    '% Each unit burns inner work so workload 150 exceeds the 100 ms slow period.' newline ...
+    '    for k = 1:n' newline ...
+    '        for j = 1:12000' newline ...
+    '            acc = acc + single(j) * single(1.0e-7);' newline ...
     '        end' newline ...
     '    end' newline ...
     '    acc = acc + a(1, 1) + x;' newline ...
