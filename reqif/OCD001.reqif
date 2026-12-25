@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <THE-HEADER>
+    <REQ-IF-HEADER IDENTIFIER="REQ-IF-HEADER-a2f68164-2af9-4b39-923b-9a0204eb6eea">
+      <CREATION-TIME>2026-12-24T23:39:05.629789-05:00</CREATION-TIME>
+      <REQ-IF-TOOL-ID>strictdoc</REQ-IF-TOOL-ID>
+      <REQ-IF-VERSION>1.0</REQ-IF-VERSION>
+      <SOURCE-TOOL-ID>strictdoc</SOURCE-TOOL-ID>
+      <TITLE>Documentation export by StrictDoc</TITLE>
+    </REQ-IF-HEADER>
+  </THE-HEADER>
+  <CORE-CONTENT>
+    <REQ-IF-CONTENT>
+      <DATATYPES>
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_SINGLE_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:05Z" MAX-LENGTH="10000"/>
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_MULTI_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:05Z" MAX-LENGTH="10000"/>
+      </DATATYPES>
+      <SPEC-TYPES>
+        <SPECIFICATION-TYPE IDENTIFIER="SDOC_SPECIFICATION_TYPE_SINGLETON" LAST-CHANGE="2026-12-24T23:39:05.629789-05:00" LONG-NAME="SDOC_SPECIFICATION_TYPE_SINGLETON"/>
+        <SPEC-OBJECT-TYPE IDENTIFIER="SECTION_9ea22d9f5f2a4aadaa5bb40b165452e2" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="SECTION">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_9ea22d9f5f2a4aadaa5bb40b165452e2_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_9ea22d9f5f2a4aadaa5bb40b165452e2_LEVEL" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_9ea22d9f5f2a4aadaa5bb40b165452e2_PREFIX" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="PREFIX">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_9ea22d9f5f2a4aadaa5bb40b165452e2_ReqIF.ChapterName" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="ReqIF.ChapterName">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="TEXT_56e1b34bc28345ad9bfbccd8f0167299" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="TEXT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_56e1b34bc28345ad9bfbccd8f0167299_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_56e1b34bc28345ad9bfbccd8f0167299_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="REQUIREMENT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_LEVEL" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="STATUS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_TAGS" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="TAGS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="ReqIF.Name">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="RATIONALE">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="NOTES">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-RELATION-TYPE IDENTIFIER="Parent-48f9315a-bf82-45a0-ad9c-de824026d386" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="Parent"/>
+        <SPEC-RELATION-TYPE IDENTIFIER="File-6d5777d7-441e-47ee-9ef0-657262993bc0" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="File"/>
+      </SPEC-TYPES>
+      <SPEC-OBJECTS>
+        <SPEC-OBJECT IDENTIFIER="TEXT-aea3e795-6620-49e6-83f8-405ac393b11b" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="This Operational Concept Document is the QM item definition for the DEVKIT-MPC5744P FreeRTOS I/O and XCP benchmark. Source: docs/design/index.html Rev 0.2. This repository is the requirements set and will be checked out as reqs/ in the development project.\n\nDieses Operational Concept Document ist die QM-Item-Definition fuer das DEVKIT-MPC5744P FreeRTOS I/O- und XCP-Benchmark. Quelle: docs/design/index.html Rev 0.2. Dieses Repository ist der Anforderungssatz und wird im Entwicklungsprojekt als reqs/ ausgecheckt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>TEXT_56e1b34bc28345ad9bfbccd8f0167299_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>TEXT_56e1b34bc28345ad9bfbccd8f0167299</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-5571ec4a-31b4-437f-ae93-62800ad867cc" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Item and scope">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_9ea22d9f5f2a4aadaa5bb40b165452e2_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_9ea22d9f5f2a4aadaa5bb40b165452e2</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="OCD001">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Item identification">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The item shall be the concurrent I/O, measurement, calibration, and real-time benchmark application on NXP DEVKIT-MPC5744P Rev E. The item shall run on a single logical e200 execution core.\n\nDas Item muss die Anwendung fuer gleichzeitige Ein-/Ausgabe, Messung, Kalibrierung und Echtzeit-Benchmark auf dem NXP DEVKIT-MPC5744P Rev E sein. Das Item muss auf einem einzelnen logischen e200-Ausfuehrungskern laufen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="ISO 26262-3 item definition needs a named item, even at QM. Design section 1 defines this scope.\n\nDie Item-Definition nach ISO 26262-3 braucht ein benanntes Item, auch bei QM. Abschnitt 1 des Designs legt diesen Umfang fest.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Source tag: design section 1. Verification: inspection of this document and SRS001.\nASIL: QM. No safety certification claim is made.\n\nQuellkennzeichen: Design Abschnitt 1. Verifikation: Inspektion dieses Dokuments und SRS001.\nASIL: QM. Es wird keine Sicherheitszertifizierung beansprucht.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-a48afc58-bfa9-4d94-8fdf-c1d468232543" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="OCD002">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="External interfaces on J headers">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="All external signals of the item shall be accessible on the board J headers. Onboard potentiometer, RGB LED, and user switches are the only allowed exceptions.\n\nAlle externen Signale des Items muessen an den J-Stiftleisten der Platine zugaenglich sein. Das Onboard-Potentiometer, die RGB-LED und die Benutzerschalter sind die einzigen zulaessigen Ausnahmen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Bring-up and logic-analyzer tests need accessible pins. Design section 1 states this constraint.\n\nBring-up- und Logikanalysator-Tests brauchen zugaengliche Pins. Design Abschnitt 1 nennt diese Randbedingung.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: inspection of IRS pin allocation and schematic review.\nRELATIONS parent: OCD001.\n\nVerifikation: Inspektion der IRS-Pinbelegung und Schematic-Review.\nRELATIONS parent: OCD001.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-4d5b3d97-2073-4e7e-be76-a877035b2fa3" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="OCD003">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Excluded functions">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The item shall exclude SPI, I2C, DMA, DMAMUX, destructive flash use, and fault injection.\n\nDas Item muss SPI, I2C, DMA, DMAMUX, zerstoerende Flash-Nutzung und Fehlerinjektion ausschliessen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Design section 1 excludes these functions. Library blocks for SPI, eDMA, SENT, and LIN shall not be used for this item unless a later requirement adds them.\n\nDesign Abschnitt 1 schliesst diese Funktionen aus. Bibliotheksbloecke fuer SPI, eDMA, SENT und LIN duerfen fuer dieses Item nicht verwendet werden, sofern eine spaetere Anforderung sie nicht hinzufuegt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: inspection of the Simulink model and generated source.\nRELATIONS parent: OCD001.\n\nVerifikation: Inspektion des Simulink-Modells und des erzeugten Quellcodes.\nRELATIONS parent: OCD001.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ac397edc-0792-45d5-9668-aa276c0689d9" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="OCD004">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="QM classification">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The item shall be developed as QM under ISO 26262:2018 process work products and a V-model. The development shall not claim ASIL A, B, C, or D, and shall not claim ISO 26262 certification.\n\nDas Item muss als QM nach dem Prozess und den Arbeitsprodukten von ISO 26262:2018 und einem V-Modell entwickelt werden. Die Entwicklung darf ASIL A, B, C oder D nicht beanspruchen und darf keine ISO-26262-Zertifizierung beanspruchen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The design specification states that no ASIL or safety-certification claim is made. The user selected QM.\n\nDie Designspezifikation stellt fest, dass kein ASIL- oder Sicherheitszertifizierungsanspruch erhoben wird. Der Benutzer hat QM gewaehlt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: inspection of this OCD and the safety classification recorded in SRS.\nRELATIONS parent: OCD001.\n\nVerifikation: Inspektion dieses OCD und der in der SRS festgehaltenen Sicherheitsklassifikation.\nRELATIONS parent: OCD001.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-f9b2aacb-1576-499e-9163-30683a66f95f" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="OCD005">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Host calibration interface">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="A Linux host shall connect to the item over classical CAN for XCP measurement and calibration, and shall observe the heartbeat frame.\n\nEin Linux-Host muss sich ueber Classical CAN mit dem Item fuer XCP-Messung und -Kalibrierung verbinden und den Heartbeat-Frame beobachten.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Design Figure 1 places pyXCP / SocketCAN on the host and FlexCAN0 on the target.\n\nDesign Abbildung 1 platziert pyXCP / SocketCAN auf dem Host und FlexCAN0 auf dem Ziel.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: host protocol test in TD003.\nRELATIONS parent: OCD001.\n\nVerifikation: Host-Protokolltest in TD003.\nRELATIONS parent: OCD001.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-cc1e1b93-1b96-49c8-9631-7847e7c3b49f" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="OCD006">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Build deliverables">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each accepted build of the item shall produce an ELF file, an Intel HEX file, an A2L file, and a DBC file.\n\nJeder akzeptierte Build des Items muss eine ELF-Datei, eine Intel-HEX-Datei, eine A2L-Datei und eine DBC-Datei erzeugen.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The user required .elf, .hex, .a2l, and .dbc as full deliverables. The design already required A2L from the linked ELF. HEX is the flash image. DBC describes the CAN map.\n\nDer Benutzer forderte .elf, .hex, .a2l und .dbc als vollstaendige Liefergegenstaende. Das Design forderte bereits A2L aus dem gelinkten ELF. HEX ist das Flash-Abbild. DBC beschreibt die CAN-Abbildung.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: TD004 deliverable acceptance.\nRELATIONS parent: OCD001.\n\nVerifikation: TD004 Liefergegenstand-Abnahme.\nRELATIONS parent: OCD001.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-06dc64d9-abb7-4fb9-b83d-ea42771d0f32" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="OCD007">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Path A TLC library">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Every Simulink hardware and board block of the item shall come from the Path A library devkit_MPC5744P_tlc in third-party/simulink_DEVKIT-MPC5744P. Path B System-object blocks shall not be used.\n\nJeder Simulink-Hardware- und Board-Block des Items muss aus der Path-A-Bibliothek devkit_MPC5744P_tlc in third-party/simulink_DEVKIT-MPC5744P stammen. Path-B-System-Object-Bloecke duerfen nicht verwendet werden.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The user required the TLC library for all blocks. The design forbids MATLAB System Object backends.\n\nDer Benutzer forderte die TLC-Bibliothek fuer alle Bloecke. Das Design verbietet MATLAB-System-Object-Backends.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification: inspection of the block library and generated source.\nRELATIONS parent: OCD001.\n\nVerifikation: Inspektion der Blockbibliothek und des erzeugten Quellcodes.\nRELATIONS parent: OCD001.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_7dd9fa85e9af4963b2294d105cda41e9</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+      </SPEC-OBJECTS>
+      <SPEC-RELATIONS>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-582b8ae7-8258-49f5-9ac3-89d191fa5347" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-48f9315a-bf82-45a0-ad9c-de824026d386</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-a48afc58-bfa9-4d94-8fdf-c1d468232543</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-f2255593-56f6-440f-90c2-42881fde1a28" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-48f9315a-bf82-45a0-ad9c-de824026d386</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-4d5b3d97-2073-4e7e-be76-a877035b2fa3</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-234768e0-21f9-466c-8ed2-c1f2c1077c91" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-48f9315a-bf82-45a0-ad9c-de824026d386</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-ac397edc-0792-45d5-9668-aa276c0689d9</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-ddf70fe9-68cd-4874-8ef9-d5eb639e6eb7" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-48f9315a-bf82-45a0-ad9c-de824026d386</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-f9b2aacb-1576-499e-9163-30683a66f95f</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-d11a6921-89be-429f-81ef-58dc3d69289c" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-48f9315a-bf82-45a0-ad9c-de824026d386</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-cc1e1b93-1b96-49c8-9631-7847e7c3b49f</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-9260dd23-956a-408d-8df1-07ec33f1b559" LAST-CHANGE="2026-12-25T04:39:05Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-48f9315a-bf82-45a0-ad9c-de824026d386</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-06dc64d9-abb7-4fb9-b83d-ea42771d0f32</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+      </SPEC-RELATIONS>
+      <SPECIFICATIONS>
+        <SPECIFICATION IDENTIFIER="SPECIFICATION-f2cd3ea6-48ce-474e-9b12-484d77410fb5" LAST-CHANGE="2026-12-25T04:39:05Z" LONG-NAME="OCD001 DEVKIT-MPC5744P Item Definition">
+          <TYPE>
+            <SPECIFICATION-TYPE-REF>SDOC_SPECIFICATION_TYPE_SINGLETON</SPECIFICATION-TYPE-REF>
+          </TYPE>
+          <CHILDREN>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-9a5b5c5a-8f2c-47e7-b7d0-e1af56c07a34" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>TEXT-aea3e795-6620-49e6-83f8-405ac393b11b</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-5ef4c736-e87d-4555-962f-512bf08e176d" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-5571ec4a-31b4-437f-ae93-62800ad867cc</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-330e0211-9687-4dde-92ad-3e55dc3b0a1c" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-e9633e0f-d9ee-490b-9af1-6804c93fff4f</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-79fdd5e3-836e-431d-9b9e-7955db6f8beb" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-a48afc58-bfa9-4d94-8fdf-c1d468232543</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-5f1ba534-a9ac-4814-9456-52e918fde1e6" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-4d5b3d97-2073-4e7e-be76-a877035b2fa3</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-eacc7455-30e9-4975-afec-c216666e24c8" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ac397edc-0792-45d5-9668-aa276c0689d9</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-9af7c714-0a7e-4467-bc3f-3c7ff7e88ab7" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-f9b2aacb-1576-499e-9163-30683a66f95f</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-e2493c2f-c8c4-4ffb-af06-9b847416d326" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-cc1e1b93-1b96-49c8-9631-7847e7c3b49f</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-7d397080-2891-48bc-b1ef-bfc0d70bd0ee" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:05Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-06dc64d9-abb7-4fb9-b83d-ea42771d0f32</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+          </CHILDREN>
+        </SPECIFICATION>
+      </SPECIFICATIONS>
+    </REQ-IF-CONTENT>
+  </CORE-CONTENT>
+</REQ-IF>
