@@ -114,4 +114,4 @@ Do not add `plans/` or `reqif/` to `.gitignore`.
 - [x] Export each project and Path A library `.sdoc` to `reqif/<stem>.reqif` through StrictDoc MCP
 - [x] Import the ReqIF files into referenced Requirements Toolbox `.slreqx` sets
 - [x] Create Implement links from every named DevkitBench block to a mapped requirement; fail if any named block is unmapped
-- [ ] Generate `reqif/devkitbench-traceability.html` and confirm every named block has an Implement link
+- [x] Generate `reqif/devkitbench-traceability.html` and confirm every named block has an Implement link
