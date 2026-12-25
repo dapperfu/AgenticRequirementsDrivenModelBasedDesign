@@ -76,24 +76,26 @@ build script. Commit the result.
 
 ### 6. Hardware behavior still unverified (TD003)
 
-These patches build and pass the host tests. No board was flashed (by choice):
+These patches build and pass the host tests. TD003 stays **blocked**: no DEVKIT-MPC5744P is on
+USB (`lsusb` shows only the host hub, camera, fingerprint reader and Logitech receiver; no
+`ttyACM`/`ttyUSB`). Nothing was flashed.
+
+Still unverified on hardware:
 
 - UART alternate pins PF14/PF15 (`DK_UART_ALT_PINS`, LINFlexD_1 alternate routing)
 - eTimer capture duty from CPT2 on the opposite edge
+- eTimer COMPARE0/COMPARE1 at 1 Hz on PA7/PA8
 - Runtime jitter and response-time stamps in `dk_rt_prof_t`
 - Scheduler trace pads 84/85/86/87 (`DK_TRACE_SCHEDULER`)
 - XCP write rejection through `xcp_write_check`
 
-**Fix.** Run TD003 on a DEVKIT-MPC5744P. Check the pin, capture and trace signals with a scope or
-logic analyzer, and the XCP rejects with a calibration tool.
+**Fix.** Connect a DEVKIT-MPC5744P, then run TD003. Check the pin, capture and trace signals with a
+scope or logic analyzer, and the XCP rejects with a calibration tool.
 
-### 7. `make check` fails on the Trampoline runtime (existing before this work)
+### 7. `make check` and goil (closed)
 
-**Problem.** The Trampoline link fails because `build/tools/goil` is missing. FreeRTOS and
-bare-metal runtimes, and the host HAL/XCP tests, pass.
-
-**Fix.** Build goil as a `make check` prerequisite, or skip the Trampoline target when goil is not
-present.
+`make check` now fetches goil into `build/tools/goil` from the Trampoline README URL and MD5.
+Path A and Path B shared checks, including the Trampoline flash and RAM links, pass.
 
 ## Patches made on `dev/claude`
 
