@@ -70,6 +70,7 @@ meas = {
     'stm_now',            'uint32', 1
     'capture_valid',         'uint8',  2
     'can1_tx_count',         'uint32', 1
+    'can1_rx_overflow',      'uint32', 1
     'wdg_service_count',     'uint32', 1
     'init_done',             'uint8',  1
     };
