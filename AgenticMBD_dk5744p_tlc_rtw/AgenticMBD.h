@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 11:39:51 2026
+ * C source code generated on : Fri Dec 25 17:27:29 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -152,12 +152,12 @@ typedef struct {
 
 /* Block states (default storage) for system '<Root>' */
 typedef struct {
-  uint32_T Output_DSTATE;              /* '<S52>/Output' */
-  uint32_T Output_DSTATE_l;            /* '<S45>/Output' */
+  uint32_T Output_DSTATE;              /* '<S53>/Output' */
+  uint32_T Output_DSTATE_e;            /* '<S45>/Output' */
   uint32_T Output_DSTATE_i;            /* '<S34>/Output' */
   uint32_T Output_DSTATE_f;            /* '<S24>/Output' */
-  uint32_T Output_DSTATE_l4;           /* '<S16>/Output' */
-  uint32_T Output_DSTATE_n;            /* '<S9>/Output' */
+  uint32_T Output_DSTATE_ib;           /* '<S16>/Output' */
+  uint32_T Output_DSTATE_h;            /* '<S9>/Output' */
   real32_T RtDuty1_Buffer0;            /* '<Root>/RtDuty1' */
   real32_T RtDuty2_Buffer0;            /* '<Root>/RtDuty2' */
   real32_T RtDuty3_Buffer0;            /* '<Root>/RtDuty3' */
@@ -174,11 +174,12 @@ typedef struct {
   uint32_T RtAlive3_Buffer;            /* '<Root>/RtAlive3' */
   uint32_T RtAlive4_Buffer;            /* '<Root>/RtAlive4' */
   uint32_T n;                          /* '<S7>/UartLogic' */
+  uint32_T c;                          /* '<S7>/Can1Overflow' */
   uint32_T n_e;                        /* '<S7>/Can1Logic' */
   uint32_T txCount;                    /* '<S7>/Can1Logic' */
   uint32_T head;                       /* '<S4>/PotBuffer' */
   uint32_T mx;                         /* '<S2>/SlowTiming' */
-  uint32_T c;                          /* '<S1>/WdgCount' */
+  uint32_T c_p;                        /* '<S1>/WdgCount' */
   uint32_T lastAlive[6];               /* '<S1>/WatchdogHealth' */
   uint32_T lastMiss[6];                /* '<S1>/WatchdogHealth' */
   uint32_T held[6];                    /* '<S1>/StallInject' */
@@ -195,7 +196,7 @@ typedef struct {
   uint8_T lastCal;                     /* '<S3>/RgbControl' */
   uint8_T cnt1;                        /* '<S3>/RgbControl' */
   uint8_T cnt2;                        /* '<S3>/RgbControl' */
-  uint8_T c_i;                         /* '<S2>/HeartbeatCounter' */
+  uint8_T c_a;                         /* '<S2>/HeartbeatCounter' */
   boolean_T done_not_empty;            /* '<S4>/TraceEnter' */
   boolean_T st1;                       /* '<S3>/RgbControl' */
   boolean_T st2;                       /* '<S3>/RgbControl' */
@@ -252,6 +253,7 @@ extern DW_AgenticMBD_T AgenticMBD_DW;
 extern uint32_T uart_rx_count;         /* '<S7>/UartLogic' */
 extern uint32_T capture_hz[2];         /* '<S7>/CaptureCalc' */
 extern uint32_T capture_permille[2];   /* '<S7>/CaptureCalc' */
+extern uint32_T can1_rx_overflow;      /* '<S7>/Can1Overflow' */
 extern uint32_T can1_rx_count;         /* '<S7>/Can1Logic' */
 extern uint32_T can1_tx_count;         /* '<S7>/Can1Logic' */
 extern uint32_T stm_now;               /* '<S2>/StmEnd' */
@@ -411,14 +413,15 @@ extern RT_MODEL_AgenticMBD_T *const AgenticMBD_M;
  * '<S44>'  : 'AgenticMBD/Rate1ms_Xcp/TraceExit'
  * '<S45>'  : 'AgenticMBD/Rate20ms_Periph/AliveCounter'
  * '<S46>'  : 'AgenticMBD/Rate20ms_Periph/Can1Logic'
- * '<S47>'  : 'AgenticMBD/Rate20ms_Periph/CaptureCalc'
- * '<S48>'  : 'AgenticMBD/Rate20ms_Periph/CompareCal'
- * '<S49>'  : 'AgenticMBD/Rate20ms_Periph/UartLogic'
- * '<S50>'  : 'AgenticMBD/Rate20ms_Periph/AliveCounter/Increment Real World'
- * '<S51>'  : 'AgenticMBD/Rate20ms_Periph/AliveCounter/Wrap To Zero'
- * '<S52>'  : 'AgenticMBD/Rate5ms_Fast/AliveCounter'
- * '<S53>'  : 'AgenticMBD/Rate5ms_Fast/FastModel'
- * '<S54>'  : 'AgenticMBD/Rate5ms_Fast/AliveCounter/Increment Real World'
- * '<S55>'  : 'AgenticMBD/Rate5ms_Fast/AliveCounter/Wrap To Zero'
+ * '<S47>'  : 'AgenticMBD/Rate20ms_Periph/Can1Overflow'
+ * '<S48>'  : 'AgenticMBD/Rate20ms_Periph/CaptureCalc'
+ * '<S49>'  : 'AgenticMBD/Rate20ms_Periph/CompareCal'
+ * '<S50>'  : 'AgenticMBD/Rate20ms_Periph/UartLogic'
+ * '<S51>'  : 'AgenticMBD/Rate20ms_Periph/AliveCounter/Increment Real World'
+ * '<S52>'  : 'AgenticMBD/Rate20ms_Periph/AliveCounter/Wrap To Zero'
+ * '<S53>'  : 'AgenticMBD/Rate5ms_Fast/AliveCounter'
+ * '<S54>'  : 'AgenticMBD/Rate5ms_Fast/FastModel'
+ * '<S55>'  : 'AgenticMBD/Rate5ms_Fast/AliveCounter/Increment Real World'
+ * '<S56>'  : 'AgenticMBD/Rate5ms_Fast/AliveCounter/Wrap To Zero'
  */
 #endif                                 /* AgenticMBD_h_ */
