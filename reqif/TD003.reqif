@@ -1,0 +1,505 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd"><THE-HEADER>
+    <REQ-IF-HEADER IDENTIFIER="REQ-IF-HEADER-8eba0328-f070-44f1-ae00-b04ce11f8b0d">
+      <CREATION-TIME>2026-12-24T23:39:25.898425-05:00</CREATION-TIME>
+      <REQ-IF-TOOL-ID>strictdoc</REQ-IF-TOOL-ID>
+      <REQ-IF-VERSION>1.0</REQ-IF-VERSION>
+      <SOURCE-TOOL-ID>strictdoc</SOURCE-TOOL-ID>
+      <TITLE>Documentation export by StrictDoc</TITLE>
+    </REQ-IF-HEADER>
+  </THE-HEADER>
+  <CORE-CONTENT><REQ-IF-CONTENT><DATATYPES>
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_SINGLE_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:25Z" MAX-LENGTH="10000" />
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_MULTI_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:25Z" MAX-LENGTH="10000" />
+      </DATATYPES>
+      <SPEC-TYPES><SPECIFICATION-TYPE IDENTIFIER="SDOC_SPECIFICATION_TYPE_SINGLETON" LAST-CHANGE="2026-12-24T23:39:25.898425-05:00" LONG-NAME="SDOC_SPECIFICATION_TYPE_SINGLETON" />
+        <SPEC-OBJECT-TYPE IDENTIFIER="TEXT_af99357ab0124cbbba4dbebcfb038746" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TEXT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_af99357ab0124cbbba4dbebcfb038746_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_af99357ab0124cbbba4dbebcfb038746_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="REQUIREMENT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_LEVEL" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="STATUS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_TAGS" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TAGS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Name">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_RATIONALE" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="RATIONALE">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="NOTES">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        </SPEC-TYPES><SPEC-OBJECTS><SPEC-OBJECT IDENTIFIER="TEXT-c338a575-c839-480b-8bd9-3893c2b54880" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Target tests from design section 9. Wiring tests wait for IRS002. Quantitative pass limits that are still open stay BLOCKED under TP003.\n\nZieltests aus Design Abschnitt 9. Verdrahtungstests warten auf IRS002. Quantitative Bestehensgrenzen, die noch offen sind, bleiben unter TP003 BLOCKED.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>TEXT_af99357ab0124cbbba4dbebcfb038746_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>TEXT_af99357ab0124cbbba4dbebcfb038746</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-f1371fd1-03b5-4b5d-bfb7-cc49259586a1" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD301">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Pin review">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Check every IRS001 J pin against the Rev E schematic and mux tables. Confirm voltage, direction, ground, onboard POT, RGB pads, and switch pads. Pass if there are no conflicts and voltage and direction are confirmed. Wiring tests remain blocked until this test passes.\n\nJeden J-Pin aus IRS001 gegen das Rev-E-Schematic und die Mux-Tabellen pruefen. Spannung, Richtung, Masse, Onboard-POT, RGB-Pads und Schalter-Pads bestaetigen. Bestanden, wenn keine Konflikte bestehen und Spannung und Richtung bestaetigt sind. Verdrahtungstests bleiben blockiert, bis dieser Test besteht.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: inspection and continuity. Parent: IRS002.\n\nVerifikationsmethode: Inspektion und Durchgang. Parent: IRS002.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-774a6bdf-bb89-4beb-acad-d25ba7f78940" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD302">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="PWM sweep">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Probe PWM0 through PWM3. Sweep duty and frequency across the IRS012 ranges. Pass if measured values are within timer quantization and the recorded clock tolerance. BLOCKED until the clock tolerance is recorded.\n\nPWM0 bis PWM3 messen. Tastgrad und Frequenz ueber die Bereiche aus IRS012 variieren. Bestanden, wenn die Messwerte innerhalb der Timer-Quantisierung und der erfassten Takttoleranz liegen. BLOCKED, bis die Takttoleranz erfasst ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test, logic analyzer. Open parameter: clock tolerance. Parent: SRS006.\n\nVerifikationsmethode: Test, Logikanalysator. Offener Parameter: Takttoleranz. Parent: SRS006.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-6333d4d4-c6e8-4ac6-9971-0773e33e0a1c" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD303">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Capture loopback">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Connect J1-05 to J5-01 and J2-09 to J5-03 after TD301. Pass if capture_hz and capture_permille match the analyzer within the recorded capture resolution. BLOCKED until capture resolution is recorded.\n\nNach TD301 J1-05 mit J5-01 und J2-09 mit J5-03 verbinden. Bestanden, wenn capture_hz und capture_permille innerhalb der erfassten Capture-Aufloesung zum Analysator passen. BLOCKED, bis die Capture-Aufloesung erfasst ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Open parameter: capture resolution. Parent: SRS007.\n\nVerifikationsmethode: Test. Offener Parameter: Capture-Aufloesung. Parent: SRS007.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-3c6a79ee-0cac-49d1-8266-938bafc30dea" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD304">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="GPIO 16 patterns">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Connect J5-02/04/06/08 to J1-14/J4-02/04/08 after TD301. Drive all 16 gpio_out patterns. Pass if gpio_in matches every pattern.\n\nNach TD301 J5-02/04/06/08 mit J1-14/J4-02/04/08 verbinden. Alle 16 gpio_out-Muster treiben. Bestanden, wenn gpio_in jedem Muster entspricht.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: SRS007.\n\nVerifikationsmethode: Test. Parent: SRS007.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-b10ff77e-a6dd-4aa3-89fd-9fe0c5c176c6" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD305">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="External ADC known voltages">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Apply safe known voltages to ADC_EXT0 and ADC_EXT1 after confirming ADC reference and GPIO voltage. Pass if adc_ext is within the recorded ADC error budget. BLOCKED until that budget is recorded.\n\nNach Bestaetigung von ADC-Referenz und GPIO-Spannung sichere bekannte Spannungen an ADC_EXT0 und ADC_EXT1 anlegen. Bestanden, wenn adc_ext innerhalb des erfassten ADC-Fehlerbudgets liegt. BLOCKED, bis dieses Budget erfasst ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Open parameter: ADC error budget. Parent: SRS007.\n\nVerifikationsmethode: Test. Offener Parameter: ADC-Fehlerbudget. Parent: SRS007.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-81c7b259-0bdd-48e0-8b21-1abfc97fd02d" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD306">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="UART loopback pattern">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Connect J3-14 to J3-16 with echo disabled. Transmit a known pattern. Pass if the pattern is received once and uart_rx_count increments by the expected count.\n\nJ3-14 mit J3-16 verbinden, Echo deaktiviert. Ein bekanntes Muster senden. Bestanden, wenn das Muster einmal empfangen wird und uart_rx_count um den erwarteten Wert steigt.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: IRS006.\n\nVerifikationsmethode: Test. Parent: IRS006.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-233b5e9f-24c4-43c0-b4bf-4968582c0880" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD307">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="CAN heartbeat XCP and CAN1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Use transceivers and a terminated bus. Pass if the heartbeat sequence is valid, XCP CONNECT and DAQ succeed, and CAN1 RX/TX are verified with can1_rx_count updating.\n\nTransceiver und einen terminierten Bus verwenden. Bestanden, wenn die Heartbeat-Folge gueltig ist, XCP CONNECT und DAQ gelingen und CAN1 RX/TX mit aktualisiertem can1_rx_count verifiziert sind.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: SRS008.\n\nVerifikationsmethode: Test. Parent: SRS008.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-3fde0aaf-189c-4dd7-9574-5ba86eb2ce9d" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD308">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Scheduling traces and compare outputs">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Sweep workload and capture TRACE_ADC, TRACE_CONTROL, TRACE_SLOW, and TRACE_XCP in application and scheduler modes. Probe COMPARE0 and COMPARE1. Pass if high-priority rates meet recorded deadlines, slow overruns are counted, disabled mode produces no instrumentation edges, and compare frequencies match compare_hz within the recorded clock tolerance. BLOCKED until those budgets are recorded.\n\nWorkload variieren und TRACE_ADC, TRACE_CONTROL, TRACE_SLOW und TRACE_XCP in Application- und Scheduler-Modus aufzeichnen. COMPARE0 und COMPARE1 messen. Bestanden, wenn hochpriorisierte Raten die erfassten Deadlines einhalten, langsame Ueberlaeufe gezaehlt werden, der Disabled-Modus keine Instrumentierungsflanken erzeugt und Compare-Frequenzen innerhalb der erfassten Takttoleranz zu compare_hz passen. BLOCKED, bis diese Budgets erfasst sind.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test, logic analyzer. Parent: SRS014.\n\nVerifikationsmethode: Test, Logikanalysator. Parent: SRS014.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-9579482d-31ff-4c66-990a-6f52a9e11a77" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD309">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="RGB functional modes">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Exercise RGB modes 0, 1, and 2, SW1 cycle, and SW2 return to XCP mode after pad and polarity confirmation. Pass if modes match SRS016 and SSS009. BLOCKED until RGB polarity and switch pads are confirmed.\n\nRGB-Modi 0, 1 und 2, SW1-Weiterschaltung und SW2-Rueckkehr in den XCP-Modus nach Pad- und Polaritaetsbestaetigung ausueben. Bestanden, wenn die Modi SRS016 und SSS009 entsprechen. BLOCKED, bis RGB-Polaritaet und Schalter-Pads bestaetigt sind.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Open parameter: LED polarity and switch pads. Parent: SRS016.\n\nVerifikationsmethode: Test. Offener Parameter: LED-Polaritaet und Schalter-Pads. Parent: SRS016.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-04d6da94-4ed3-4389-9a7f-dd17c380d938" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD310">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Watchdog stall and safe outputs">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Confirm outputs initialize inactive. Stall a supervised task. Pass if watchdog servicing stops, reset cause is recorded, and outputs return to the safe inactive state. BLOCKED until watchdog timeout is confirmed.\n\nBestaetigen, dass Ausgaenge inaktiv initialisieren. Eine ueberwachte Task anhalten. Bestanden, wenn die Watchdog-Bedienung stoppt, die Reset-Ursache erfasst wird und die Ausgaenge in den sicheren inaktiven Zustand zurueckkehren. BLOCKED, bis das Watchdog-Timeout bestaetigt ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Open parameter: watchdog timeout. Parent: SRS017.\n\nVerifikationsmethode: Test. Offener Parameter: Watchdog-Timeout. Parent: SRS017.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-54c5afe4-3beb-46cd-8df2-acf59e81e0cc" LAST-CHANGE="2026-12-25T04:39:25Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="TD311">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Target algorithm acceptance">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Run POT-driven generated algorithms on the target at the defined rates with workload calibration. Pass if TLC-generated code is used and outputs match the host reference within the recorded numerical tolerance. BLOCKED until that tolerance is recorded.\n\nPOT-gesteuerte generierte Algorithmen auf dem Ziel mit den definierten Raten und Workload-Kalibrierung ausfuehren. Bestanden, wenn TLC-erzeugter Code verwendet wird und die Ausgaenge innerhalb der erfassten numerischen Toleranz zur Host-Referenz passen. BLOCKED, bis diese Toleranz erfasst ist.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Verification method: test. Parent: SRS015.\n\nVerifikationsmethode: Test. Parent: SRS015.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c_NOTES</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_f8db58e69dc247599df58f4ddfa1e94c</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        </SPEC-OBJECTS><SPECIFICATIONS><SPECIFICATION IDENTIFIER="SPECIFICATION-82deb855-067b-436e-99c8-427b649649cc" LAST-CHANGE="2026-12-25T04:39:25Z" LONG-NAME="TD003 Target Bring-up Tests">
+          <TYPE>
+            <SPECIFICATION-TYPE-REF>SDOC_SPECIFICATION_TYPE_SINGLETON</SPECIFICATION-TYPE-REF>
+          </TYPE>
+          <CHILDREN>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-57900c7a-8fd9-4ec8-b9aa-8a7cac54fc85" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>TEXT-c338a575-c839-480b-8bd9-3893c2b54880</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-22e9bfd5-6045-466b-9f1e-977f2c21c5ef" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-f1371fd1-03b5-4b5d-bfb7-cc49259586a1</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-4569182c-48e5-4f9d-974a-fd759828e464" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-774a6bdf-bb89-4beb-acad-d25ba7f78940</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-d57f895f-892c-416c-b894-7f9618210dfe" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-6333d4d4-c6e8-4ac6-9971-0773e33e0a1c</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-91103708-0487-4b1e-aea3-b90efd4aa641" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-3c6a79ee-0cac-49d1-8266-938bafc30dea</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-a1822e45-276f-4a1a-943d-69037daa8367" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-b10ff77e-a6dd-4aa3-89fd-9fe0c5c176c6</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-77ab9c91-73de-4f33-9178-2fb95b23969f" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-81c7b259-0bdd-48e0-8b21-1abfc97fd02d</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-820d283a-daec-4e75-85e8-43256783eb67" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-233b5e9f-24c4-43c0-b4bf-4968582c0880</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-10a7eed4-64d1-40c9-a32d-5dcd034b4a85" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-3fde0aaf-189c-4dd7-9574-5ba86eb2ce9d</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-a3a8212d-4139-45fb-a3b9-0c9bb4518c51" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-9579482d-31ff-4c66-990a-6f52a9e11a77</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-e10b00ba-261d-45ec-8384-b6f65aff836c" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-04d6da94-4ed3-4389-9a7f-dd17c380d938</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-1ad9cf10-639d-4f93-a4ec-d85331949598" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:25Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>REQUIREMENT-54c5afe4-3beb-46cd-8df2-acf59e81e0cc</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+          </CHILDREN>
+        </SPECIFICATION>
+        </SPECIFICATIONS></REQ-IF-CONTENT></CORE-CONTENT></REQ-IF>
