@@ -34,6 +34,7 @@ set_param(m, 'SystemTargetFile', 'devkit_MPC5744P_tlc.tlc');
 set_param(m, 'DkRuntime', 'FreeRTOS', 'DkMemory', 'Flash', 'DkGenerateDbc', 'off');
 
 buildConfig(m, lib);
+addCalStores(m);
 buildAdc(m, lib);
 buildFast(m);
 buildControl(m, lib);
@@ -111,7 +112,7 @@ end
 function buildFast(m)
 % 5 ms second-order IIR and PID. algorithm_out is the PID output times gain.
 s = newSub(m, 'Fast5ms', [260 180 440 260], 1, 1);
-constant(s, 'Gain', 'gain', 'single', 'Ts5ms', 0, 1);
+dsRead(s, 'Gain', 'gain', 'Ts5ms', 0, 1);
 mlFcn(s, 'IirPid', at(1, 0, 160, 80), [ ...
     'function y = iirPid(u, g)' newline ...
     '% Second-order IIR then PID on the normalized POT. State starts at zero.' newline ...
@@ -142,16 +143,16 @@ end
 function buildControl(m, lib)
 % 10 ms RGB, GPIO, PWM, Kalman, calibration clamp, watchdog kick, TRACE_CONTROL.
 s = newSub(m, 'Control10ms', [40 360 260 520], 3, 0);
-constant(s, 'RgbMode', 'rgb_mode', 'uint8', 'Ts10ms', 0, 0);
-constant(s, 'RgbR', 'rgb_r', 'uint8', 'Ts10ms', 0, 1);
-constant(s, 'RgbG', 'rgb_g', 'uint8', 'Ts10ms', 0, 2);
-constant(s, 'RgbB', 'rgb_b', 'uint8', 'Ts10ms', 0, 3);
-constant(s, 'Pwm', 'pwm', 'uint16', 'Ts10ms', 0, 4);
-constant(s, 'PwmHz', 'pwm_hz', 'uint32', 'Ts10ms', 0, 5);
-constant(s, 'GpioOut', 'gpio_out', 'uint8', 'Ts10ms', 0, 6);
-constant(s, 'Gain', 'gain', 'single', 'Ts10ms', 0, 7);
-constant(s, 'Workload', 'workload', 'uint32', 'Ts10ms', 0, 8);
-constant(s, 'CompareHz', 'compare_hz', 'uint32', 'Ts10ms', 0, 9);
+dsRead(s, 'RgbMode', 'rgb_mode', 'Ts10ms', 0, 0);
+dsRead(s, 'RgbR', 'rgb_r', 'Ts10ms', 0, 1);
+dsRead(s, 'RgbG', 'rgb_g', 'Ts10ms', 0, 2);
+dsRead(s, 'RgbB', 'rgb_b', 'Ts10ms', 0, 3);
+dsRead(s, 'Pwm', 'pwm', 'Ts10ms', 0, 4);
+dsRead(s, 'PwmHz', 'pwm_hz', 'Ts10ms', 0, 5);
+dsRead(s, 'GpioOut', 'gpio_out', 'Ts10ms', 0, 6);
+dsRead(s, 'Gain', 'gain', 'Ts10ms', 0, 7);
+dsRead(s, 'Workload', 'workload', 'Ts10ms', 0, 8);
+dsRead(s, 'CompareHz', 'compare_hz', 'Ts10ms', 0, 9);
 blk(s, [lib 'Board User Switch'], 'Sw1', at(0, 10, 120, 50), 'sw', 'SW1', 'sample_time', 'Ts10ms');
 blk(s, [lib 'Board User Switch'], 'Sw2', at(0, 11, 120, 50), 'sw', 'SW2', 'sample_time', 'Ts10ms');
 for k = 0:3
@@ -212,9 +213,17 @@ for k = 0:3
 end
 term(s, 'Kalman/1', 2, 8);
 term(s, 'In3/1', 2, 9);
-term(s, 'Clamp/8', 2, 0);
-term(s, 'Clamp/9', 2, 1);
-term(s, 'Clamp/10', 2, 2);
+% Write the restored IRS012 snapshot back so XCP reads reject out-of-range values.
+dsWrite(s, 'Clamp', 1, 'rgb_mode', 2, 0);
+dsWrite(s, 'Clamp', 2, 'rgb_r', 2, 1);
+dsWrite(s, 'Clamp', 3, 'rgb_g', 2, 2);
+dsWrite(s, 'Clamp', 4, 'rgb_b', 2, 3);
+dsWrite(s, 'Clamp', 5, 'pwm', 2, 4);
+dsWrite(s, 'Clamp', 6, 'pwm_hz', 2, 5);
+dsWrite(s, 'Clamp', 7, 'gpio_out', 2, 6);
+dsWrite(s, 'Clamp', 8, 'gain', 2, 7);
+dsWrite(s, 'Clamp', 9, 'workload', 2, 8);
+dsWrite(s, 'Clamp', 10, 'compare_hz', 2, 9);
 
 blk(s, [lib 'Board RGB LED Channel'], 'LedR', at(3, 4, 120, 40), 'color', 'Red', 'sample_time', 'Ts10ms');
 blk(s, [lib 'Board RGB LED Channel'], 'LedG', at(3, 5, 120, 40), 'color', 'Green', 'sample_time', 'Ts10ms');
@@ -278,7 +287,7 @@ blk(s, [lib 'eTimer Capture'], 'Cap0', at(0, 0, 130, 50), ...
     'module', 'eTimer_0', 'channel', 'Channel 0', 'sample_time', 'Ts20ms');
 blk(s, [lib 'eTimer Capture'], 'Cap1', at(0, 1, 130, 50), ...
     'module', 'eTimer_0', 'channel', 'Channel 1', 'sample_time', 'Ts20ms');
-constant(s, 'CompareHz', 'compare_hz', 'uint32', 'Ts20ms', 0, 2);
+dsRead(s, 'CompareHz', 'compare_hz', 'Ts20ms', 0, 2);
 mlFcn(s, 'CaptureHz', at(1, 0, 140, 70), [ ...
     'function [hz, duty] = captureHz(p0, p1, compareHz)' newline ...
     '% Convert capture period ticks to Hz. Duty stays 0. compareHz is unused at runtime.' newline ...
@@ -384,7 +393,7 @@ end
 function buildSlow(m, lib)
 % 100 ms FFT, 8x8 matrix, Newton solver, heartbeat increment and CAN 0x100.
 s = newSub(m, 'Slow100ms', [520 380 740 500], 1, 1);
-constant(s, 'Workload', 'workload', 'uint32', 'Ts100ms', 0, 1);
+dsRead(s, 'Workload', 'workload', 'Ts100ms', 0, 1);
 mlFcn(s, 'SlowAlg', at(1, 0, 160, 80), [ ...
     'function y = slowAlg(u, workload)' newline ...
     '% Buffer 128 POT samples, optional FFT, 8x8 multiply, and Newton solve.' newline ...
@@ -694,6 +703,44 @@ function constant(s, name, value, type, ts, col, row)
 w = max(70, 9 * numel(value) + 24);
 blk(s, 'simulink/Sources/Constant', name, at(col, row, w, 30), 'Value', value, ...
     'OutDataTypeStr', type, 'SampleTime', ts);
+end
+
+function addCalStores(m)
+% Purpose: Hold IRS012 calibrations in exported data stores so clamp can restore them.
+% Reference: plans/20261225_110341_devkitbench-sil-pytest.md
+stores = {
+    'rgb_mode', 'uint8', '0'
+    'rgb_r', 'uint8', '32'
+    'rgb_g', 'uint8', '0'
+    'rgb_b', 'uint8', '0'
+    'pwm', 'uint16', '[100; 250; 500; 750]'
+    'pwm_hz', 'uint32', '[1000; 2000; 3000; 4000]'
+    'compare_hz', 'uint32', '[100; 200]'
+    'gpio_out', 'uint8', '0'
+    'gain', 'single', '1'
+    'workload', 'uint32', '64'
+    };
+for k = 1:size(stores, 1)
+    name = stores{k, 1};
+    blkPath = [m '/DSM_' name];
+    add_block('simulink/Signal Routing/Data Store Memory', blkPath, ...
+        'DataStoreName', name, 'InitialValue', stores{k, 3}, ...
+        'OutDataTypeStr', stores{k, 2}, ...
+        'Position', [40 + 90 * (k - 1), 700, 120 + 90 * (k - 1), 730]);
+    set_param(blkPath, 'StateStorageClass', 'ExportedGlobal');
+end
+end
+
+function dsRead(s, name, store, ts, col, row)
+blk(s, 'simulink/Signal Routing/Data Store Read', name, at(col, row, 90, 30), ...
+    'DataStoreName', store, 'SampleTime', ts);
+end
+
+function dsWrite(s, src, port, store, col, row)
+name = ['DSW_' store];
+blk(s, 'simulink/Signal Routing/Data Store Write', name, at(col, row, 90, 30), ...
+    'DataStoreName', store);
+wire(s, sprintf('%s/%d', src, port), [name '/1']);
 end
 
 function wire(s, a, b)
