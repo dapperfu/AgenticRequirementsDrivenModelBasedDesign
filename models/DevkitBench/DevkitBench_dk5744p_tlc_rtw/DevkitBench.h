@@ -6,9 +6,9 @@
  *
  * Code generation for model "DevkitBench".
  *
- * Model version              : 1.2
+ * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 00:09:24 2026
+ * C source code generated on : Fri Dec 25 11:46:55 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -57,19 +57,19 @@
 typedef struct {
   uint32_T Cap0_o1;                    /* '<S5>/Cap0' */
   uint32_T Cap1_o1;                    /* '<S5>/Cap1' */
+  uint32_T TmpRTBAtSlowAlgInport2;     /* '<S6>/Workload' */
+  uint32_T Stm_o1;                     /* '<S6>/Stm' */
   uint32_T Pit_o1;                     /* '<S3>/Pit' */
   uint32_T ResetCause_o1;              /* '<S3>/ResetCause' */
-  uint32_T Stm_o1;                     /* '<S3>/Stm' */
-  uint32_T TmpRTBAtSlowAlgInport2;     /* '<S6>/Workload' */
   uint32_T hz;                         /* '<S2>/Duty3' */
-  uint32_T hz_f;                       /* '<S2>/Duty2' */
-  uint32_T hz_j;                       /* '<S2>/Duty1' */
-  uint32_T hz_m;                       /* '<S2>/Duty0' */
+  uint32_T hz_l;                       /* '<S2>/Duty2' */
+  uint32_T hz_g;                       /* '<S2>/Duty1' */
+  uint32_T hz_a;                       /* '<S2>/Duty0' */
   real32_T TmpRTBAtIirPidInport2;      /* '<S4>/Gain' */
   real32_T duty;                       /* '<S2>/Duty3' */
-  real32_T duty_g;                     /* '<S2>/Duty2' */
-  real32_T duty_d;                     /* '<S2>/Duty1' */
-  real32_T duty_n;                     /* '<S2>/Duty0' */
+  real32_T duty_c;                     /* '<S2>/Duty2' */
+  real32_T duty_n;                     /* '<S2>/Duty1' */
+  real32_T duty_j;                     /* '<S2>/Duty0' */
   uint16_T AdcExt0_o1;                 /* '<S1>/AdcExt0' */
   uint16_T AdcExt1_o1;                 /* '<S1>/AdcExt1' */
   uint16_T Pot_o1;                     /* '<S1>/Pot' */
@@ -91,14 +91,14 @@ typedef struct {
   uint8_T UartTx_o1;                   /* '<S5>/UartTx' */
   uint8_T UartTx_o2;                   /* '<S5>/UartTx' */
   uint8_T TraceSlow;                   /* '<Root>/TraceSlow' */
-  uint8_T Pit_o2;                      /* '<S3>/Pit' */
-  uint8_T ResetCause_o2;               /* '<S3>/ResetCause' */
-  uint8_T Stm_o2;                      /* '<S3>/Stm' */
+  uint8_T Stm_o2;                      /* '<S6>/Stm' */
   uint8_T HbTx;                        /* '<S6>/HbTx' */
   uint8_T data[8];                     /* '<S6>/Heartbeat' */
   uint8_T d[8];                        /* '<S5>/UartPack' */
   uint8_T n;                           /* '<S5>/UartPack' */
-  uint8_T d_h[8];                      /* '<S5>/Can1Pack' */
+  uint8_T d_e[8];                      /* '<S5>/Can1Pack' */
+  uint8_T Pit_o2;                      /* '<S3>/Pit' */
+  uint8_T ResetCause_o2;               /* '<S3>/ResetCause' */
   uint8_T mode;                        /* '<S2>/Clamp' */
   uint8_T r;                           /* '<S2>/Clamp' */
   uint8_T g;                           /* '<S2>/Clamp' */
@@ -166,10 +166,12 @@ typedef struct {
   real32_T p;                          /* '<S2>/Kalman' */
   real32_T lastGain;                   /* '<S2>/Clamp' */
   uint32_T TmpRTBAtSlowAlgInport2_Buffer0;/* synthesized block */
+  uint32_T last;                       /* '<S6>/SlowMiss' */
+  uint32_T nMiss;                      /* '<S6>/SlowMiss' */
   uint32_T idx;                        /* '<S6>/SlowAlg' */
   uint32_T c;                          /* '<S5>/UartCount' */
-  uint32_T c_h;                        /* '<S5>/Can1Count' */
-  uint32_T last;                       /* '<S3>/Timing' */
+  uint32_T c_d;                        /* '<S5>/Can1Count' */
+  uint32_T last_l;                     /* '<S3>/Timing' */
   uint32_T slowMax;                    /* '<S3>/Timing' */
   uint32_T slowN;                      /* '<S3>/Timing' */
   uint32_T missN;                      /* '<S3>/Timing' */
@@ -182,7 +184,7 @@ typedef struct {
   boolean_T TraceXcpState_DSTATE;      /* '<Root>/TraceXcpState' */
   boolean_T TraceSlowState_DSTATE;     /* '<Root>/TraceSlowState' */
   uint8_T TmpRTBAtControl10msInport2_Buff;/* synthesized block */
-  uint8_T c_a;                         /* '<S6>/Heartbeat' */
+  uint8_T c_o;                         /* '<S6>/Heartbeat' */
   uint8_T mode_Buffer0;                /* synthesized block */
   uint8_T r_Buffer0;                   /* synthesized block */
   uint8_T g_Buffer0;                   /* synthesized block */
@@ -193,6 +195,7 @@ typedef struct {
   uint8_T step;                        /* '<S2>/RgbGpio' */
   uint8_T lastMode;                    /* '<S2>/Clamp' */
   uint8_T lastGpio;                    /* '<S2>/Clamp' */
+  boolean_T last_not_empty;            /* '<S6>/SlowMiss' */
   boolean_T TmpRTBAtRgbGpioInport7_Buffer0;/* synthesized block */
   boolean_T TmpRTBAtRgbGpioInport8_Buffer0;/* synthesized block */
   boolean_T TmpRTBAtRgbGpioInport9_Buffer0;/* synthesized block */
@@ -214,6 +217,9 @@ struct P_DevkitBench_T_ {
                           /* Computed Parameter: TmpRTBAtIirPidInport2_InitialCo
                            * Referenced by:
                            */
+  real32_T DSM_gain_InitialValue;   /* Computed Parameter: DSM_gain_InitialValue
+                                     * Referenced by: '<Root>/DSM_gain'
+                                     */
   real32_T DutyHalf_Value;             /* Expression: single(0.5)
                                         * Referenced by: '<S5>/DutyHalf'
                                         */
@@ -221,6 +227,21 @@ struct P_DevkitBench_T_ {
                           /* Computed Parameter: TmpRTBAtSlowAlgInport2_InitialC
                            * Referenced by:
                            */
+  uint32_T DSM_compare_hz_InitialValue[2];
+                              /* Computed Parameter: DSM_compare_hz_InitialValue
+                               * Referenced by: '<Root>/DSM_compare_hz'
+                               */
+  uint32_T DSM_pwm_hz_InitialValue[4];
+                                  /* Computed Parameter: DSM_pwm_hz_InitialValue
+                                   * Referenced by: '<Root>/DSM_pwm_hz'
+                                   */
+  uint32_T DSM_workload_InitialValue;
+                                /* Computed Parameter: DSM_workload_InitialValue
+                                 * Referenced by: '<Root>/DSM_workload'
+                                 */
+  uint16_T DSM_pwm_InitialValue[4];  /* Computed Parameter: DSM_pwm_InitialValue
+                                      * Referenced by: '<Root>/DSM_pwm'
+                                      */
   boolean_T TmpRTBAtRgbGpioInport7_InitialC;
                           /* Computed Parameter: TmpRTBAtRgbGpioInport7_InitialC
                            * Referenced by:
@@ -279,6 +300,23 @@ struct P_DevkitBench_T_ {
   uint8_T HbZero_Value;                /* Computed Parameter: HbZero_Value
                                         * Referenced by: '<Root>/HbZero'
                                         */
+  uint8_T DSM_gpio_out_InitialValue;
+                                /* Computed Parameter: DSM_gpio_out_InitialValue
+                                 * Referenced by: '<Root>/DSM_gpio_out'
+                                 */
+  uint8_T DSM_rgb_b_InitialValue;  /* Computed Parameter: DSM_rgb_b_InitialValue
+                                    * Referenced by: '<Root>/DSM_rgb_b'
+                                    */
+  uint8_T DSM_rgb_g_InitialValue;  /* Computed Parameter: DSM_rgb_g_InitialValue
+                                    * Referenced by: '<Root>/DSM_rgb_g'
+                                    */
+  uint8_T DSM_rgb_mode_InitialValue;
+                                /* Computed Parameter: DSM_rgb_mode_InitialValue
+                                 * Referenced by: '<Root>/DSM_rgb_mode'
+                                 */
+  uint8_T DSM_rgb_r_InitialValue;  /* Computed Parameter: DSM_rgb_r_InitialValue
+                                    * Referenced by: '<Root>/DSM_rgb_r'
+                                    */
 };
 
 /* Real-time Model Data Structure */
@@ -321,13 +359,13 @@ extern DW_DevkitBench_T DevkitBench_DW;
  * these signals and export their symbols.
  *
  */
+extern uint32_T slow_overruns;         /* '<S6>/SlowMiss' */
 extern uint32_T uart_rx_count;         /* '<S5>/UartCount' */
 extern uint32_T capture_hz[2];         /* '<S5>/CaptureHz' */
 extern uint32_T capture_permille[2];   /* '<S5>/CaptureHz' */
 extern uint32_T can1_rx_count;         /* '<S5>/Can1Count' */
 extern uint32_T slow_ticks;            /* '<S3>/Timing' */
 extern uint32_T slow_max_ticks;        /* '<S3>/Timing' */
-extern uint32_T slow_overruns;         /* '<S3>/Timing' */
 extern uint32_T task_response_us[6];   /* '<S3>/Timing' */
 extern uint32_T task_max_us[6];        /* '<S3>/Timing' */
 extern uint32_T task_deadline_miss[6]; /* '<S3>/Timing' */
@@ -341,49 +379,23 @@ extern uint8_T heartbeat;              /* '<S6>/Heartbeat' */
 extern uint8_T gpio_in;                /* '<S2>/RgbGpio' */
 
 /*
- * Exported Global Parameters
+ * Exported States
  *
- * Note: Exported global parameters are tunable parameters with an exported
- * global storage class designation.  Code generation will declare the memory for
- * these parameters and exports their symbols.
+ * Note: Exported states are block states with an exported global
+ * storage class designation.  Code generation will declare the memory for these
+ * states and exports their symbols.
  *
  */
-extern real32_T gain;                  /* Variable: gain
-                                        * Referenced by:
-                                        *   '<S2>/Gain'
-                                        *   '<S4>/Gain'
-                                        */
-extern uint32_T compare_hz[2];         /* Variable: compare_hz
-                                        * Referenced by:
-                                        *   '<S2>/CompareHz'
-                                        *   '<S5>/CompareHz'
-                                        */
-extern uint32_T pwm_hz[4];             /* Variable: pwm_hz
-                                        * Referenced by: '<S2>/PwmHz'
-                                        */
-extern uint32_T workload;              /* Variable: workload
-                                        * Referenced by:
-                                        *   '<S2>/Workload'
-                                        *   '<S6>/Workload'
-                                        */
-extern uint16_T pwm[4];                /* Variable: pwm
-                                        * Referenced by: '<S2>/Pwm'
-                                        */
-extern uint8_T gpio_out;               /* Variable: gpio_out
-                                        * Referenced by: '<S2>/GpioOut'
-                                        */
-extern uint8_T rgb_b;                  /* Variable: rgb_b
-                                        * Referenced by: '<S2>/RgbB'
-                                        */
-extern uint8_T rgb_g;                  /* Variable: rgb_g
-                                        * Referenced by: '<S2>/RgbG'
-                                        */
-extern uint8_T rgb_mode;               /* Variable: rgb_mode
-                                        * Referenced by: '<S2>/RgbMode'
-                                        */
-extern uint8_T rgb_r;                  /* Variable: rgb_r
-                                        * Referenced by: '<S2>/RgbR'
-                                        */
+extern real32_T gain;                  /* '<Root>/DSM_gain' */
+extern uint32_T compare_hz[2];         /* '<Root>/DSM_compare_hz' */
+extern uint32_T pwm_hz[4];             /* '<Root>/DSM_pwm_hz' */
+extern uint32_T workload;              /* '<Root>/DSM_workload' */
+extern uint16_T pwm[4];                /* '<Root>/DSM_pwm' */
+extern uint8_T gpio_out;               /* '<Root>/DSM_gpio_out' */
+extern uint8_T rgb_b;                  /* '<Root>/DSM_rgb_b' */
+extern uint8_T rgb_g;                  /* '<Root>/DSM_rgb_g' */
+extern uint8_T rgb_mode;               /* '<Root>/DSM_rgb_mode' */
+extern uint8_T rgb_r;                  /* '<Root>/DSM_rgb_r' */
 
 /* Model entry point functions */
 extern void DevkitBench_initialize(void);
@@ -437,5 +449,6 @@ extern RT_MODEL_DevkitBench_T *const DevkitBench_M;
  * '<S22>'  : 'DevkitBench/Periph20ms/UartPack'
  * '<S23>'  : 'DevkitBench/Slow100ms/Heartbeat'
  * '<S24>'  : 'DevkitBench/Slow100ms/SlowAlg'
+ * '<S25>'  : 'DevkitBench/Slow100ms/SlowMiss'
  */
 #endif                                 /* DevkitBench_h_ */

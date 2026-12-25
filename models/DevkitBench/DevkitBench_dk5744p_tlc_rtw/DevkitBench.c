@@ -6,9 +6,9 @@
  *
  * Code generation for model "DevkitBench".
  *
- * Model version              : 1.2
+ * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 00:09:24 2026
+ * C source code generated on : Fri Dec 25 11:46:55 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -25,6 +25,7 @@
 #include "rt_nonfinite.h"
 
 /* Exported block signals */
+uint32_T XCP_MEAS(slow_overruns, "xcp");                /* '<S6>/SlowMiss' */
 uint32_T XCP_MEAS(uart_rx_count, "xcp");                /* '<S5>/UartCount' */
 extern __typeof__(capture_hz) XCP_MEAS(capture_hz, "xcp");
 uint32_T capture_hz[2];                /* '<S5>/CaptureHz' */
@@ -33,7 +34,6 @@ uint32_T capture_permille[2];          /* '<S5>/CaptureHz' */
 uint32_T XCP_MEAS(can1_rx_count, "xcp");                /* '<S5>/Can1Count' */
 uint32_T XCP_MEAS(slow_ticks, "xcp");                   /* '<S3>/Timing' */
 uint32_T XCP_MEAS(slow_max_ticks, "xcp");               /* '<S3>/Timing' */
-uint32_T XCP_MEAS(slow_overruns, "xcp");                /* '<S3>/Timing' */
 extern __typeof__(task_response_us) XCP_MEAS(task_response_us, "xcp");
 uint32_T task_response_us[6];          /* '<S3>/Timing' */
 extern __typeof__(task_max_us) XCP_MEAS(task_max_us, "xcp");
@@ -53,56 +53,17 @@ uint16_T adc_ext[2];                   /* '<S1>/PackAdc' */
 uint8_T XCP_MEAS(heartbeat, "xcp");                     /* '<S6>/Heartbeat' */
 uint8_T XCP_MEAS(gpio_in, "xcp");                       /* '<S2>/RgbGpio' */
 
-/* Exported block parameters */
-extern __typeof__(gain) XCP_CAL(gain);
-real32_T gain = 1.0F;                  /* Variable: gain
-                                        * Referenced by:
-                                        *   '<S2>/Gain'
-                                        *   '<S4>/Gain'
-                                        */
-extern __typeof__(compare_hz) XCP_CAL(compare_hz);
-uint32_T compare_hz[2] = { 100U, 200U } ;/* Variable: compare_hz
-                                          * Referenced by:
-                                          *   '<S2>/CompareHz'
-                                          *   '<S5>/CompareHz'
-                                          */
-
-extern __typeof__(pwm_hz) XCP_CAL(pwm_hz);
-uint32_T pwm_hz[4] = { 1000U, 2000U, 3000U, 4000U } ;/* Variable: pwm_hz
-                                                      * Referenced by: '<S2>/PwmHz'
-                                                      */
-
-extern __typeof__(workload) XCP_CAL(workload);
-uint32_T workload = 64U;               /* Variable: workload
-                                        * Referenced by:
-                                        *   '<S2>/Workload'
-                                        *   '<S6>/Workload'
-                                        */
-extern __typeof__(pwm) XCP_CAL(pwm);
-uint16_T pwm[4] = { 100U, 250U, 500U, 750U } ;/* Variable: pwm
-                                               * Referenced by: '<S2>/Pwm'
-                                               */
-
-extern __typeof__(gpio_out) XCP_CAL(gpio_out);
-uint8_T gpio_out = 0U;                 /* Variable: gpio_out
-                                        * Referenced by: '<S2>/GpioOut'
-                                        */
-extern __typeof__(rgb_b) XCP_CAL(rgb_b);
-uint8_T rgb_b = 0U;                    /* Variable: rgb_b
-                                        * Referenced by: '<S2>/RgbB'
-                                        */
-extern __typeof__(rgb_g) XCP_CAL(rgb_g);
-uint8_T rgb_g = 0U;                    /* Variable: rgb_g
-                                        * Referenced by: '<S2>/RgbG'
-                                        */
-extern __typeof__(rgb_mode) XCP_CAL(rgb_mode);
-uint8_T rgb_mode = 0U;                 /* Variable: rgb_mode
-                                        * Referenced by: '<S2>/RgbMode'
-                                        */
-extern __typeof__(rgb_r) XCP_CAL(rgb_r);
-uint8_T rgb_r = 32U;                   /* Variable: rgb_r
-                                        * Referenced by: '<S2>/RgbR'
-                                        */
+/* Exported block states */
+real32_T gain;                         /* '<Root>/DSM_gain' */
+uint32_T compare_hz[2];                /* '<Root>/DSM_compare_hz' */
+uint32_T pwm_hz[4];                    /* '<Root>/DSM_pwm_hz' */
+uint32_T workload;                     /* '<Root>/DSM_workload' */
+uint16_T pwm[4];                       /* '<Root>/DSM_pwm' */
+uint8_T gpio_out;                      /* '<Root>/DSM_gpio_out' */
+uint8_T rgb_b;                         /* '<Root>/DSM_rgb_b' */
+uint8_T rgb_g;                         /* '<Root>/DSM_rgb_g' */
+uint8_T rgb_mode;                      /* '<Root>/DSM_rgb_mode' */
+uint8_T rgb_r;                         /* '<Root>/DSM_rgb_r' */
 
 /* Block signals (default storage) */
 B_DevkitBench_T DevkitBench_B;
@@ -893,7 +854,7 @@ void DevkitBench_step1(void)           /* Sample time: [0.005s, 0.0s] */
   real32_T rtb_Gain;
 
   /* Outputs for Atomic SubSystem: '<Root>/Fast5ms' */
-  /* Constant: '<S4>/Gain' */
+  /* DataStoreRead: '<S4>/Gain' */
   rtb_Gain = gain;
 
   /* RateTransition generated from: '<S4>/IirPid' */
@@ -906,7 +867,14 @@ void DevkitBench_step1(void)           /* Sample time: [0.005s, 0.0s] */
 void DevkitBench_step2(void)           /* Sample time: [0.01s, 0.0s] */
 {
   int32_T k;
-  uint32_T pwm_hz_0;
+  real32_T rtb_gainOut;
+  uint32_T rtb_compareHz_idx_0;
+  uint32_T rtb_compareHz_idx_1;
+  uint32_T rtb_pwmHz_idx_0;
+  uint32_T rtb_pwmHz_idx_1;
+  uint32_T rtb_pwmHz_idx_2;
+  uint32_T rtb_pwmHz_idx_3;
+  uint32_T rtb_workload;
   uint16_T rtb_pwm_idx_0;
   uint16_T rtb_pwm_idx_1;
   uint16_T rtb_pwm_idx_2;
@@ -920,27 +888,31 @@ void DevkitBench_step2(void)           /* Sample time: [0.01s, 0.0s] */
 
   /* Outputs for Atomic SubSystem: '<Root>/Control10ms' */
   /* MATLAB Function: '<S2>/Clamp' incorporates:
-   *  Constant: '<S2>/CompareHz'
-   *  Constant: '<S2>/Gain'
-   *  Constant: '<S2>/GpioOut'
-   *  Constant: '<S2>/Pwm'
-   *  Constant: '<S2>/PwmHz'
-   *  Constant: '<S2>/RgbB'
-   *  Constant: '<S2>/RgbG'
-   *  Constant: '<S2>/RgbMode'
-   *  Constant: '<S2>/RgbR'
-   *  Constant: '<S2>/Workload'
+   *  DataStoreRead: '<S2>/CompareHz'
+   *  DataStoreRead: '<S2>/Gain'
+   *  DataStoreRead: '<S2>/GpioOut'
+   *  DataStoreRead: '<S2>/Pwm'
+   *  DataStoreRead: '<S2>/PwmHz'
+   *  DataStoreRead: '<S2>/RgbB'
+   *  DataStoreRead: '<S2>/RgbG'
+   *  DataStoreRead: '<S2>/RgbMode'
+   *  DataStoreRead: '<S2>/RgbR'
+   *  DataStoreRead: '<S2>/Workload'
    */
   rtb_mode = DevkitBench_DW.lastMode;
   rtb_pwm_idx_0 = DevkitBench_DW.lastPwm[0];
-  DevkitBench_B.hz_m = DevkitBench_DW.lastPwmHz[0];
+  rtb_pwmHz_idx_0 = DevkitBench_DW.lastPwmHz[0];
   rtb_pwm_idx_1 = DevkitBench_DW.lastPwm[1];
-  DevkitBench_B.hz_j = DevkitBench_DW.lastPwmHz[1];
+  rtb_pwmHz_idx_1 = DevkitBench_DW.lastPwmHz[1];
   rtb_pwm_idx_2 = DevkitBench_DW.lastPwm[2];
-  DevkitBench_B.hz_f = DevkitBench_DW.lastPwmHz[2];
+  rtb_pwmHz_idx_2 = DevkitBench_DW.lastPwmHz[2];
   rtb_pwm_idx_3 = DevkitBench_DW.lastPwm[3];
-  DevkitBench_B.hz = DevkitBench_DW.lastPwmHz[3];
+  rtb_pwmHz_idx_3 = DevkitBench_DW.lastPwmHz[3];
   rtb_gpio = DevkitBench_DW.lastGpio;
+  rtb_gainOut = DevkitBench_DW.lastGain;
+  rtb_workload = DevkitBench_DW.lastWorkload;
+  rtb_compareHz_idx_0 = DevkitBench_DW.lastCompare[0];
+  rtb_compareHz_idx_1 = DevkitBench_DW.lastCompare[1];
   if (rgb_mode <= 2) {
     rtb_mode = rgb_mode;
     DevkitBench_DW.lastMode = rgb_mode;
@@ -963,20 +935,19 @@ void DevkitBench_step2(void)           /* Sample time: [0.01s, 0.0s] */
 
   okPwm = true;
   for (k = 0; k < 4; k++) {
-    pwm_hz_0 = pwm_hz[k];
-    if ((pwm_hz_0 < 1U) || (pwm_hz_0 > 20000U)) {
+    if ((pwm_hz[k] < 1U) || (pwm_hz[k] > 20000U)) {
       okPwm = false;
     }
   }
 
   if (okPwm) {
-    DevkitBench_B.hz_m = pwm_hz[0];
+    rtb_pwmHz_idx_0 = pwm_hz[0];
     DevkitBench_DW.lastPwmHz[0] = pwm_hz[0];
-    DevkitBench_B.hz_j = pwm_hz[1];
+    rtb_pwmHz_idx_1 = pwm_hz[1];
     DevkitBench_DW.lastPwmHz[1] = pwm_hz[1];
-    DevkitBench_B.hz_f = pwm_hz[2];
+    rtb_pwmHz_idx_2 = pwm_hz[2];
     DevkitBench_DW.lastPwmHz[2] = pwm_hz[2];
-    DevkitBench_B.hz = pwm_hz[3];
+    rtb_pwmHz_idx_3 = pwm_hz[3];
     DevkitBench_DW.lastPwmHz[3] = pwm_hz[3];
   }
 
@@ -987,39 +958,95 @@ void DevkitBench_step2(void)           /* Sample time: [0.01s, 0.0s] */
 
   if (!rtIsInfF(gain) && !rtIsNaNF(gain) && ((gain >= 0.0F) && (gain <= 10.0F)))
   {
+    rtb_gainOut = gain;
     DevkitBench_DW.lastGain = gain;
   }
 
   if (workload <= 256U) {
+    rtb_workload = workload;
     DevkitBench_DW.lastWorkload = workload;
   }
 
   okPwm = true;
   for (k = 0; k < 2; k++) {
-    pwm_hz_0 = compare_hz[k];
-    if ((pwm_hz_0 < 1U) || (pwm_hz_0 > 20000U)) {
+    if ((compare_hz[k] < 1U) || (compare_hz[k] > 20000U)) {
       okPwm = false;
     }
   }
 
   if (okPwm) {
+    rtb_compareHz_idx_0 = compare_hz[0];
+    rtb_compareHz_idx_1 = compare_hz[1];
     DevkitBench_DW.lastCompare[0] = compare_hz[0];
     DevkitBench_DW.lastCompare[1] = compare_hz[1];
   }
 
   /* End of MATLAB Function: '<S2>/Clamp' */
 
+  /* DataStoreWrite: '<S2>/DSW_compare_hz' */
+  compare_hz[0] = rtb_compareHz_idx_0;
+  compare_hz[1] = rtb_compareHz_idx_1;
+
+  /* DataStoreWrite: '<S2>/DSW_gain' */
+  gain = rtb_gainOut;
+
+  /* DataStoreWrite: '<S2>/DSW_gpio_out' */
+  gpio_out = rtb_gpio;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm' */
+  pwm[0] = rtb_pwm_idx_0;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm_hz' */
+  pwm_hz[0] = rtb_pwmHz_idx_0;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm' */
+  pwm[1] = rtb_pwm_idx_1;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm_hz' */
+  pwm_hz[1] = rtb_pwmHz_idx_1;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm' */
+  pwm[2] = rtb_pwm_idx_2;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm_hz' */
+  pwm_hz[2] = rtb_pwmHz_idx_2;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm' */
+  pwm[3] = rtb_pwm_idx_3;
+
+  /* DataStoreWrite: '<S2>/DSW_pwm_hz' */
+  pwm_hz[3] = rtb_pwmHz_idx_3;
+
+  /* DataStoreWrite: '<S2>/DSW_rgb_b' */
+  rgb_b = rtb_b;
+
+  /* DataStoreWrite: '<S2>/DSW_rgb_g' */
+  rgb_g = rtb_g;
+
+  /* DataStoreWrite: '<S2>/DSW_rgb_mode' */
+  rgb_mode = rtb_mode;
+
+  /* DataStoreWrite: '<S2>/DSW_rgb_r' */
+  rgb_r = rtb_r;
+
+  /* DataStoreWrite: '<S2>/DSW_workload' */
+  workload = rtb_workload;
+
   /* MATLAB Function: '<S2>/Duty0' */
-  DevkitBench_B.duty_n = (real32_T)rtb_pwm_idx_0 / 1000.0F;
+  DevkitBench_B.duty_j = (real32_T)rtb_pwm_idx_0 / 1000.0F;
+  DevkitBench_B.hz_a = rtb_pwmHz_idx_0;
 
   /* MATLAB Function: '<S2>/Duty1' */
-  DevkitBench_B.duty_d = (real32_T)rtb_pwm_idx_1 / 1000.0F;
+  DevkitBench_B.duty_n = (real32_T)rtb_pwm_idx_1 / 1000.0F;
+  DevkitBench_B.hz_g = rtb_pwmHz_idx_1;
 
   /* MATLAB Function: '<S2>/Duty2' */
-  DevkitBench_B.duty_g = (real32_T)rtb_pwm_idx_2 / 1000.0F;
+  DevkitBench_B.duty_c = (real32_T)rtb_pwm_idx_2 / 1000.0F;
+  DevkitBench_B.hz_l = rtb_pwmHz_idx_2;
 
   /* MATLAB Function: '<S2>/Duty3' */
   DevkitBench_B.duty = (real32_T)rtb_pwm_idx_3 / 1000.0F;
+  DevkitBench_B.hz = rtb_pwmHz_idx_3;
 
   /* S-Function (sfun_dk5744p_digital_input): '<S2>/GpioIn0' */
   /* DK-0002 SIUL2 Digital Input */
@@ -1113,20 +1140,20 @@ void DevkitBench_step2(void)           /* Sample time: [0.01s, 0.0s] */
   /* S-Function (sfun_dk5744p_flexpwm_output): '<S2>/Pwm0' */
   /* DK-0015 FlexPWM Output */
   dk_blk_flexpwm_output_step((uint8_t)0U, (uint8_t)0U, (uint8_t)0U, (uint16_t)
-    58U, (uint32_t)1000U, (float)DevkitBench_B.duty_n, (uint32_t)
-    DevkitBench_B.hz_m, (uint8_t *)&DevkitBench_B.Pwm0);
+    58U, (uint32_t)1000U, (float)DevkitBench_B.duty_j, (uint32_t)
+    DevkitBench_B.hz_a, (uint8_t *)&DevkitBench_B.Pwm0);
 
   /* S-Function (sfun_dk5744p_flexpwm_output): '<S2>/Pwm1' */
   /* DK-0015 FlexPWM Output */
   dk_blk_flexpwm_output_step((uint8_t)0U, (uint8_t)1U, (uint8_t)0U, (uint16_t)
-    39U, (uint32_t)2000U, (float)DevkitBench_B.duty_d, (uint32_t)
-    DevkitBench_B.hz_j, (uint8_t *)&DevkitBench_B.Pwm1);
+    39U, (uint32_t)2000U, (float)DevkitBench_B.duty_n, (uint32_t)
+    DevkitBench_B.hz_g, (uint8_t *)&DevkitBench_B.Pwm1);
 
   /* S-Function (sfun_dk5744p_flexpwm_output): '<S2>/Pwm2' */
   /* DK-0015 FlexPWM Output */
   dk_blk_flexpwm_output_step((uint8_t)0U, (uint8_t)2U, (uint8_t)0U, (uint16_t)
-    99U, (uint32_t)3000U, (float)DevkitBench_B.duty_g, (uint32_t)
-    DevkitBench_B.hz_f, (uint8_t *)&DevkitBench_B.Pwm2);
+    99U, (uint32_t)3000U, (float)DevkitBench_B.duty_c, (uint32_t)
+    DevkitBench_B.hz_l, (uint8_t *)&DevkitBench_B.Pwm2);
 
   /* S-Function (sfun_dk5744p_flexpwm_output): '<S2>/Pwm3' */
   /* DK-0015 FlexPWM Output */
@@ -1234,21 +1261,21 @@ void DevkitBench_step3(void)           /* Sample time: [0.02s, 0.0s] */
 
   /* MATLAB Function: '<S5>/Can1Count' */
   if (DevkitBench_B.Can1Rx_o3) {
-    qY = DevkitBench_DW.c_h + 1U;
-    if (DevkitBench_DW.c_h + 1U < DevkitBench_DW.c_h) {
+    qY = DevkitBench_DW.c_d + 1U;
+    if (DevkitBench_DW.c_d + 1U < DevkitBench_DW.c_d) {
       qY = MAX_uint32_T;
     }
 
-    DevkitBench_DW.c_h = qY;
+    DevkitBench_DW.c_d = qY;
   }
 
-  can1_rx_count = DevkitBench_DW.c_h;
+  can1_rx_count = DevkitBench_DW.c_d;
 
   /* End of MATLAB Function: '<S5>/Can1Count' */
 
   /* MATLAB Function: '<S5>/Can1Pack' */
   for (i = 0; i < 8; i++) {
-    DevkitBench_B.d_h[i] = (uint8_T)((uint32_T)i + 1U);
+    DevkitBench_B.d_e[i] = (uint8_T)((uint32_T)i + 1U);
   }
 
   /* End of MATLAB Function: '<S5>/Can1Pack' */
@@ -1256,7 +1283,7 @@ void DevkitBench_step3(void)           /* Sample time: [0.02s, 0.0s] */
   /* S-Function (sfun_dk5744p_can_transmit): '<S5>/Can1Tx' */
   /* DK-0009 FlexCAN Transmit */
   dk_blk_can_transmit_step((uint8_t)1U, (uint32_t)512U, (uint8_t)0U, (uint8_t)8U,
-    (const uint8_t *)&DevkitBench_B.d_h[0], (uint8_t *)&DevkitBench_B.Can1Tx);
+    (const uint8_t *)&DevkitBench_B.d_e[0], (uint8_t *)&DevkitBench_B.Can1Tx);
 
   /* S-Function (sfun_dk5744p_etimer_capture): '<S5>/Cap0' */
   /* DK-0016 eTimer Capture */
@@ -1369,18 +1396,50 @@ void DevkitBench_step3(void)           /* Sample time: [0.02s, 0.0s] */
 /* Model step function for TID4 */
 void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
 {
+  int32_T i;
   uint32_T rtb_Workload;
+  uint32_T us;
 
   /* Outputs for Atomic SubSystem: '<Root>/Slow100ms' */
-  /* Constant: '<S6>/Workload' */
+  /* DataStoreRead: '<S6>/Workload' */
   rtb_Workload = workload;
 
   /* RateTransition generated from: '<S6>/SlowAlg' */
   DevkitBench_DW.TmpRTBAtSlowAlgInport2_Buffer0 = rtb_Workload;
 
+  /* S-Function (sfun_dk5744p_stm_counter): '<S6>/Stm' */
+  /* DK-0008 STM Free-running Counter */
+  dk_blk_stm_counter_step((uint32_t *)&DevkitBench_B.Stm_o1, (uint8_t *)
+    &DevkitBench_B.Stm_o2);
+
+  /* MATLAB Function: '<S6>/SlowMiss' */
+  if (!DevkitBench_DW.last_not_empty) {
+    DevkitBench_DW.last = DevkitBench_B.Stm_o1;
+    DevkitBench_DW.last_not_empty = true;
+  }
+
+  rtb_Workload = DevkitBench_B.Stm_o1 - DevkitBench_DW.last;
+  if (rtb_Workload > DevkitBench_B.Stm_o1) {
+    rtb_Workload = 0U;
+  }
+
+  DevkitBench_DW.last = DevkitBench_B.Stm_o1;
+  if (rtb_Workload > 4400000U) {
+    us = DevkitBench_DW.nMiss + 1U;
+    if (DevkitBench_DW.nMiss + 1U < DevkitBench_DW.nMiss) {
+      us = MAX_uint32_T;
+    }
+
+    DevkitBench_DW.nMiss = us;
+  }
+
+  slow_overruns = DevkitBench_DW.nMiss;
+
+  /* End of MATLAB Function: '<S6>/SlowMiss' */
+
   /* MATLAB Function: '<S6>/Heartbeat' */
-  heartbeat = DevkitBench_DW.c_a;
-  DevkitBench_B.data[0] = DevkitBench_DW.c_a;
+  heartbeat = DevkitBench_DW.c_o;
+  DevkitBench_B.data[0] = DevkitBench_DW.c_o;
   DevkitBench_B.data[1] = 0U;
   DevkitBench_B.data[2] = 0U;
   DevkitBench_B.data[3] = 0U;
@@ -1388,12 +1447,11 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
   DevkitBench_B.data[5] = 0U;
   DevkitBench_B.data[6] = 0U;
   DevkitBench_B.data[7] = 0U;
-  rtb_Workload = DevkitBench_DW.c_a + 1U;
-  if (DevkitBench_DW.c_a + 1U > 255U) {
-    rtb_Workload = 255U;
+  if (DevkitBench_DW.c_o == 255) {
+    DevkitBench_DW.c_o = 0U;
+  } else {
+    DevkitBench_DW.c_o++;
   }
-
-  DevkitBench_DW.c_a = (uint8_T)rtb_Workload;
 
   /* End of MATLAB Function: '<S6>/Heartbeat' */
 
@@ -1403,6 +1461,53 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
     (const uint8_t *)&DevkitBench_B.data[0], (uint8_t *)&DevkitBench_B.HbTx);
 
   /* End of Outputs for SubSystem: '<Root>/Slow100ms' */
+
+  /* Outputs for Atomic SubSystem: '<Root>/Diag1000ms' */
+  /* MATLAB Function: '<S3>/Timing' */
+  rtb_Workload = DevkitBench_B.Stm_o1 - DevkitBench_DW.last_l;
+  if (rtb_Workload > DevkitBench_B.Stm_o1) {
+    rtb_Workload = 0U;
+  }
+
+  DevkitBench_DW.last_l = DevkitBench_B.Stm_o1;
+  us = DevkitBench_DW.slowN + 1U;
+  if (DevkitBench_DW.slowN + 1U < DevkitBench_DW.slowN) {
+    us = MAX_uint32_T;
+  }
+
+  DevkitBench_DW.slowN = us;
+  if (rtb_Workload > DevkitBench_DW.slowMax) {
+    DevkitBench_DW.slowMax = rtb_Workload;
+  }
+
+  slow_ticks = DevkitBench_DW.slowN;
+  slow_max_ticks = DevkitBench_DW.slowMax;
+  for (i = 0; i < 6; i++) {
+    task_response_us[i] = 0U;
+    task_max_us[i] = 0U;
+    task_deadline_miss[i] = 0U;
+    task_jitter_us[i] = 0;
+    task_cpu_utilization[i] = 0.0F;
+    task_stack_high_water[i] = 0U;
+  }
+
+  us = rtb_Workload / 40U;
+  if (rtb_Workload - us * 40U >= 20U) {
+    us++;
+  }
+
+  task_response_us[5] = us;
+  us = DevkitBench_DW.slowMax / 40U;
+  if (DevkitBench_DW.slowMax - us * 40U >= 20U) {
+    us++;
+  }
+
+  task_max_us[5] = us;
+  task_deadline_miss[5] = DevkitBench_DW.missN;
+  task_cpu_utilization[5] = 100.0F * (real32_T)rtb_Workload / 4.0E+7F;
+
+  /* End of MATLAB Function: '<S3>/Timing' */
+  /* End of Outputs for SubSystem: '<Root>/Diag1000ms' */
 
   /* Logic: '<Root>/TraceSlowToggle' incorporates:
    *  UnitDelay: '<Root>/TraceSlowState'
@@ -1421,9 +1526,7 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
 /* Model step function for TID5 */
 void DevkitBench_step5(void)           /* Sample time: [1.0s, 0.0s] */
 {
-  int32_T i;
-  uint32_T qY;
-  uint32_T us;
+  /* Outputs for Atomic SubSystem: '<Root>/Diag1000ms' */
 
   /* S-Function (sfun_dk5744p_pit_counter): '<S3>/Pit' */
   /* DK-0007 PIT Channel Counter */
@@ -1435,65 +1538,7 @@ void DevkitBench_step5(void)           /* Sample time: [1.0s, 0.0s] */
   dk_blk_reset_cause_step((uint32_t *)&DevkitBench_B.ResetCause_o1, (uint8_t *)
     &DevkitBench_B.ResetCause_o2);
 
-  /* S-Function (sfun_dk5744p_stm_counter): '<S3>/Stm' */
-  /* DK-0008 STM Free-running Counter */
-  dk_blk_stm_counter_step((uint32_t *)&DevkitBench_B.Stm_o1, (uint8_t *)
-    &DevkitBench_B.Stm_o2);
-
-  /* MATLAB Function: '<S3>/Timing' */
-  qY = DevkitBench_B.Stm_o1 - DevkitBench_DW.last;
-  if (qY > DevkitBench_B.Stm_o1) {
-    qY = 0U;
-  }
-
-  DevkitBench_DW.last = DevkitBench_B.Stm_o1;
-  us = DevkitBench_DW.slowN + 1U;
-  if (DevkitBench_DW.slowN + 1U < DevkitBench_DW.slowN) {
-    us = MAX_uint32_T;
-  }
-
-  DevkitBench_DW.slowN = us;
-  if (qY > DevkitBench_DW.slowMax) {
-    DevkitBench_DW.slowMax = qY;
-  }
-
-  if (qY > 44000000U) {
-    us = DevkitBench_DW.missN + 1U;
-    if (DevkitBench_DW.missN + 1U < DevkitBench_DW.missN) {
-      us = MAX_uint32_T;
-    }
-
-    DevkitBench_DW.missN = us;
-  }
-
-  slow_ticks = DevkitBench_DW.slowN;
-  slow_max_ticks = DevkitBench_DW.slowMax;
-  slow_overruns = DevkitBench_DW.missN;
-  for (i = 0; i < 6; i++) {
-    task_response_us[i] = 0U;
-    task_max_us[i] = 0U;
-    task_deadline_miss[i] = 0U;
-    task_jitter_us[i] = 0;
-    task_cpu_utilization[i] = 0.0F;
-    task_stack_high_water[i] = 0U;
-  }
-
-  us = qY / 40U;
-  if (qY - us * 40U >= 20U) {
-    us++;
-  }
-
-  task_response_us[5] = us;
-  us = DevkitBench_DW.slowMax / 40U;
-  if (DevkitBench_DW.slowMax - us * 40U >= 20U) {
-    us++;
-  }
-
-  task_max_us[5] = us;
-  task_deadline_miss[5] = DevkitBench_DW.missN;
-  task_cpu_utilization[5] = 100.0F * (real32_T)qY / 4.0E+7F;
-
-  /* End of MATLAB Function: '<S3>/Timing' */
+  /* End of Outputs for SubSystem: '<Root>/Diag1000ms' */
 }
 
 /* Model initialize function */
@@ -1518,6 +1563,7 @@ void DevkitBench_initialize(void)
                 sizeof(B_DevkitBench_T));
 
   /* exported global signals */
+  slow_overruns = 0U;
   uart_rx_count = 0U;
   capture_hz[0] = 0U;
   capture_hz[1] = 0U;
@@ -1526,7 +1572,6 @@ void DevkitBench_initialize(void)
   can1_rx_count = 0U;
   slow_ticks = 0U;
   slow_max_ticks = 0U;
-  slow_overruns = 0U;
 
   {
     int32_T i;
@@ -1581,6 +1626,21 @@ void DevkitBench_initialize(void)
   /* states (dwork) */
   (void) memset((void *)&DevkitBench_DW, 0,
                 sizeof(DW_DevkitBench_T));
+
+  /* exported global states */
+  gain = 0.0F;
+  (void) memset(&compare_hz, 0,
+                2U*sizeof(uint32_T));
+  (void) memset(&pwm_hz, 0,
+                4U*sizeof(uint32_T));
+  workload = 0U;
+  (void) memset(&pwm, 0,
+                4U*sizeof(uint16_T));
+  gpio_out = 0U;
+  rgb_b = 0U;
+  rgb_g = 0U;
+  rgb_mode = 0U;
+  rgb_r = 0U;
 
   /* Start for Atomic SubSystem: '<Root>/Adc1ms' */
 
@@ -1753,6 +1813,11 @@ void DevkitBench_initialize(void)
   DevkitBench_B.TmpRTBAtSlowAlgInport2 =
     DevkitBench_P.TmpRTBAtSlowAlgInport2_InitialC;
 
+  /* Start for S-Function (sfun_dk5744p_stm_counter): '<S6>/Stm' */
+
+  /* DK-0008 STM Free-running Counter: initialize before the first output (DP-010) */
+  (void)dk_blk_stm_counter_init();
+
   /* Start for S-Function (sfun_dk5744p_can_transmit): '<S6>/HbTx' */
 
   /* DK-0009 FlexCAN Transmit: initialize before the first output (DP-010) */
@@ -1772,6 +1837,9 @@ void DevkitBench_initialize(void)
   (void)dk_blk_xcp_can_init((uint8_t)0U, (uint32_t)1365U, (uint32_t)1366U,
     (uint8_t)0U, (uint16_t)8U, (uint16_t)256U, "DevkitBench");
 
+  /* Start for DataStoreMemory: '<Root>/DSM_gain' */
+  gain = DevkitBench_P.DSM_gain_InitialValue;
+
   /* Start for S-Function (sfun_dk5744p_digital_output): '<Root>/TraceControl' */
 
   /* DK-0001 SIUL2 Digital Output: initialize before the first output (DP-010) */
@@ -1781,6 +1849,52 @@ void DevkitBench_initialize(void)
 
   /* DK-0001 SIUL2 Digital Output: initialize before the first output (DP-010) */
   (void)dk_blk_digital_output_init((uint16_t)87U, (uint8_t)0U);
+
+  /* Start for DataStoreMemory: '<Root>/DSM_compare_hz' */
+  compare_hz[0] = DevkitBench_P.DSM_compare_hz_InitialValue[0];
+  compare_hz[1] = DevkitBench_P.DSM_compare_hz_InitialValue[1];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_gpio_out' */
+  gpio_out = DevkitBench_P.DSM_gpio_out_InitialValue;
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm' */
+  pwm[0] = DevkitBench_P.DSM_pwm_InitialValue[0];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm_hz' */
+  pwm_hz[0] = DevkitBench_P.DSM_pwm_hz_InitialValue[0];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm' */
+  pwm[1] = DevkitBench_P.DSM_pwm_InitialValue[1];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm_hz' */
+  pwm_hz[1] = DevkitBench_P.DSM_pwm_hz_InitialValue[1];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm' */
+  pwm[2] = DevkitBench_P.DSM_pwm_InitialValue[2];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm_hz' */
+  pwm_hz[2] = DevkitBench_P.DSM_pwm_hz_InitialValue[2];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm' */
+  pwm[3] = DevkitBench_P.DSM_pwm_InitialValue[3];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_pwm_hz' */
+  pwm_hz[3] = DevkitBench_P.DSM_pwm_hz_InitialValue[3];
+
+  /* Start for DataStoreMemory: '<Root>/DSM_rgb_b' */
+  rgb_b = DevkitBench_P.DSM_rgb_b_InitialValue;
+
+  /* Start for DataStoreMemory: '<Root>/DSM_rgb_g' */
+  rgb_g = DevkitBench_P.DSM_rgb_g_InitialValue;
+
+  /* Start for DataStoreMemory: '<Root>/DSM_rgb_mode' */
+  rgb_mode = DevkitBench_P.DSM_rgb_mode_InitialValue;
+
+  /* Start for DataStoreMemory: '<Root>/DSM_rgb_r' */
+  rgb_r = DevkitBench_P.DSM_rgb_r_InitialValue;
+
+  /* Start for DataStoreMemory: '<Root>/DSM_workload' */
+  workload = DevkitBench_P.DSM_workload_InitialValue;
 
   /* Start for S-Function (sfun_dk5744p_can_receive): '<S5>/Can1Rx' */
 
@@ -1828,10 +1942,7 @@ void DevkitBench_initialize(void)
   /* DK-0011 LINFlexD UART Transmit: initialize before the first output (DP-010) */
   (void)dk_blk_uart_transmit_init((uint8_t)1U);
 
-  /* Start for S-Function (sfun_dk5744p_digital_output): '<Root>/TraceSlow' */
-
-  /* DK-0001 SIUL2 Digital Output: initialize before the first output (DP-010) */
-  (void)dk_blk_digital_output_init((uint16_t)86U, (uint8_t)0U);
+  /* Start for Atomic SubSystem: '<Root>/Diag1000ms' */
 
   /* Start for S-Function (sfun_dk5744p_pit_counter): '<S3>/Pit' */
 
@@ -1843,10 +1954,12 @@ void DevkitBench_initialize(void)
   /* DK-0023 Reset Cause: initialize before the first output (DP-010) */
   (void)dk_blk_reset_cause_init();
 
-  /* Start for S-Function (sfun_dk5744p_stm_counter): '<S3>/Stm' */
+  /* End of Start for SubSystem: '<Root>/Diag1000ms' */
 
-  /* DK-0008 STM Free-running Counter: initialize before the first output (DP-010) */
-  (void)dk_blk_stm_counter_init();
+  /* Start for S-Function (sfun_dk5744p_digital_output): '<Root>/TraceSlow' */
+
+  /* DK-0001 SIUL2 Digital Output: initialize before the first output (DP-010) */
+  (void)dk_blk_digital_output_init((uint16_t)86U, (uint8_t)0U);
 
   /* InitializeConditions for RateTransition generated from: '<Root>/Control10ms' */
   DevkitBench_DW.TmpRTBAtControl10msInport2_Buff =
@@ -1935,6 +2048,15 @@ void DevkitBench_initialize(void)
 
   /* End of SystemInitialize for SubSystem: '<Root>/Control10ms' */
 
+  /* SystemInitialize for Atomic SubSystem: '<Root>/Diag1000ms' */
+  /* SystemInitialize for MATLAB Function: '<S3>/Timing' */
+  DevkitBench_DW.last_l = 0U;
+  DevkitBench_DW.slowMax = 0U;
+  DevkitBench_DW.slowN = 0U;
+  DevkitBench_DW.missN = 0U;
+
+  /* End of SystemInitialize for SubSystem: '<Root>/Diag1000ms' */
+
   /* SystemInitialize for Atomic SubSystem: '<Root>/Fast5ms' */
   /* InitializeConditions for RateTransition generated from: '<S4>/IirPid' */
   DevkitBench_DW.TmpRTBAtIirPidInport2_Buffer0 =
@@ -1957,19 +2079,17 @@ void DevkitBench_initialize(void)
   memset(&DevkitBench_DW.buf[0], 0, sizeof(real32_T) << 7U);
   DevkitBench_DW.idx = 1U;
 
+  /* SystemInitialize for MATLAB Function: '<S6>/SlowMiss' */
+  DevkitBench_DW.last_not_empty = false;
+  DevkitBench_DW.nMiss = 0U;
+
   /* SystemInitialize for MATLAB Function: '<S6>/Heartbeat' */
-  DevkitBench_DW.c_a = 0U;
+  DevkitBench_DW.c_o = 0U;
 
   /* End of SystemInitialize for SubSystem: '<Root>/Slow100ms' */
 
-  /* SystemInitialize for MATLAB Function: '<S3>/Timing' */
-  DevkitBench_DW.last = 0U;
-  DevkitBench_DW.slowMax = 0U;
-  DevkitBench_DW.slowN = 0U;
-  DevkitBench_DW.missN = 0U;
-
   /* SystemInitialize for MATLAB Function: '<S5>/Can1Count' */
-  DevkitBench_DW.c_h = 0U;
+  DevkitBench_DW.c_d = 0U;
 
   /* SystemInitialize for MATLAB Function: '<S5>/UartCount' */
   DevkitBench_DW.c = 0U;
