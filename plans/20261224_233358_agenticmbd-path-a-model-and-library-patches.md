@@ -45,7 +45,7 @@ Anything that cannot be fixed goes in `TOFIX_<tool>.md` at the repo root.
 - [x] Save this plan to `plans/20261224_233358_agenticmbd-path-a-model-and-library-patches.md` and commit
 - [x] Record toolchain versions in `baseline/toolchain-versions.txt` (SSS011)
 - [ ] Library patches P1..P7, each its own commit in the submodule
-- [ ] Data script `agenticMbdData.m` (IRS011/IRS012 objects, pins, rates)
+- [x] Data script `agenticMbdData.m` (IRS011/IRS012 objects, pins, rates)
 - [ ] Generator `buildAgenticMbd.m` producing `AgenticMBD.slx`
 - [ ] slbuild to ELF/HEX/A2L/DBC
 - [ ] `checkA2lAddresses.m` comparing A2L addresses with ELF symbols
