@@ -124,7 +124,7 @@ MATLAB `.m` files: lowerCamelCase, one public function per file, MATLAB smart in
 
 ## TODOs
 
-- [ ] Save the approved plan to `plans/20261224_231828_devkitbench-path-a-firmware.md` and commit that file alone
+- [x] Save the approved plan to `plans/20261224_231828_devkitbench-path-a-firmware.md` and commit that file alone
 - [ ] Add root `.gitignore` that tracks `_rtw` source and ignores compiled outputs
 - [ ] Record MATLAB, LLVM e200, OpenSDA, and xcp-a2l versions in `baseline/toolchain-versions.txt`
 - [ ] Write `models/DevkitBench/LIMITATIONS.md` for library gaps versus IRS/SSS
