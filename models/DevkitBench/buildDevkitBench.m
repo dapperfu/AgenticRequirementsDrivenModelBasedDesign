@@ -29,7 +29,9 @@ set_param(m, 'PreLoadFcn', 'devkitBenchInit;', ...
     'StopTime', '1', 'EnableMultiTasking', 'on', 'AutoInsertRateTranBlk', 'on', ...
     'SignalResolutionControl', 'UseLocalSettings');
 set_param(m, 'SystemTargetFile', 'devkit_MPC5744P_tlc.tlc');
-set_param(m, 'DkRuntime', 'FreeRTOS', 'DkMemory', 'Flash', 'DkGenerateDbc', 'on');
+% Library dbcGenerator counts the FlexCAN Transmit 8-byte input against DLC.
+% Heartbeat DLC 1 then fails PostCodeGenCommand, so the application writes the DBC.
+set_param(m, 'DkRuntime', 'FreeRTOS', 'DkMemory', 'Flash', 'DkGenerateDbc', 'off');
 
 buildConfig(m, lib);
 buildAdc(m, lib);
