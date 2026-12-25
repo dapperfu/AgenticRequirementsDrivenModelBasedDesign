@@ -47,7 +47,7 @@ clearExistingLinks(modelName);
 for k = 1:numel(namedBlocks)
     blockPath = namedBlocks{k};
     createImplementLink(blockPath, primaryMap(blockPath));
-    if isKey(hardwareMap, blockPath)
+    if isKey(hardwareMap, blockPath) && ~strcmp(hardwareMap(blockPath), primaryMap(blockPath))
         createImplementLink(blockPath, hardwareMap(blockPath));
     end
 end
