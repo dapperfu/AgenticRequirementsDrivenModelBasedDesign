@@ -4,75 +4,47 @@ Library: `third-party/simulink_DEVKIT-MPC5744P`, Path A (`devkit_MPC5744P_tlc`),
 
 AgenticMBD builds. `slbuild('AgenticMBD')` writes `AgenticMBD.elf`, `AgenticMBD.hex`,
 `AgenticMBD.a2l` and `AgenticMBD_dk5744p_tlc_rtw/AgenticMBD.dbc`. `checkA2lAddresses` finds all
-102 A2L objects at their ELF symbol addresses.
+A2L objects at their ELF symbol addresses.
 
-Several library gaps were patched on the submodule branch (listed at the end). The items below are
-still open. Each one leaves a requirement only partly met. None of them stops the build.
+The library gaps below are closed on the submodule branch, except TD003, which stays blocked
+until a DEVKIT-MPC5744P is on USB.
+
+## Closed items
+
+### 1. DBC leaves out received frames and the XCP frames (IRS009) (closed)
+
+`dbcGenerator` now emits receive frames and the XCP CRO/DTO pair. The rebuilt AgenticMBD DBC
+contains 0x100, 0x300, 0x301, 0x555 and 0x556. The Can1Rx data line is named `Can1RxApp`.
+
+### 2. Every measurement is on one XCP event (SRS012) (closed)
+
+Each measurement is bound to `rate_<ms>ms` of its rate subsystem. `XCP_MAX_EVENT` is 8. Each
+rate task fires that event after its step. The rebuilt A2L declares `rate_1ms`, `rate_5ms`,
+`rate_10ms`, `rate_20ms`, `rate_100ms` and `rate_1000ms`, and each MEASUREMENT uses its own
+`FIXED_EVENT_LIST`. 1000 ms uses TIME_UNIT 7 (10 ms) with cycle 100.
+
+### 3. A2L calibration limits are the data type range (SRS011, IRS012) (closed)
+
+`xcp-a2l` reads `dk_xcp_limits` from the ELF. The rebuilt A2L has `gain` `0 10`, `compare_hz`
+`1 20000` and `pwm_hz` `1 20000`.
+
+### 4. eTimer compare output cannot go below 20 Hz (IRS012) (closed)
+
+Below 20 Hz the driver takes a spare eTimer channel as the 32-bit low word and keeps COMPARE0
+and COMPARE1 on PA7/PA8. `DK_ETM_PWM_MIN_HZ` is 1. AgenticMBD clamps `compare_hz` to 1..20000.
+Host HAL tests accept 1 Hz and 19 Hz. Hardware confirmation of 1 Hz on PA7/PA8 stays with TD003.
+
+### 5. Path B (coder) library not rebuilt (OCD007 consistency) (closed)
+
+Path B `shared/` matches Path A. `generate_classes` and the coder library rebuild are committed.
+Path B tests: 0 failed. Path A host verification: 49 passed, 0 failed.
+
+### 7. `make check` and goil (closed)
+
+`make check` now fetches goil into `build/tools/goil` from the Trampoline README URL and MD5.
+Path A and Path B shared checks, including the Trampoline flash and RAM links, pass.
 
 ## Open items
-
-### 1. DBC leaves out received frames and the XCP frames (IRS009)
-
-**Problem.** `tools/dbcGenerator/dbcGenerator.m` only looks at FlexCAN Transmit blocks. The DBC
-has 0x100 Heartbeat and 0x300 Can1App. It does not have:
-
-- 0x301, the FlexCAN1 application RX frame (FlexCAN Receive block `Rate20ms_Periph/Can1Rx`)
-- 0x555 XCP CRO and 0x556 XCP DTO (XCP Server on CAN block `Rate1ms_Xcp/XcpCan`)
-
-IRS009 asks for a DBC that describes every CAN frame the image uses.
-
-**Fix.**
-- Add `receiveBlocks(model)` next to `transmitBlocks`. Emit a `BO_` for each receive ID, with
-  `Vector__XXX` as transmitter and the board node as receiver. Name signals from the output line,
-  the same way the transmit side uses its input line.
-- Read the `cro_id`/`dto_id` parameters of each XCP Server on CAN block. Emit two 8-byte frames,
-  `XCP_CRO` and `XCP_DTO`, each with one opaque 64-bit signal, and a `CM_` saying the content is
-  the XCP protocol.
-- Extend `checkIds` so a received ID that is also transmitted is an error.
-
-### 2. Every measurement is on one XCP event (SRS012)
-
-**Problem.** The A2L declares one event (`/begin EVENT "xcp" ... 0`). All 92 measurements use
-`EVENT 0`. The XCP block raises that event at 1 ms. SRS012 asks for event-synchronous DAQ at each
-measurement's own rate (1, 10, 100 and 1000 ms).
-
-**Fix.**
-- In `runtime/codegen` (the code that binds MEAS records to events), give each distinct sample time
-  of the measured signals its own event channel. Name it `rate_<ms>ms` and give it a period
-  (`EVENT ... DAQ 0xFF <timeCycle> <timeUnit> 0`).
-- Have the rate task call `xcp_event(channel)` at the end of its step. The FreeRTOS rate task
-  wrapper in `dk_rt_freertos.c` is the natural place, so model blocks do not need to change.
-- Write `DAQ_EVENT FIXED_EVENT_LIST EVENT <n>` per measurement from its compiled sample time.
-
-### 3. A2L calibration limits are the data type range (SRS011, IRS012)
-
-**Problem.** `CHARACTERISTIC` lower and upper limits are the full data type range, for example
-`0 4294967295` for `pwm_hz`. The `Simulink.Parameter` Min and Max (1 and 20000) are not used.
-The target still rejects out-of-range writes through the `dk_xcp_limits` table (patch P6). A
-calibration tool, though, shows and allows the wrong range.
-
-**Fix.** In the A2L writer, use `Min`/`Max` of the parameter object when they are set. Use the
-same rule as `dkXcpLimitsEmit.m` so the A2L and the target table cannot differ.
-
-### 4. eTimer compare output cannot go below 20 Hz (IRS012)
-
-**Problem.** `DK_ETM_PWM_MIN_HZ` is 20 (160 MHz / 128 / 65535). IRS012 sets `compare_hz` to
-1..20000 Hz. The library rejects a write below 20 Hz with `DK_E_PARAM` and keeps the old frequency.
-
-**Fix (choose one).**
-- Chain two eTimer channels (CASC count mode) to get a 32-bit period, giving below 1 Hz.
-- Or use the eTimer secondary prescaler, or a slower IPBus clock, for low frequencies.
-- If neither is acceptable, change IRS012 to state 20..20000 Hz.
-
-### 5. Path B (coder) library not rebuilt (OCD007 consistency)
-
-**Problem.** New block DK-0032 *Runtime Task Profile*, plus the new ports on eTimer Capture (duty
-outputs) and eTimer PWM (frequency input), are generated into `devkit_MPC5744P_coder/+devkit_MPC5744P_coder`.
-The Path B `.slx` library was not rebuilt or tested. Path A, the path this project uses, is
-rebuilt and tested.
-
-**Fix.** Run the Path B library build and its tests: `generate_classes`, then the coder library
-build script. Commit the result.
 
 ### 6. Hardware behavior still unverified (TD003)
 
@@ -92,11 +64,6 @@ Still unverified on hardware:
 **Fix.** Connect a DEVKIT-MPC5744P, then run TD003. Check the pin, capture and trace signals with a
 scope or logic analyzer, and the XCP rejects with a calibration tool.
 
-### 7. `make check` and goil (closed)
-
-`make check` now fetches goil into `build/tools/goil` from the Trampoline README URL and MD5.
-Path A and Path B shared checks, including the Trampoline flash and RAM links, pass.
-
 ## Patches made on `dev/claude`
 
 | Patch | Library change | Requirement |
@@ -111,3 +78,7 @@ Path A and Path B shared checks, including the Trampoline flash and RAM links, p
 | — | DBC: Constant-fed Mux input counts as padding, so DLC < 8 frames are accepted | IRS004, IRS009 |
 | — | DBC writer looped once over a column of frames | IRS009 |
 | — | XCP limit table wrote invalid C float literals (`1f`) | IRS007 |
+| — | DBC receive frames and XCP CRO/DTO | IRS009 |
+| — | Per-rate XCP events `rate_<ms>ms` | SRS012 |
+| — | A2L CHARACTERISTIC limits from `dk_xcp_limits` | SRS011, IRS012 |
+| — | eTimer PWM down to 1 Hz with a spare-channel 32-bit period | IRS012 |
