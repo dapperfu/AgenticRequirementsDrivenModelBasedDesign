@@ -86,11 +86,11 @@ No board is attached. Do not flash. Record TD003 as still blocked. After a board
 ## TODOs
 
 - [x] Save this plan under AgenticMBD-Claude/plans with a timestamped name and commit only that file
-- [ ] Extend dbcGenerator for receive frames, XCP CRO/DTO, and RX/TX ID conflicts; name AgenticMBD Can1Rx data
-- [ ] Bind each measurement to rate_<ms>ms, raise XCP_MAX_EVENT, fire xcp_event from each rate task, teach xcp-a2l the event names
-- [ ] Make xcp-a2l read dk_xcp_limits from the ELF and write CHARACTERISTIC min/max
-- [ ] Reach 1 Hz eTimer PWM with spare-channel 32-bit periods; drop AgenticMBD compare_hz clamp from 20 to 1
-- [ ] Refresh Path B shared copy, generate_classes, rebuild coder library, run Path B tests
-- [ ] Fetch goil as a make check prerequisite and re-run shared checks
-- [ ] Rebuild AgenticMBD and verify DBC IDs, A2L events, A2L limits, and checkA2lAddresses
-- [ ] Leave TD003 blocked until a DEVKIT-MPC5744P is connected
+- [x] Extend dbcGenerator for receive frames, XCP CRO/DTO, and RX/TX ID conflicts; name AgenticMBD Can1Rx data
+- [x] Bind each measurement to rate_<ms>ms, raise XCP_MAX_EVENT, fire xcp_event from each rate task, teach xcp-a2l the event names
+- [x] Make xcp-a2l read dk_xcp_limits from the ELF and write CHARACTERISTIC min/max
+- [x] Reach 1 Hz eTimer PWM with spare-channel 32-bit periods; drop AgenticMBD compare_hz clamp from 20 to 1
+- [x] Refresh Path B shared copy, generate_classes, rebuild coder library, run Path B tests
+- [x] Fetch goil as a make check prerequisite and re-run shared checks
+- [x] Rebuild AgenticMBD and verify DBC IDs, A2L events, A2L limits, and checkA2lAddresses
+- [x] Leave TD003 blocked until a DEVKIT-MPC5744P is connected
