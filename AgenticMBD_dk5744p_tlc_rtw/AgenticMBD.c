@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 10:09:33 2026
+ * C source code generated on : Fri Dec 25 11:39:51 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -27,48 +27,48 @@
 #include <string.h>
 
 /* Exported block signals */
-uint32_T XCP_MEAS(uart_rx_count, "xcp");                /* '<S7>/UartLogic' */
-extern __typeof__(capture_hz) XCP_MEAS(capture_hz, "xcp");
+uint32_T XCP_MEAS(uart_rx_count, "rate_1ms");                /* '<S7>/UartLogic' */
+extern __typeof__(capture_hz) XCP_MEAS(capture_hz, "rate_1ms");
 uint32_T capture_hz[2];                /* '<S7>/CaptureCalc' */
-extern __typeof__(capture_permille) XCP_MEAS(capture_permille, "xcp");
+extern __typeof__(capture_permille) XCP_MEAS(capture_permille, "rate_1ms");
 uint32_T capture_permille[2];          /* '<S7>/CaptureCalc' */
-uint32_T XCP_MEAS(can1_rx_count, "xcp");                /* '<S7>/Can1Logic' */
-uint32_T XCP_MEAS(can1_tx_count, "xcp");                /* '<S7>/Can1Logic' */
-uint32_T XCP_MEAS(stm_now, "xcp");                      /* '<S2>/StmEnd' */
-uint32_T XCP_MEAS(slow_ticks, "xcp");                   /* '<S2>/SlowTiming' */
-uint32_T XCP_MEAS(slow_max_ticks, "xcp");               /* '<S2>/SlowTiming' */
-uint32_T XCP_MEAS(fft_peak_bin, "xcp");                 /* '<S2>/SlowModel' */
-uint32_T XCP_MEAS(reset_cause, "xcp");                  /* '<S1>/ResetCause' */
-uint32_T XCP_MEAS(wdg_service_count, "xcp");            /* '<S1>/WdgCount' */
-extern __typeof__(task_response_us) XCP_MEAS(task_response_us, "xcp");
+uint32_T XCP_MEAS(can1_rx_count, "rate_1ms");                /* '<S7>/Can1Logic' */
+uint32_T XCP_MEAS(can1_tx_count, "rate_1ms");                /* '<S7>/Can1Logic' */
+uint32_T XCP_MEAS(stm_now, "rate_1ms");                      /* '<S2>/StmEnd' */
+uint32_T XCP_MEAS(slow_ticks, "rate_1ms");                   /* '<S2>/SlowTiming' */
+uint32_T XCP_MEAS(slow_max_ticks, "rate_1ms");               /* '<S2>/SlowTiming' */
+uint32_T XCP_MEAS(fft_peak_bin, "rate_1ms");                 /* '<S2>/SlowModel' */
+uint32_T XCP_MEAS(reset_cause, "rate_1ms");                  /* '<S1>/ResetCause' */
+uint32_T XCP_MEAS(wdg_service_count, "rate_1ms");            /* '<S1>/WdgCount' */
+extern __typeof__(task_response_us) XCP_MEAS(task_response_us, "rate_1ms");
 uint32_T task_response_us[7];          /* '<S1>/ProfileSplit' */
-extern __typeof__(task_max_us) XCP_MEAS(task_max_us, "xcp");
+extern __typeof__(task_max_us) XCP_MEAS(task_max_us, "rate_1ms");
 uint32_T task_max_us[7];               /* '<S1>/ProfileSplit' */
-extern __typeof__(task_deadline_miss) XCP_MEAS(task_deadline_miss, "xcp");
+extern __typeof__(task_deadline_miss) XCP_MEAS(task_deadline_miss, "rate_1ms");
 uint32_T task_deadline_miss[7];        /* '<S1>/ProfileSplit' */
-extern __typeof__(task_jitter_us) XCP_MEAS(task_jitter_us, "xcp");
+extern __typeof__(task_jitter_us) XCP_MEAS(task_jitter_us, "rate_1ms");
 uint32_T task_jitter_us[7];            /* '<S1>/ProfileSplit' */
-extern __typeof__(task_cpu_utilization) XCP_MEAS(task_cpu_utilization, "xcp");
+extern __typeof__(task_cpu_utilization) XCP_MEAS(task_cpu_utilization, "rate_1ms");
 uint32_T task_cpu_utilization[7];      /* '<S1>/ProfileSplit' */
-extern __typeof__(task_stack_high_water) XCP_MEAS(task_stack_high_water, "xcp");
+extern __typeof__(task_stack_high_water) XCP_MEAS(task_stack_high_water, "rate_1ms");
 uint32_T task_stack_high_water[7];     /* '<S1>/ProfileSplit' */
-uint32_T XCP_MEAS(slow_overruns, "xcp");                /* '<S1>/ProfileSplit' */
-real32_T XCP_MEAS(algorithm_out, "xcp");                /* '<S8>/FastModel' */
-real32_T XCP_MEAS(alg_iir_out, "xcp");                  /* '<S8>/FastModel' */
-real32_T XCP_MEAS(pot_norm, "xcp");                     /* '<S3>/RgbControl' */
-real32_T XCP_MEAS(kalman_est, "xcp");                   /* '<S3>/Kalman' */
-real32_T XCP_MEAS(alg_solver_out, "xcp");               /* '<S2>/SlowModel' */
-uint16_T XCP_MEAS(pot_raw, "xcp");                      /* '<S4>/Pot' */
-extern __typeof__(adc_ext) XCP_MEAS(adc_ext, "xcp");
+uint32_T XCP_MEAS(slow_overruns, "rate_1ms");                /* '<S1>/ProfileSplit' */
+real32_T XCP_MEAS(algorithm_out, "rate_1ms");                /* '<S8>/FastModel' */
+real32_T XCP_MEAS(alg_iir_out, "rate_1ms");                  /* '<S8>/FastModel' */
+real32_T XCP_MEAS(pot_norm, "rate_1ms");                     /* '<S3>/RgbControl' */
+real32_T XCP_MEAS(kalman_est, "rate_1ms");                   /* '<S3>/Kalman' */
+real32_T XCP_MEAS(alg_solver_out, "rate_1ms");               /* '<S2>/SlowModel' */
+uint16_T XCP_MEAS(pot_raw, "rate_1ms");                      /* '<S4>/Pot' */
+extern __typeof__(adc_ext) XCP_MEAS(adc_ext, "rate_1ms");
 uint16_T adc_ext[2];                   /* '<S4>/AdcCopy' */
-extern __typeof__(capture_valid) XCP_MEAS(capture_valid, "xcp");
+extern __typeof__(capture_valid) XCP_MEAS(capture_valid, "rate_1ms");
 uint8_T capture_valid[2];              /* '<S7>/CaptureCalc' */
-uint8_T XCP_MEAS(rgb_active, "xcp");                    /* '<S3>/RgbControl' */
-extern __typeof__(rgb_out) XCP_MEAS(rgb_out, "xcp");
+uint8_T XCP_MEAS(rgb_active, "rate_1ms");                    /* '<S3>/RgbControl' */
+extern __typeof__(rgb_out) XCP_MEAS(rgb_out, "rate_1ms");
 uint8_T rgb_out[3];                    /* '<S3>/RgbControl' */
-uint8_T XCP_MEAS(gpio_in, "xcp");                       /* '<S3>/GpioPack' */
-uint8_T XCP_MEAS(heartbeat, "xcp");                     /* '<S2>/HeartbeatCounter' */
-uint8_T XCP_MEAS(init_done, "xcp");                     /* '<S1>/WdgCount' */
+uint8_T XCP_MEAS(gpio_in, "rate_1ms");                       /* '<S3>/GpioPack' */
+uint8_T XCP_MEAS(heartbeat, "rate_1ms");                     /* '<S2>/HeartbeatCounter' */
+uint8_T XCP_MEAS(init_done, "rate_1ms");                     /* '<S1>/WdgCount' */
 
 /* Exported block parameters */
 extern __typeof__(cal_pot_override) XCP_CAL(cal_pot_override);
@@ -1411,10 +1411,10 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
   }
 
   /* MATLAB Function: '<S7>/CompareCal' */
-  if (compare_hz[0] >= 20U) {
+  if (compare_hz[0] >= 1U) {
     qY = compare_hz[0];
   } else {
-    qY = 20U;
+    qY = 1U;
   }
 
   if (qY <= 20000U) {
@@ -1446,10 +1446,10 @@ void AgenticMBD_step3(void)            /* Sample time: [0.02s, 0.0s] */
   }
 
   /* MATLAB Function: '<S7>/CompareCal' */
-  if (compare_hz[1] >= 20U) {
+  if (compare_hz[1] >= 1U) {
     qY = compare_hz[1];
   } else {
-    qY = 20U;
+    qY = 1U;
   }
 
   AgenticMBD_B.hz0 = (uint32_T)hz_idx_0;
