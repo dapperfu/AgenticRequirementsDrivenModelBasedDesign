@@ -647,7 +647,7 @@ function label = padLabel(mscr)
 ports = 'ABCDEFGHIJ';
 port = ports(floor(double(mscr) / 16) + 1);
 pin = mod(double(mscr), 16);
-label = sprintf('%s[%d] (%d)', port, pin, mscr);
+label = sprintf('P%s[%d] (%d)', port, pin, mscr);
 end
 
 function s = newSub(parent, name, pos, nIn, nOut)
