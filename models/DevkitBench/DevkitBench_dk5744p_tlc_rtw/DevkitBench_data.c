@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 11:46:55 2026
+ * C source code generated on : Fri Dec 25 12:00:10 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -32,7 +32,7 @@ P_DevkitBench_T DevkitBench_P = {
   1.0F,
 
   /* Expression: single(0.5)
-   * Referenced by: '<S5>/DutyHalf'
+   * Referenced by: '<S6>/DutyHalf'
    */
   0.5F,
 
@@ -141,11 +141,6 @@ P_DevkitBench_T DevkitBench_P = {
    */
   0U,
 
-  /* Computed Parameter: HbZero_Value
-   * Referenced by: '<Root>/HbZero'
-   */
-  0U,
-
   /* Computed Parameter: DSM_gpio_out_InitialValue
    * Referenced by: '<Root>/DSM_gpio_out'
    */
@@ -169,5 +164,10 @@ P_DevkitBench_T DevkitBench_P = {
   /* Computed Parameter: DSM_rgb_r_InitialValue
    * Referenced by: '<Root>/DSM_rgb_r'
    */
-  32U
+  32U,
+
+  /* Computed Parameter: HbZero_Value
+   * Referenced by: '<Root>/HbZero'
+   */
+  0U
 };
