@@ -31,5 +31,5 @@ overflow counters have no library source, so those stay unmapped.
 - [x] Add SIL observables and stimulus calibrations to `agenticMbdData.m`
 - [x] Wire them in `buildAgenticMbd.m` and `amFastModel.m`
 - [x] Rebuild the model and commit the generated artifacts
-- [ ] Map `signals.toml` and add element addressing in the test harness
+- [x] Map `signals.toml` and add element addressing in the test harness
 - [ ] Re-run the suite
