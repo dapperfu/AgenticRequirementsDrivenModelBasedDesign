@@ -155,7 +155,7 @@ blk(s, [lib 'Board User Switch'], 'Sw2', at(0, 11, 120, 50), 'sw', 'SW2', 'sampl
 for k = 0:3
     pads = [71 64 70 66];
     blk(s, [lib 'SIUL2 Digital Input'], sprintf('GpioIn%d', k), at(0, 12 + k, 120, 50), ...
-        'pad', num2str(pads(k + 1)), 'pull', 'None', 'sample_time', 'Ts10ms');
+        'pad', padLabel(pads(k + 1)), 'pull', 'None', 'sample_time', 'Ts10ms');
 end
 mlFcn(s, 'Clamp', at(1, 0, 150, 120), clampScript());
 mlFcn(s, 'RgbGpio', at(1, 4, 150, 140), rgbScript());
@@ -228,7 +228,7 @@ testPoint(s, 'RgbGpio', 4, 'gpio_in');
 outPads = [53 54 55 56];
 for k = 0:3
     blk(s, [lib 'SIUL2 Digital Output'], sprintf('GpioOut%d', k), at(3, 7 + k, 120, 40), ...
-        'pad', num2str(outPads(k + 1)), 'init_level', 'Low (0)', 'sample_time', 'Ts10ms');
+        'pad', padLabel(outPads(k + 1)), 'init_level', 'Low (0)', 'sample_time', 'Ts10ms');
     wire(s, sprintf('RgbGpio/%d', 5 + k), sprintf('GpioOut%d/1', k));
     term(s, sprintf('GpioOut%d/1', k), 4, 7 + k);
 end
@@ -632,7 +632,7 @@ add_block('simulink/Discrete/Unit Delay', [m '/' name 'State'], ...
 add_block('simulink/Logic and Bit Operations/Logical Operator', [m '/' name 'Toggle'], ...
     'Operator', 'NOT', 'Position', [xy + [60 0] xy + [100 30]]);
 add_block([lib 'SIUL2 Digital Output'], [m '/' name], ...
-    'pad', num2str(pad), 'init_level', 'Low (0)', 'sample_time', ts, ...
+    'pad', padLabel(pad), 'init_level', 'Low (0)', 'sample_time', ts, ...
     'Position', [xy + [120 0] xy + [250 40]]);
 add_block('simulink/Sinks/Terminator', [m '/' name 'Term'], ...
     'Position', [xy + [270 5] xy + [300 35]]);
@@ -640,6 +640,14 @@ add_line(m, [name 'State/1'], [name 'Toggle/1'], 'autorouting', 'smart');
 add_line(m, [name 'Toggle/1'], [name 'State/1'], 'autorouting', 'smart');
 add_line(m, [name 'Toggle/1'], [name '/1'], 'autorouting', 'smart');
 add_line(m, [name '/1'], [name 'Term/1'], 'autorouting', 'smart');
+end
+
+function label = padLabel(mscr)
+% Library pad popups use labels such as PF[4] (84).
+ports = 'ABCDEFGHIJ';
+port = ports(floor(double(mscr) / 16) + 1);
+pin = mod(double(mscr), 16);
+label = sprintf('%s[%d] (%d)', port, pin, mscr);
 end
 
 function s = newSub(parent, name, pos, nIn, nOut)
