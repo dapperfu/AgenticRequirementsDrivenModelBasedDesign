@@ -1,0 +1,8 @@
+# Toolchain versions recorded 2026-12-24 (SSS011)
+MATLAB: R2026b Update 3 (26.2.0.3476561) at /opt/MATLAB/R2026b
+LLVM e200: clang version 24.0.0git (https://github.com/dapperfu/llvm-powerpc-e200-eabi 575de68f54d88301df21fc3ff27af50a76f5df8b) (/opt/e200-toolchain)
+OpenSDA: /opt/e200-toolchain/bin/opensda sha256 8c53c04bb7dd2c7d
+xcp-a2l: /opt/xcp-tools/bin/xcp-a2l sha256 4c5fe1987f7facd6 (no --version flag)
+make: GNU Make 4.3
+devkit_MPC5744P library: 4306c1dcb421 (before patches)
+e200_ewl2: 8fb70e2e6234
