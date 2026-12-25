@@ -314,6 +314,29 @@ term(s, 'Can1Logic/2');
 % Reference: Req: SRS018, plans/20261225_094930_sil-test-failure-fixes.md
 meas(s, 'Can1Logic', 3, 'can1_tx_count');
 term(s, 'Can1Logic/3');
+% One-shot CAN1 frame 0x302: each change of cal_can1_tx_request to a nonzero value sends one frame
+% and counts it, so XCP can request a frame without disturbing the periodic 0x300 (SIL-12).
+% Reference: Req: IRS005
+mlFcn(s, 'Can1OneShot', ['function [send, tx, n] = f()\npersistent last c\nif isempty(last)\n' ...
+    '    last = uint8(0);\n    c = uint32(0);\nend\nsend = (cal_can1_tx_request ~= last) && (cal_can1_tx_request ~= uint8(0));\n' ...
+    'last = cal_can1_tx_request;\nif send\n    c = c + uint32(1);\nend\n' ...
+    'tx = zeros(8, 1, ''uint8'');\ntx(1) = cal_can1_tx_request;\ntx(5) = uint8(bitshift(c, -24));\n' ...
+    'tx(6) = uint8(bitand(bitshift(c, -16), uint32(255)));\ntx(7) = uint8(bitand(bitshift(c, -8), uint32(255)));\n' ...
+    'tx(8) = uint8(bitand(c, uint32(255)));\nn = c;'], {'cal_can1_tx_request'}, ...
+    {'send', 'boolean'; 'tx', 'uint8'; 'n', 'uint32'});
+e = [s '/Can1OneShotTx'];
+add_block('simulink/Ports & Subsystems/Enabled Subsystem', e);
+delete_line(e, 'In1/1', 'Out1/1');
+delete_block([e '/Out1']);
+add_block([L 'FlexCAN Transmit'], [e '/Tx'], 'module', 'FlexCAN_1', 'id', '770', ...
+    'extended', 'Standard (11-bit)', 'dlc', '8 bytes', 'sample_time', '-1');
+add_line(e, 'In1/1', 'Tx/1');
+nameLine(e, 'In1', 1, 'Can1OneShot');
+term(e, 'Tx/1');
+add_line(s, 'Can1OneShot/1', 'Can1OneShotTx/Enable');
+add_line(s, 'Can1OneShot/2', 'Can1OneShotTx/1');
+meas(s, 'Can1OneShot', 3, 'can1_tx_oneshot_count');
+term(s, 'Can1OneShot/3');
 % UART loopback pattern on J3-14/J3-16: 8 bytes out, received bytes counted (IRS006).
 mlFcn(s, 'UartLogic', ['function [tx, len, count] = f(rxCount)\npersistent seq n\nif isempty(seq)\n' ...
     '    seq = uint8(0);\n    n = uint32(0);\nend\ntx = zeros(8, 1, ''uint8'');\nfor k = 1:8\n' ...
