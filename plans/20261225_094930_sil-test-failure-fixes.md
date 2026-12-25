@@ -20,3 +20,16 @@ against `AgenticMBD.elf`, design in `docs/design/`.
 - [x] Rebuild the model and commit the generated artifacts
 - [x] Re-run the SIL suite against the new ELF
 - [x] Write `BLOCKERS.md` for third-party tool changes the tests still need
+
+## Signal names (follow-up prompt: "Fix signal names")
+
+`tests/data/signals.toml` named 56 objects the A2L does not have. Existing objects are mapped by
+name or array element. Observables the design needs and the model lacked are added under the
+design's names. `cal_trace_mode` stays a build constant (SSS013), and `rt_pit_count` and the
+overflow counters have no library source, so those stay unmapped.
+
+- [ ] Add SIL observables and stimulus calibrations to `agenticMbdData.m`
+- [ ] Wire them in `buildAgenticMbd.m` and `amFastModel.m`
+- [ ] Rebuild the model and commit the generated artifacts
+- [ ] Map `signals.toml` and add element addressing in the test harness
+- [ ] Re-run the suite
