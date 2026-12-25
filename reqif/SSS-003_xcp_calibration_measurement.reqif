@@ -1,0 +1,1350 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd"><THE-HEADER>
+    <REQ-IF-HEADER IDENTIFIER="REQ-IF-HEADER-0831b4d7-4204-43c1-a0f9-7cd62b83ac5d">
+      <CREATION-TIME>2026-12-24T23:39:26.213157-05:00</CREATION-TIME>
+      <REQ-IF-TOOL-ID>strictdoc</REQ-IF-TOOL-ID>
+      <REQ-IF-VERSION>1.0</REQ-IF-VERSION>
+      <SOURCE-TOOL-ID>strictdoc</SOURCE-TOOL-ID>
+      <TITLE>Documentation export by StrictDoc</TITLE>
+    </REQ-IF-HEADER>
+  </THE-HEADER>
+  <CORE-CONTENT><REQ-IF-CONTENT><DATATYPES>
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_SINGLE_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:26Z" MAX-LENGTH="10000" />
+        <DATATYPE-DEFINITION-STRING IDENTIFIER="SDOC_DATATYPE_MULTI_LINE_STRING" LAST-CHANGE="2026-12-25T04:39:26Z" MAX-LENGTH="10000" />
+      </DATATYPES>
+      <SPEC-TYPES><SPECIFICATION-TYPE IDENTIFIER="SDOC_SPECIFICATION_TYPE_SINGLETON" LAST-CHANGE="2026-12-24T23:39:26.213157-05:00" LONG-NAME="SDOC_SPECIFICATION_TYPE_SINGLETON" />
+        <SPEC-OBJECT-TYPE IDENTIFIER="SECTION_c53de986ea66480c9d952fef08edadfb" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="SECTION">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_c53de986ea66480c9d952fef08edadfb_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_c53de986ea66480c9d952fef08edadfb_LEVEL" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_c53de986ea66480c9d952fef08edadfb_PREFIX" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="PREFIX">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="SECTION_c53de986ea66480c9d952fef08edadfb_ReqIF.ChapterName" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ChapterName">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="TEXT_62aa5a24c2db4f93b47e6dc0cfd67607" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="TEXT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_62aa5a24c2db4f93b47e6dc0cfd67607_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="TEXT_62aa5a24c2db4f93b47e6dc0cfd67607_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-OBJECT-TYPE IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="REQUIREMENT">
+          <SPEC-ATTRIBUTES>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.ForeignID">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_LEVEL" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="LEVEL">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="STATUS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="TAGS">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.Name">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_SINGLE_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="ReqIF.Text">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_RATIONALE" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="RATIONALE">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+            <ATTRIBUTE-DEFINITION-STRING IDENTIFIER="REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_NOTES" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="NOTES">
+              <TYPE>
+                <DATATYPE-DEFINITION-STRING-REF>SDOC_DATATYPE_MULTI_LINE_STRING</DATATYPE-DEFINITION-STRING-REF>
+              </TYPE>
+            </ATTRIBUTE-DEFINITION-STRING>
+          </SPEC-ATTRIBUTES>
+        </SPEC-OBJECT-TYPE>
+        <SPEC-RELATION-TYPE IDENTIFIER="Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="Parent" />
+        </SPEC-TYPES><SPEC-OBJECTS><SPEC-OBJECT IDENTIFIER="TEXT-7d5e35a1-2847-4108-a714-8336f4eece51" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Source: plans/00_DEVKIT-MPC5744P-Dual-Path-v1.2.md, Annex A. Normative requirements from MPC57xx-XCP-Specification.md revision 1.0 apply independently to both builds; that document is not yet in this repository (see XCP-000).\n\nThe model author selects a calibration by defining a Simulink.Parameter object and selects a measurement by defining a Simulink.Signal object, each fully defined in the model's &lt;model&gt;_init.m file (XCP-013). A referenced Simulink.Parameter, including subclasses, maps to an A2L CHARACTERISTIC with read and write access. A signal resolved to a Simulink.Signal object, including subclasses, maps to an A2L MEASUREMENT readable by polling or DAQ. Numeric literals, ordinary workspace variables and signals not resolved to a Simulink.Signal object produce no A2L entry and no XCP access.\n\nRequirements tagged ``derived`` were added during formalization.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>TEXT_62aa5a24c2db4f93b47e6dc0cfd67607_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>TEXT_62aa5a24c2db4f93b47e6dc0cfd67607</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-403dfab2-7179-4a22-b0e9-eab451dd14b5" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Scope">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_c53de986ea66480c9d952fef08edadfb_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_c53de986ea66480c9d952fef08edadfb</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-ed2a03a3-7845-40f1-97f9-2c31aaac6c27" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-000">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP protocol baseline">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The XCP server shall implement the ASAM MCD-1 XCP protocol version and transport layers (at least XCP on CAN and XCP on SxI over UART) stated in MPC57xx-XCP-Specification.md revision 1.0. That specification shall be added to the repository and transcribed into StrictDoc before implementation of the XCP server begins.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Annex A cites an external specification that is not in the repository; protocol version, transports, seed and key, and DAQ resource limits are otherwise unspecified.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-db73bc38-2ec5-4a25-b665-657583767718" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Model discovery">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_c53de986ea66480c9d952fef08edadfb_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_c53de986ea66480c9d952fef08edadfb</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-16433bab-5e50-4c85-a0e8-975c32621b57" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-001">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Parameter reference resolution">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The build shall resolve every parameter reference in the active compiled model hierarchy, including referenced models, linked blocks and active variants. It shall respect model workspace, base workspace, mask and linked data dictionary scoping. Unused definitions and inactive variants are outside the build scope.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-7a118dc7-88b7-4f4d-93cd-1ce26588f1d9" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-002">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Measurement selection by Simulink.Signal">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The build shall select as a measurement every signal whose name resolves to a Simulink.Signal object, or a subclass, defined per XCP-013, and shall identify it by its compiled source port and model instance. A signal not resolved to a Simulink.Signal object shall not be a measurement, whether or not Test point is checked. Logging and connection to an Outport shall be optional. Branches from one source shall represent one measurement. Distinct instances with independent storage shall remain distinguishable.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-589cee26-05ef-43b7-afaa-9703eec17b14" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-003">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="No XCP-specific model artifacts">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Apart from the one XCP server block per transport of XCP-012 and the Simulink.Signal and Simulink.Parameter definitions of XCP-013, the target shall require no XCP-specific blocks, naming prefixes, per-object registration or hand-edited A2L files. Selection shall apply equally to built-in blocks, MATLAB System blocks and S-Functions.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-124110ce-98d2-4a08-be53-916827b73f6f" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-004">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Stable unique identifiers">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The build shall generate stable, unique identifiers from scoped parameter names and signal labels. For unnamed or colliding signals it shall use model instance, source block identity and output port. It shall record the original model paths. Multiple uses of the same shared calibration shall resolve to one writable value.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-3a723886-b31b-4dab-948a-82620dbc4291" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-004-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Identifier derivation independent of path">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The identifier derivation rule shall use only model-level information and the stable block ID of DP-002-1, never a library path, so that Path A and Path B builds of the same model yield identical A2L identifiers.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-dac3dfb1-ec47-4b62-8790-e787ecb3c3c2" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-004-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="A2L identifier length and character set">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Generated identifiers shall satisfy the ASAP2 identifier character set and length limits. Where truncation is required, a deterministic hash suffix shall preserve uniqueness, and the full model path shall be kept in the manifest.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-5e9cf6c8-f0d6-49ef-b09f-6e853edc7306" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-013">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Full data object definitions in _init.m">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Every measurement shall be a Simulink.Signal object and every calibration a Simulink.Parameter object, or a subclass of either, created in the model's &lt;model&gt;_init.m file. Each definition shall set explicitly DataType, Dimensions, Complexity, Min, Max, DocUnits, Description and CoderInfo.StorageClass, plus InitialValue for a Simulink.Signal and Value for a Simulink.Parameter. The storage class shall give addressable global storage (XCP-005, XCP-006). The build shall fail, naming the object and the missing or inherited property, when a selected object is not defined in &lt;model&gt;_init.m, leaves any listed property unset or inherited, or has a Value or InitialValue outside its Min and Max.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="One script holds the complete, reviewable definition of every XCP-visible object, so the A2L types, limits and units of XCP-010 come from explicit declarations rather than compile-time inference.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-c71fb1fc-386a-4df8-98fa-7e6cc7ead5dc" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Generated code and execution">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_c53de986ea66480c9d952fef08edadfb_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_c53de986ea66480c9d952fef08edadfb</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-15abbfb6-92f9-4edb-a65e-fe1664d3cca1" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-005">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Writable calibration storage">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each calibration shall have addressable writable storage initialized from its model value at cold start. The generated code shall observe accepted updates by the next applicable execution after commit. Inlining, constant folding and cached derived values shall preserve this behavior. Writes shall be volatile across power cycles unless a separate persistence feature is enabled.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-f9283daa-3ee9-42cd-9bf5-0f8dd7da44d2" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-006">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Addressable test point storage and coherent DAQ">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The target shall preserve addressable storage for every test point through optimization and linking. Its value shall represent the last completed execution of its producer. DAQ shall capture coherent values after the producer updates them, using the corresponding task or event. A disabled producer shall retain its last value without generating a false update.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-e5849bfd-0cdc-4e58-9472-b742894ade6e" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-007">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Target-side access enforcement">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The XCP server shall enforce access rights on the target. It shall reject writes to measurements, out-of-bounds transfers and writes outside designated calibration storage. It shall validate declared limits and type constraints before committing writes. Multiword and aggregate updates shall be staged or synchronized so a task cannot consume a partial value.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-b8df0b77-4fdf-4cdb-a92b-efeba1a7189c" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-007-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP server resource budget">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The XCP server shall have build-time bounds on DAQ lists, ODT entries, command buffer size and CPU time per event, and shall reject a configuration that exceeds them during the build. Its worst-case execution time per event shall be included in the DP-014 timing evidence.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-effd6763-27ee-47f8-8c3a-ffb1b92c47ff" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-008">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Untunable objects fail the build">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="If an object controls a compile-time property such as array size, or its declared storage prevents runtime tuning, the build shall fail with the object name, consuming block and reason. The target shall never silently omit a required object or publish a writable copy that the application ignores.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-d50e1fe7-df58-433f-9fd8-5611c5fec024" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Build outputs and verification">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_c53de986ea66480c9d952fef08edadfb_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_c53de986ea66480c9d952fef08edadfb</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-0d5d4124-b089-4f6c-b5a4-f8f6083515cc" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-009">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="ELF, A2L and manifest per build">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Each successful build shall deliver a matching firmware ELF, A2L file and machine-readable XCP manifest. The manifest shall map every selected model object to its A2L identifier, access rights, final address, byte length, type, shape and applicable acquisition event, and shall identify the firmware build and transport settings.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-10d7947a-8440-4467-95fd-56a2842f0d76" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-010">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="A2L resolved against final ELF">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The A2L generator shall resolve addresses against the final linked ELF and preserve target byte order, signedness, dimensions, layout, units, scaling, enumeration labels and declared limits where applicable. Structured values may use multiple entries if the manifest maps every leaf to its parent. The generator shall reject unsupported representations.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-037c5d0f-f8c0-4730-abac-28a9508d3c03" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-010-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Firmware identity in A2L and target">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The A2L shall carry an EPK or equivalent build identifier that is also stored at a fixed address in the ELF and readable over XCP, so that a client can detect an A2L that does not match the running firmware.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-afb27830-3ed8-492f-b1d4-d079279b8720" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-011">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Inventory consistency check">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Before releasing artifacts, the build shall compare the discovered model inventory with the manifest, A2L and linked storage. Missing entries, unresolved addresses, ambiguous identifiers, conflicting access rights and stale build identifiers shall fail the build. Diagnostics shall identify the affected model element and corrective action.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-c41a6131-4652-427e-a61e-b96ec83e58e5" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-014">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Transport settings in the A2L read from the ELF">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The A2L of XCP-009 shall carry, inside the module IF_DATA XCP, one transport layer block per XCP server block in the model: XCP_ON_CAN for an XCP server on CAN and XCP_ON_SCI for an XCP server on UART, plus one PROTOCOL_LAYER. The values shall be read from the linked ELF, not from the model, so that the A2L describes the transport the flashed firmware actually uses.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="In a multi-ECU setup each ECU's A2L must identify its own CAN identifiers so that a master can connect to several ECUs on one bus without hand-entered settings. Reading them from the ELF keeps the A2L and the firmware in step, as XCP-010 does for addresses.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_RATIONALE</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-059492d3-2451-4c65-9e18-96df17d9b5cc" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-014-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Transport configuration record in flash">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The generated firmware shall hold the settings of every XCP server block in one constant array object, dk_xcp_transport_cfg, placed in read-only memory and kept by the linker. Each entry shall carry a magic value, a layout version, the transport kind, the peripheral instance, the bit or baud rate, MAX_CTO, MAX_DTO and the protocol timeouts, and for CAN the CRO and DTO identifiers and the extended-identifier flag. The XCP server shall be initialised from this object, so that the values in the ELF are the values in use.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-413f71c5-56d4-4334-965a-e90a1b7a6993" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-014-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="A2L transport block contents">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP_ON_CAN shall give CAN_ID_MASTER as the CRO identifier and CAN_ID_SLAVE as the DTO identifier, each with bit 31 set when the identifier is extended (29-bit), and BAUDRATE as the FlexCAN bit rate. XCP_ON_SCI shall give the LINFlexD baud rate and framing. PROTOCOL_LAYER shall give the timeouts, MAX_CTO and MAX_DTO from the record, byte order MSB_FIRST.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-9c4ef444-76c9-493d-b134-9e9caad46e97" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-014-3">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Missing and malformed transport records">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="When the ELF has no dk_xcp_transport_cfg object, the A2L generator shall emit no transport layer block and shall not fail. When the object is present but an entry has a wrong magic value, an unknown layout version or transport kind, equal CRO and DTO identifiers, or an identifier out of range for its format, the A2L generator shall fail the build with a diagnostic naming the entry and the field.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="SECTION-e5141db7-afe8-44a3-bf3a-366174d82846" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Server configuration blocks">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>SECTION_c53de986ea66480c9d952fef08edadfb_ReqIF.ChapterName</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>SECTION_c53de986ea66480c9d952fef08edadfb</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-012">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP server blocks enable and configure the server">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Both block libraries shall provide an XCP Server on CAN block (DK-0027) and an XCP Server on UART block (DK-0028), with no ports. A model shall build an XCP server for a transport if and only if it contains that transport's block. The block parameters shall set the peripheral instance and bit rate, the CAN CRO and DTO identifiers with their ID format, the maximum DAQ lists, ODT entries and CTO/DTO sizes, the event channel names for the model rates, and the station identifier written to the A2L and the target.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-b1a755d6-f6f3-45b0-abe4-b2653cd66389" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-012-1">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="One server block per transport">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="A model with more than one XCP server block for the same transport shall fail model update and build, with a diagnostic naming every such block.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-55ad7d1f-c98a-4e2f-ab41-f319fce11dd0" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-012-2">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Peripheral clash and budget overflow fail the build">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="The build shall fail when an XCP server block uses a LINFlexD instance that another block in the model also uses, when an XCP server on CAN shares a FlexCAN instance with another block configured for a different bit rate, or when its parameters exceed the XCP-007-1 bounds. An XCP server on CAN may share a FlexCAN instance with CAN Transmit and CAN Receive blocks at the same bit rate; its CRO and DTO identifiers shall not equal another block's CAN identifier on that instance. The diagnostic shall name the blocks and the parameter involved.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-cd58a351-c130-492b-8bb9-786c5b74abbc" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-012-3">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Base-rate scheduling">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="On the target the XCP server shall process commands once per base-rate step and fire one DAQ event per model rate in that rate's step.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        <SPEC-OBJECT IDENTIFIER="REQUIREMENT-4bad3750-eef9-41d0-9a26-0864adfe9612" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <VALUES>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="XCP-012-4">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.ForeignID</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Draft">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_STATUS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="derived">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_TAGS</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="Host simulation server">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Name</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+            <ATTRIBUTE-VALUE-STRING THE-VALUE="In host simulation and SIL the XCP server block shall run the same XCP server over SocketCAN for CAN and over a POSIX pseudo-terminal or TCP socket for UART, so that an XCP tool on the host can connect.">
+              <DEFINITION>
+                <ATTRIBUTE-DEFINITION-STRING-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b_ReqIF.Text</ATTRIBUTE-DEFINITION-STRING-REF>
+              </DEFINITION>
+            </ATTRIBUTE-VALUE-STRING>
+          </VALUES>
+          <TYPE>
+            <SPEC-OBJECT-TYPE-REF>REQUIREMENT_bf1145a4f0bb47d09b3fa6a73d8b7f5b</SPEC-OBJECT-TYPE-REF>
+          </TYPE>
+        </SPEC-OBJECT>
+        </SPEC-OBJECTS><SPEC-RELATIONS><SPEC-RELATION IDENTIFIER="SPEC-RELATION-07632e9d-445c-41e3-a281-cab7411492aa" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-3a723886-b31b-4dab-948a-82620dbc4291</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-124110ce-98d2-4a08-be53-916827b73f6f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-e7a05487-926d-44ac-bd1f-2161f2311615" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-dac3dfb1-ec47-4b62-8790-e787ecb3c3c2</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-124110ce-98d2-4a08-be53-916827b73f6f</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-ac8f7b10-5a9f-432c-9387-0fa957f070b7" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-5e9cf6c8-f0d6-49ef-b09f-6e853edc7306</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-10d7947a-8440-4467-95fd-56a2842f0d76</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-627d1fc3-3f3b-4908-bc9d-7f03c27c174a" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-b8df0b77-4fdf-4cdb-a92b-efeba1a7189c</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-f9283daa-3ee9-42cd-9bf5-0f8dd7da44d2</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-b8e89f4e-eaa0-4881-bff0-60987aad3e80" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-037c5d0f-f8c0-4730-abac-28a9508d3c03</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-10d7947a-8440-4467-95fd-56a2842f0d76</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-63059ea5-efad-4e1f-9856-018d650c4c37" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-037c5d0f-f8c0-4730-abac-28a9508d3c03</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-afb27830-3ed8-492f-b1d4-d079279b8720</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-32bf9c23-c414-4534-907b-13d2de669a4e" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-c41a6131-4652-427e-a61e-b96ec83e58e5</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-10d7947a-8440-4467-95fd-56a2842f0d76</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-7816a07a-e593-4e6e-8335-c66ab9297930" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-c41a6131-4652-427e-a61e-b96ec83e58e5</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-f1084cfd-0603-4348-9abd-89291728cd13" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-059492d3-2451-4c65-9e18-96df17d9b5cc</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c41a6131-4652-427e-a61e-b96ec83e58e5</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-382be6b7-f03f-4426-a942-b0826363fae5" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-413f71c5-56d4-4334-965a-e90a1b7a6993</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c41a6131-4652-427e-a61e-b96ec83e58e5</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-348e56bc-a88a-4282-86ef-ce9baedde397" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-9c4ef444-76c9-493d-b134-9e9caad46e97</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-c41a6131-4652-427e-a61e-b96ec83e58e5</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-b076af47-126d-4834-aea3-25d09fe1cc58" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-ed2a03a3-7845-40f1-97f9-2c31aaac6c27</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-09785d30-b5b3-442c-812f-1d3db2a748c8" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-b8df0b77-4fdf-4cdb-a92b-efeba1a7189c</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-c99f0a59-3c23-46d9-b220-c0493a1a398d" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-037c5d0f-f8c0-4730-abac-28a9508d3c03</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-60ccb967-d6d0-43fc-af3e-baef343ee5cb" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-b1a755d6-f6f3-45b0-abe4-b2653cd66389</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-f9956a98-514c-4d52-81f6-446f4e75f434" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-55ad7d1f-c98a-4e2f-ab41-f319fce11dd0</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-32a4c49a-6960-4cc0-93d1-bab9fbd2c85f" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-55ad7d1f-c98a-4e2f-ab41-f319fce11dd0</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-b8df0b77-4fdf-4cdb-a92b-efeba1a7189c</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-3eedc80b-5944-4287-bf07-562fe6ada859" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-cd58a351-c130-492b-8bb9-786c5b74abbc</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-33052521-5b71-492e-bc3a-f05fb7917373" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-cd58a351-c130-492b-8bb9-786c5b74abbc</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-f9283daa-3ee9-42cd-9bf5-0f8dd7da44d2</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        <SPEC-RELATION IDENTIFIER="SPEC-RELATION-459e65bd-db26-4e18-bbc2-c21334f40f18" LAST-CHANGE="2026-12-25T04:39:26Z">
+          <TYPE>
+            <SPEC-RELATION-TYPE-REF>Parent-cdacc1c3-1e83-4437-a0fa-16c8d6f88a05</SPEC-RELATION-TYPE-REF>
+          </TYPE>
+          <SOURCE>
+            <SPEC-OBJECT-REF>REQUIREMENT-4bad3750-eef9-41d0-9a26-0864adfe9612</SPEC-OBJECT-REF>
+          </SOURCE>
+          <TARGET>
+            <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+          </TARGET>
+        </SPEC-RELATION>
+        </SPEC-RELATIONS><SPECIFICATIONS><SPECIFICATION IDENTIFIER="SPECIFICATION-b8287737-0e4a-43cd-891b-f69a87e41e5a" LAST-CHANGE="2026-12-25T04:39:26Z" LONG-NAME="SSS-003 Automatic XCP Calibration and Measurement (Annex A)">
+          <TYPE>
+            <SPECIFICATION-TYPE-REF>SDOC_SPECIFICATION_TYPE_SINGLETON</SPECIFICATION-TYPE-REF>
+          </TYPE>
+          <CHILDREN>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-63592d33-3b5b-4176-bb28-8dfa61a194a7" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>TEXT-7d5e35a1-2847-4108-a714-8336f4eece51</SPEC-OBJECT-REF>
+              </OBJECT>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-e9d346a5-1ed8-40b5-a5c1-a41651598f5a" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-403dfab2-7179-4a22-b0e9-eab451dd14b5</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-a15c3809-f355-4981-9c8b-5bae43ab72e3" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-ed2a03a3-7845-40f1-97f9-2c31aaac6c27</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-c84f9733-fbf3-47e7-8f88-68e36a47bf93" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-db73bc38-2ec5-4a25-b665-657583767718</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-0c3baa2a-e1d7-47aa-8fb7-6b112942a575" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-16433bab-5e50-4c85-a0e8-975c32621b57</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-815a97ef-5904-4722-bf73-02bac567e7d8" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-7a118dc7-88b7-4f4d-93cd-1ce26588f1d9</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-b236b31d-94a4-4230-be3f-06893b978d8c" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-589cee26-05ef-43b7-afaa-9703eec17b14</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-12d7f799-3b0f-457f-83a6-9f99f8093e05" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-124110ce-98d2-4a08-be53-916827b73f6f</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-cab21d96-3929-491a-9961-6da1ad126076" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-3a723886-b31b-4dab-948a-82620dbc4291</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-59f9a1d0-0a3f-40b8-a342-beeecb737588" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-dac3dfb1-ec47-4b62-8790-e787ecb3c3c2</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-982268be-4cd9-4ce7-9939-8a5201301eda" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-5e9cf6c8-f0d6-49ef-b09f-6e853edc7306</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-d9f95bb8-be45-4a1f-b043-7c13a6405cfa" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-c71fb1fc-386a-4df8-98fa-7e6cc7ead5dc</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-87edddbc-5020-46b1-8bbe-3d23e9fe190b" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-15abbfb6-92f9-4edb-a65e-fe1664d3cca1</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-2ff315ae-6505-43cb-93d9-c64b95db5d56" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-f9283daa-3ee9-42cd-9bf5-0f8dd7da44d2</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-d2b27528-40d2-4f10-a5ce-1dfa3a291ad3" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-e5849bfd-0cdc-4e58-9472-b742894ade6e</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-de8c1c32-87a3-445a-811e-6b0a8140de53" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-b8df0b77-4fdf-4cdb-a92b-efeba1a7189c</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-96f2bebd-e880-4c0b-88d0-c8af7f86e1b5" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-effd6763-27ee-47f8-8c3a-ffb1b92c47ff</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-80720759-8062-41d5-be8b-1be9bcd92e47" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-d50e1fe7-df58-433f-9fd8-5611c5fec024</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-56980a21-f227-4477-9da1-1a15f5a48eac" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-0d5d4124-b089-4f6c-b5a4-f8f6083515cc</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-fd92811b-670e-4a36-a0f6-5dee08f68034" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-10d7947a-8440-4467-95fd-56a2842f0d76</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-2fd192e8-30ac-4598-be9a-2e2b8310016d" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-037c5d0f-f8c0-4730-abac-28a9508d3c03</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-d0bd9b19-56ae-474e-a3e4-308daa520abb" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-afb27830-3ed8-492f-b1d4-d079279b8720</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-f339e33a-7e7d-43ed-b982-86c3ff66a0c4" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-c41a6131-4652-427e-a61e-b96ec83e58e5</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-e1c4f21f-7e1e-476d-bb78-0ebcffd779a2" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-059492d3-2451-4c65-9e18-96df17d9b5cc</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-4aa2de14-a66f-4de2-a00c-bebeb5268011" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-413f71c5-56d4-4334-965a-e90a1b7a6993</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-fe6fc998-daab-4126-a1fd-625896aa5427" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-9c4ef444-76c9-493d-b134-9e9caad46e97</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+            <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-69ef6d6c-1177-4618-8d4e-ee78a7a2f259" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+              <OBJECT>
+                <SPEC-OBJECT-REF>SECTION-e5141db7-afe8-44a3-bf3a-366174d82846</SPEC-OBJECT-REF>
+              </OBJECT>
+              <CHILDREN>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-1fb138ea-f439-4bb3-bc36-52f4fead8248" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-9f70c8c4-f406-419f-a0d4-7b23ae0accc1</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-70679bbf-7b5f-426b-a16a-2f360bed8e5a" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-b1a755d6-f6f3-45b0-abe4-b2653cd66389</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-0415bfd3-7108-4135-8935-26a880ecf3ce" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-55ad7d1f-c98a-4e2f-ab41-f319fce11dd0</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-635171e3-d0ac-4c1a-84e5-578dd4a54f78" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-cd58a351-c130-492b-8bb9-786c5b74abbc</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+                <SPEC-HIERARCHY IDENTIFIER="SPEC-IDENTIFIER-6358b962-dcd3-4569-b4ac-860ce4dc1877" IS-EDITABLE="false" IS-TABLE-INTERNAL="false" LAST-CHANGE="2026-12-25T04:39:26Z">
+                  <OBJECT>
+                    <SPEC-OBJECT-REF>REQUIREMENT-4bad3750-eef9-41d0-9a26-0864adfe9612</SPEC-OBJECT-REF>
+                  </OBJECT>
+                </SPEC-HIERARCHY>
+              </CHILDREN>
+            </SPEC-HIERARCHY>
+          </CHILDREN>
+        </SPECIFICATION>
+        </SPECIFICATIONS></REQ-IF-CONTENT></CORE-CONTENT></REQ-IF>
