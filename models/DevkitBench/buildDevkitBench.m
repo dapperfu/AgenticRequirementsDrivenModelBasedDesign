@@ -533,7 +533,6 @@ for k = 1:9
 end
 testPoint(s, 'Timing', 1, 'slow_ticks');
 testPoint(s, 'Timing', 2, 'slow_max_ticks');
-term(s, 'Timing/3', 2, 2);
 testPoint(s, 'Timing', 4, 'task_response_us');
 testPoint(s, 'Timing', 5, 'task_max_us');
 testPoint(s, 'Timing', 6, 'task_deadline_miss');
