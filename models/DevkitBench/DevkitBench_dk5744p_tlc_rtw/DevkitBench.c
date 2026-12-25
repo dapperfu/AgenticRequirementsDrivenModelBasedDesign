@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 12:00:10 2026
+ * C source code generated on : Fri Dec 25 12:08:54 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -23,6 +23,7 @@
 #include <string.h>
 #include "rt_nonfinite.h"
 #include <math.h>
+#include "DevkitBench_private.h"
 
 /* Exported block signals */
 uint32_T XCP_MEAS(slow_overruns, "xcp");                /* '<S7>/SlowMiss' */
@@ -42,6 +43,7 @@ extern __typeof__(task_deadline_miss) XCP_MEAS(task_deadline_miss, "xcp");
 uint32_T task_deadline_miss[6];        /* '<S4>/Timing' */
 extern __typeof__(task_stack_high_water) XCP_MEAS(task_stack_high_water, "xcp");
 uint32_T task_stack_high_water[6];     /* '<S4>/Timing' */
+real32_T XCP_MEAS(slow_acc, "xcp");                     /* '<S7>/SlowAlg' */
 real32_T XCP_MEAS(algorithm_out, "xcp");                /* '<S5>/IirPid' */
 extern __typeof__(task_cpu_utilization) XCP_MEAS(task_cpu_utilization, "xcp");
 real32_T task_cpu_utilization[6];      /* '<S4>/Timing' */
@@ -499,10 +501,31 @@ static void FFTImplementationCallback_doHal(const real32_T x[128], int32_T
   y[96].im = ((temp_im * 2.0F + y_im_tmp) + (y_im_tmp + y_im_tmp_2)) * 0.5F;
 }
 
+real32_T rt_hypotf_snf(real32_T u0, real32_T u1)
+{
+  real32_T a;
+  real32_T b;
+  real32_T y;
+  a = fabsf(u0);
+  b = fabsf(u1);
+  if (a < b) {
+    a /= b;
+    y = sqrtf(a * a + 1.0F) * b;
+  } else if (a > b) {
+    b /= a;
+    y = sqrtf(b * b + 1.0F) * a;
+  } else if (rtIsNaNF(b)) {
+    y = (rtNaNF);
+  } else {
+    y = a * 1.4142135F;
+  }
+
+  return y;
+}
+
 /* Model step function for TID0 */
 void DevkitBench_step0(void)           /* Sample time: [0.001s, 0.0s] */
 {
-  creal32_T spec[128];
   int32_T k;
   real32_T deriv;
   real32_T k_0;
@@ -921,44 +944,17 @@ void DevkitBench_step0(void)           /* Sample time: [0.001s, 0.0s] */
   /* End of MATLAB Function: '<S5>/IirPid' */
   /* End of Outputs for SubSystem: '<Root>/Fast5ms' */
 
-  /* Outputs for Atomic SubSystem: '<Root>/Slow100ms' */
-  /* RateTransition generated from: '<S7>/SlowAlg' */
-  if (DevkitBench_M->Timing.RateInteraction.TID0_4 == 1) {
-    /* RateTransition generated from: '<S7>/SlowAlg' */
-    DevkitBench_B.TmpRTBAtSlowAlgInport2 =
-      DevkitBench_DW.TmpRTBAtSlowAlgInport2_Buffer0;
-  }
-
-  /* End of RateTransition generated from: '<S7>/SlowAlg' */
-
-  /* Outputs for Atomic SubSystem: '<Root>/Adc1ms' */
-  /* MATLAB Function: '<S7>/SlowAlg' incorporates:
+  /* RateTransition generated from: '<Root>/Slow100ms' incorporates:
    *  MATLAB Function: '<S1>/PackAdc'
    */
-  DevkitBench_DW.buf[(int32_T)DevkitBench_DW.idx - 1] = rtb_gainOut_o;
+  if (DevkitBench_M->Timing.RateInteraction.TID0_4 == 1) {
+    /* Outputs for Atomic SubSystem: '<Root>/Adc1ms' */
+    DevkitBench_DW.normPot_Buffer = rtb_gainOut_o;
 
-  /* End of Outputs for SubSystem: '<Root>/Adc1ms' */
-  rtb_pwmHz_i_idx_0 = DevkitBench_DW.idx + 1U;
-  if (DevkitBench_DW.idx + 1U < DevkitBench_DW.idx) {
-    rtb_pwmHz_i_idx_0 = MAX_uint32_T;
+    /* End of Outputs for SubSystem: '<Root>/Adc1ms' */
   }
 
-  DevkitBench_DW.idx = rtb_pwmHz_i_idx_0;
-  if (DevkitBench_DW.idx > 128U) {
-    DevkitBench_DW.idx = 1U;
-  }
-
-  rtb_workload_d = DevkitBench_B.TmpRTBAtSlowAlgInport2;
-  if (DevkitBench_B.TmpRTBAtSlowAlgInport2 > 256U) {
-    rtb_workload_d = 256U;
-  }
-
-  if (rtb_workload_d > 0U) {
-    FFTImplementationCallback_doHal(DevkitBench_DW.buf, 0, spec);
-  }
-
-  /* End of MATLAB Function: '<S7>/SlowAlg' */
-  /* End of Outputs for SubSystem: '<Root>/Slow100ms' */
+  /* End of RateTransition generated from: '<Root>/Slow100ms' */
 
   /* Logic: '<Root>/TraceAdcToggle' incorporates:
    *  UnitDelay: '<Root>/TraceAdcState'
@@ -1515,16 +1511,111 @@ void DevkitBench_step3(void)           /* Sample time: [0.02s, 0.0s] */
 /* Model step function for TID4 */
 void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
 {
+  creal32_T spec[128];
+  int32_T a_tmp;
   int32_T i;
-  uint32_T rtb_Workload_c;
+  int32_T i_0;
+  int32_T i_1;
+  int32_T j;
+  int32_T k;
+  int32_T tmp;
+  int32_T tmp_0;
+  real32_T a[64];
+  real32_T a_0[64];
+  real32_T acc;
+  real32_T df;
+  real32_T x;
+  uint32_T n;
   uint32_T us;
+  int8_T b_I[64];
+  static const int8_T b_b[64] = { 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0,
+    0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0,
+    0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 };
 
   /* Outputs for Atomic SubSystem: '<Root>/Slow100ms' */
-  /* DataStoreRead: '<S7>/Workload' */
-  rtb_Workload_c = workload;
+  /* MATLAB Function: '<S7>/SlowAlg' incorporates:
+   *  DataStoreRead: '<S7>/Workload'
+   *  RateTransition generated from: '<Root>/Slow100ms'
+   */
+  DevkitBench_DW.buf[(int32_T)DevkitBench_DW.idx - 1] =
+    DevkitBench_DW.normPot_Buffer;
+  n = DevkitBench_DW.idx + 1U;
+  if (DevkitBench_DW.idx + 1U < DevkitBench_DW.idx) {
+    n = MAX_uint32_T;
+  }
 
-  /* RateTransition generated from: '<S7>/SlowAlg' */
-  DevkitBench_DW.TmpRTBAtSlowAlgInport2_Buffer0 = rtb_Workload_c;
+  DevkitBench_DW.idx = n;
+  if (DevkitBench_DW.idx > 128U) {
+    DevkitBench_DW.idx = 1U;
+  }
+
+  n = workload;
+  if (workload > 256U) {
+    n = 256U;
+  }
+
+  acc = 0.0F;
+  if (n > 0U) {
+    FFTImplementationCallback_doHal(DevkitBench_DW.buf, 0, spec);
+    acc = rt_hypotf_snf(spec[0].re, spec[0].im);
+    memset(&b_I[0], 0, sizeof(int8_T) << 6U);
+    for (i = 0; i < 8; i++) {
+      b_I[i + (i << 3)] = 1;
+    }
+
+    for (j = 0; j < 64; j++) {
+      a[j] = b_I[j];
+    }
+
+    i = (int32_T)n;
+    for (k = 0; k < i; k++) {
+      for (j = 0; j < 8; j++) {
+        for (i_0 = 0; i_0 < 8; i_0++) {
+          a_0[i_0 + (j << 3)] = 0.0F;
+        }
+
+        for (i_0 = 0; i_0 < 8; i_0++) {
+          tmp_0 = j << 3;
+          tmp = b_b[tmp_0 + i_0];
+          for (i_1 = 0; i_1 < 8; i_1++) {
+            a_tmp = tmp_0 + i_1;
+            a_0[a_tmp] += a[(i_0 << 3) + i_1] * (real32_T)tmp;
+          }
+        }
+      }
+
+      memcpy(&a[0], &a_0[0], sizeof(real32_T) << 6U);
+    }
+
+    x = 1.0F;
+    i = (int32_T)n;
+    for (k = 0; k < i; k++) {
+      df = 2.0F * x;
+      if (fabsf(df) > 1.0E-6F) {
+        x -= (x * x - (DevkitBench_DW.normPot_Buffer + 0.1F)) / df;
+      }
+    }
+
+    i = (int32_T)n;
+    for (k = 0; k < i; k++) {
+      df = DevkitBench_DW.buf[0];
+      for (j = 0; j < 12000; j++) {
+        acc += ((real32_T)j + 1.0F) * 1.0E-7F;
+        df += 1.0E-12F;
+      }
+
+      DevkitBench_DW.buf[0] = df;
+    }
+
+    acc = (acc + a[0]) + x;
+  }
+
+  slow_acc = acc;
+  if (rtIsInfF(acc) || rtIsNaNF(acc)) {
+    slow_acc = 0.0F;
+  }
+
+  /* End of MATLAB Function: '<S7>/SlowAlg' */
 
   /* S-Function (sfun_dk5744p_stm_counter): '<S7>/Stm' */
   /* DK-0008 STM Free-running Counter */
@@ -1537,19 +1628,19 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
     DevkitBench_DW.last_not_empty = true;
   }
 
-  rtb_Workload_c = DevkitBench_B.Stm_o1 - DevkitBench_DW.last;
-  if (rtb_Workload_c > DevkitBench_B.Stm_o1) {
-    rtb_Workload_c = 0U;
+  n = DevkitBench_B.Stm_o1 - DevkitBench_DW.last;
+  if (n > DevkitBench_B.Stm_o1) {
+    n = 0U;
   }
 
   DevkitBench_DW.last = DevkitBench_B.Stm_o1;
-  if (rtb_Workload_c > 4400000U) {
-    us = DevkitBench_DW.nMiss + 1U;
+  if (n > 4400000U) {
+    n = DevkitBench_DW.nMiss + 1U;
     if (DevkitBench_DW.nMiss + 1U < DevkitBench_DW.nMiss) {
-      us = MAX_uint32_T;
+      n = MAX_uint32_T;
     }
 
-    DevkitBench_DW.nMiss = us;
+    DevkitBench_DW.nMiss = n;
   }
 
   slow_overruns = DevkitBench_DW.nMiss;
@@ -1583,9 +1674,9 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
 
   /* Outputs for Atomic SubSystem: '<Root>/Diag1000ms' */
   /* MATLAB Function: '<S4>/Timing' */
-  rtb_Workload_c = DevkitBench_B.Stm_o1 - DevkitBench_DW.last_l;
-  if (rtb_Workload_c > DevkitBench_B.Stm_o1) {
-    rtb_Workload_c = 0U;
+  n = DevkitBench_B.Stm_o1 - DevkitBench_DW.last_l;
+  if (n > DevkitBench_B.Stm_o1) {
+    n = 0U;
   }
 
   DevkitBench_DW.last_l = DevkitBench_B.Stm_o1;
@@ -1595,8 +1686,8 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
   }
 
   DevkitBench_DW.slowN = us;
-  if (rtb_Workload_c > DevkitBench_DW.slowMax) {
-    DevkitBench_DW.slowMax = rtb_Workload_c;
+  if (n > DevkitBench_DW.slowMax) {
+    DevkitBench_DW.slowMax = n;
   }
 
   slow_ticks = DevkitBench_DW.slowN;
@@ -1610,8 +1701,8 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
     task_stack_high_water[i] = 0U;
   }
 
-  us = rtb_Workload_c / 40U;
-  if (rtb_Workload_c - us * 40U >= 20U) {
+  us = n / 40U;
+  if (n - us * 40U >= 20U) {
     us++;
   }
 
@@ -1623,7 +1714,7 @@ void DevkitBench_step4(void)           /* Sample time: [0.1s, 0.0s] */
 
   task_max_us[5] = us;
   task_deadline_miss[5] = DevkitBench_DW.missN;
-  task_cpu_utilization[5] = 100.0F * (real32_T)rtb_Workload_c / 4.0E+7F;
+  task_cpu_utilization[5] = 100.0F * (real32_T)n / 4.0E+7F;
 
   /* End of MATLAB Function: '<S4>/Timing' */
   /* End of Outputs for SubSystem: '<Root>/Diag1000ms' */
@@ -1720,6 +1811,7 @@ void DevkitBench_initialize(void)
     }
   }
 
+  slow_acc = 0.0F;
   algorithm_out = 0.0F;
 
   {
@@ -1927,24 +2019,6 @@ void DevkitBench_initialize(void)
 
   /* End of Start for SubSystem: '<Root>/Fast5ms' */
 
-  /* Start for Atomic SubSystem: '<Root>/Slow100ms' */
-  /* Start for RateTransition generated from: '<S7>/SlowAlg' */
-  DevkitBench_B.TmpRTBAtSlowAlgInport2 =
-    DevkitBench_P.TmpRTBAtSlowAlgInport2_InitialC;
-
-  /* Start for S-Function (sfun_dk5744p_stm_counter): '<S7>/Stm' */
-
-  /* DK-0008 STM Free-running Counter: initialize before the first output (DP-010) */
-  (void)dk_blk_stm_counter_init();
-
-  /* Start for S-Function (sfun_dk5744p_can_transmit): '<S7>/HbTx' */
-
-  /* DK-0009 FlexCAN Transmit: initialize before the first output (DP-010) */
-  (void)dk_blk_can_transmit_init((uint8_t)0U, (uint32_t)256U, (uint8_t)0U,
-    (uint8_t)1U);
-
-  /* End of Start for SubSystem: '<Root>/Slow100ms' */
-
   /* Start for S-Function (sfun_dk5744p_digital_output): '<Root>/TraceAdc' */
 
   /* DK-0001 SIUL2 Digital Output: initialize before the first output (DP-010) */
@@ -2048,6 +2122,21 @@ void DevkitBench_initialize(void)
 
   /* DK-0011 LINFlexD UART Transmit: initialize before the first output (DP-010) */
   (void)dk_blk_uart_transmit_init((uint8_t)1U);
+
+  /* Start for Atomic SubSystem: '<Root>/Slow100ms' */
+
+  /* Start for S-Function (sfun_dk5744p_stm_counter): '<S7>/Stm' */
+
+  /* DK-0008 STM Free-running Counter: initialize before the first output (DP-010) */
+  (void)dk_blk_stm_counter_init();
+
+  /* Start for S-Function (sfun_dk5744p_can_transmit): '<S7>/HbTx' */
+
+  /* DK-0009 FlexCAN Transmit: initialize before the first output (DP-010) */
+  (void)dk_blk_can_transmit_init((uint8_t)0U, (uint32_t)256U, (uint8_t)0U,
+    (uint8_t)1U);
+
+  /* End of Start for SubSystem: '<Root>/Slow100ms' */
 
   /* Start for Atomic SubSystem: '<Root>/Diag1000ms' */
 
@@ -2194,10 +2283,6 @@ void DevkitBench_initialize(void)
   /* End of SystemInitialize for SubSystem: '<Root>/Fast5ms' */
 
   /* SystemInitialize for Atomic SubSystem: '<Root>/Slow100ms' */
-  /* InitializeConditions for RateTransition generated from: '<S7>/SlowAlg' */
-  DevkitBench_DW.TmpRTBAtSlowAlgInport2_Buffer0 =
-    DevkitBench_P.TmpRTBAtSlowAlgInport2_InitialC;
-
   /* SystemInitialize for MATLAB Function: '<S7>/SlowAlg' */
   memset(&DevkitBench_DW.buf[0], 0, sizeof(real32_T) << 7U);
   DevkitBench_DW.idx = 1U;

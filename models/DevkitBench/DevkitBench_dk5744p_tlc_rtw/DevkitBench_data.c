@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 12:00:10 2026
+ * C source code generated on : Fri Dec 25 12:08:54 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -35,11 +35,6 @@ P_DevkitBench_T DevkitBench_P = {
    * Referenced by: '<S6>/DutyHalf'
    */
   0.5F,
-
-  /* Computed Parameter: TmpRTBAtSlowAlgInport2_InitialC
-   * Referenced by:
-   */
-  0U,
 
   /* Computed Parameter: DSM_compare_hz_InitialValue
    * Referenced by: '<Root>/DSM_compare_hz'

@@ -98,6 +98,7 @@ LDFLAGS := \
 OBJS := \
   $(OUT)/DevkitBench.o \
   $(OUT)/DevkitBench_data.o \
+  $(OUT)/rtGetNaN.o \
   $(OUT)/rt_nonfinite.o \
   $(OUT)/rtmodel.o \
   $(OUT)/dk_blocks.o \
@@ -125,6 +126,7 @@ LIBS :=
 DEPS := \
   $(OUT)/DevkitBench.o \
   $(OUT)/DevkitBench_data.o \
+  $(OUT)/rtGetNaN.o \
   $(OUT)/rt_nonfinite.o \
   $(OUT)/rtmodel.o \
   $(OUT)/dk_blocks.o \
@@ -174,6 +176,9 @@ $(OUT)/DevkitBench.o: DevkitBench.c | $(OUT)
 	$(CC) $(CFLAGS) $(DEPFLAGS) -o $@ $<
 
 $(OUT)/DevkitBench_data.o: DevkitBench_data.c | $(OUT)
+	$(CC) $(CFLAGS) $(DEPFLAGS) -o $@ $<
+
+$(OUT)/rtGetNaN.o: rtGetNaN.c | $(OUT)
 	$(CC) $(CFLAGS) $(DEPFLAGS) -o $@ $<
 
 $(OUT)/rt_nonfinite.o: rt_nonfinite.c | $(OUT)

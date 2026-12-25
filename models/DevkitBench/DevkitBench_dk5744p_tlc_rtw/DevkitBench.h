@@ -8,7 +8,7 @@
  *
  * Model version              : 1.1
  * Simulink Coder version : 26.2 (R2026b) 22-May-2026
- * C source code generated on : Fri Dec 25 12:00:10 2026
+ * C source code generated on : Fri Dec 25 12:08:54 2026
  *
  * Target selection: devkit_MPC5744P_tlc.tlc
  * Note: GRT includes extra infrastructure and instrumentation for prototyping
@@ -30,6 +30,7 @@
 #endif                                 /* DevkitBench_COMMON_INCLUDES_ */
 
 #include "DevkitBench_types.h"
+#include "rtGetNaN.h"
 #include <string.h>
 
 /* Macros for accessing real-time model data structure */
@@ -57,7 +58,6 @@
 typedef struct {
   uint32_T Cap0_o1;                    /* '<S6>/Cap0' */
   uint32_T Cap1_o1;                    /* '<S6>/Cap1' */
-  uint32_T TmpRTBAtSlowAlgInport2;     /* '<S7>/Workload' */
   uint32_T Stm_o1;                     /* '<S7>/Stm' */
   uint32_T Pit_o1;                     /* '<S4>/Pit' */
   uint32_T ResetCause_o1;              /* '<S4>/ResetCause' */
@@ -156,6 +156,7 @@ typedef struct {
 
 /* Block states (default storage) for system '<Root>' */
 typedef struct {
+  real32_T normPot_Buffer;             /* synthesized block */
   real32_T buf[128];                   /* '<S7>/SlowAlg' */
   real32_T TmpRTBAtIirPidInport2_Buffer0;/* synthesized block */
   real32_T z1;                         /* '<S5>/IirPid' */
@@ -166,7 +167,6 @@ typedef struct {
   real32_T p;                          /* '<S3>/Kalman' */
   real32_T lastGain;                   /* '<S3>/Clamp' */
   real32_T lastGain_e;                 /* '<S2>/Clamp' */
-  uint32_T TmpRTBAtSlowAlgInport2_Buffer0;/* synthesized block */
   uint32_T last;                       /* '<S7>/SlowMiss' */
   uint32_T nMiss;                      /* '<S7>/SlowMiss' */
   uint32_T idx;                        /* '<S7>/SlowAlg' */
@@ -230,10 +230,6 @@ struct P_DevkitBench_T_ {
   real32_T DutyHalf_Value;             /* Expression: single(0.5)
                                         * Referenced by: '<S6>/DutyHalf'
                                         */
-  uint32_T TmpRTBAtSlowAlgInport2_InitialC;
-                          /* Computed Parameter: TmpRTBAtSlowAlgInport2_InitialC
-                           * Referenced by:
-                           */
   uint32_T DSM_compare_hz_InitialValue[2];
                               /* Computed Parameter: DSM_compare_hz_InitialValue
                                * Referenced by: '<Root>/DSM_compare_hz'
@@ -377,6 +373,7 @@ extern uint32_T task_response_us[6];   /* '<S4>/Timing' */
 extern uint32_T task_max_us[6];        /* '<S4>/Timing' */
 extern uint32_T task_deadline_miss[6]; /* '<S4>/Timing' */
 extern uint32_T task_stack_high_water[6];/* '<S4>/Timing' */
+extern real32_T slow_acc;              /* '<S7>/SlowAlg' */
 extern real32_T algorithm_out;         /* '<S5>/IirPid' */
 extern real32_T task_cpu_utilization[6];/* '<S4>/Timing' */
 extern int32_T task_jitter_us[6];      /* '<S4>/Timing' */

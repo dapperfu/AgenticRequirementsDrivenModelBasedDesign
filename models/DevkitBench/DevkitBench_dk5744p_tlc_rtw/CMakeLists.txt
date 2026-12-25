@@ -22,6 +22,7 @@ add_custom_target(dk_ewl DEPENDS
 add_executable(DevkitBench
   "${CMAKE_CURRENT_LIST_DIR}/DevkitBench.c"
   "${CMAKE_CURRENT_LIST_DIR}/DevkitBench_data.c"
+  "${CMAKE_CURRENT_LIST_DIR}/rtGetNaN.c"
   "${CMAKE_CURRENT_LIST_DIR}/rt_nonfinite.c"
   "${CMAKE_CURRENT_LIST_DIR}/rtmodel.c"
   "${CMAKE_CURRENT_LIST_DIR}/devkit/shared/blocks/c/dk_blocks.c"
