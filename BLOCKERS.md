@@ -31,7 +31,20 @@ symptom but did not find the root cause.
 - Change: mirror each transmitted frame onto the TXD pad as NRZ bits at the configured bit rate,
   or have the bridge report bus activity on that pad.
 
-### 1.4 SIL bridge limits already filed
+### 1.4 A lockstep session leaves the machine paused (Confirmed)
+- Evidence: after `qemu-eabivle-sil capture --lockstep` or `generate ... --lockstep` returns,
+  QMP `query-status` reports `paused`. QMP `cont` does not resume it, and a later non-lockstep
+  `capture` hangs because virtual time no longer advances. `info` still reports `mode free`.
+- Effect: firmware stops answering XCP and sending heartbeats after the first lockstep call. This
+  was the cause of the 32 mid-session XCP timeouts (`SHORT_UPLOAD`/`SET_MTA`) in SIL-28 and the
+  other XCP-after-capture cases.
+- Worked around for captures: the harness captures without `--lockstep` (tests commit
+  `97530e0`), which costs bit-exact repeatability. Not worked around for stimuli: `generate`
+  without `--lockstep` fails with `late` (tool change request 5), so stimulus-then-read cases
+  still stall.
+- Change: release lockstep and resume the vCPU when the lockstep session ends.
+
+### 1.5 SIL bridge limits already filed
 Items 1-8 of `RequirementsDrivenModelBasedDesign_tests/docs/sil-tool-change-requests.md`
 (hold levels, several sessions, timed drives, board wiring) still apply. They are not repeated here.
 
@@ -51,7 +64,9 @@ Items 1-8 of `RequirementsDrivenModelBasedDesign_tests/docs/sil-tool-change-requ
   reads only to MEASUREMENT/CHARACTERISTIC ranges) and use it in both macros. `dk_xcp_limits.c`
   already shows the pattern for value ranges.
 
-### 2.3 Command handling seen by SIL-14/17 (Observed)
+### 2.3 Command handling seen by SIL-14/17 (Observed, partly explained)
+The timeouts listed here were the paused machine of 1.4, not the XCP stack. The
+`ERR_CMD_UNKNOWN` and `ERR_OUT_OF_RANGE` answers below have not been re-checked since then.
 - `GET_STATUS` (0xFD) was answered with `ERR_CMD_UNKNOWN` in
   `test_sil14_connect_status_disconnect[xcp_tools]`, and `SHORT_UPLOAD` (0xF4) timed out in
   SIL-17, although `xcp_core.c` handles both. A `DOWNLOAD` boundary write got `ERR_OUT_OF_RANGE`
