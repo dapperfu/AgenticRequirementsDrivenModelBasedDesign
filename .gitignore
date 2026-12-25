@@ -1,0 +1,29 @@
+# Simulink cache and shared-utility leftovers
+*.slxc
+**/slprj/**
+!**/slprj/**/
+!**/slprj/grt/_sharedutils/*.h
+!**/slprj/grt/_sharedutils/*.c
+!**/slprj/grt/_sharedutils/rtwshared.mk
+
+# Compiled and MATLAB-only products. Keep .a2l and .dbc tracked.
+*.o
+*.obj
+*.a
+*.d
+*.map
+*.lst
+*.elf
+*.hex
+*.mex*
+*.mat
+*.tmw
+*.dmr
+**/build/
+**/html/
+**/tmwinternal/
+
+# Generated _rtw trees stay tracked. Each folder's own .gitignore
+# re-includes source and drops objects, build/, and MATLAB-only files.
+!**/*_rtw/
+!**/*_rtw/.gitignore
