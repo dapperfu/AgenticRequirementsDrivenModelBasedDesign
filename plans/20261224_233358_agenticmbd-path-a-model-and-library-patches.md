@@ -32,6 +32,11 @@ Mirror every `shared/` change into `devkit_MPC5744P_coder/shared`.
 - P5 FreeRTOS scheduler trace hooks to PF4..PF7 behind a define (SSS013).
 - P6 XCP DOWNLOAD range check table from Simulink.Parameter Min/Max (IRS007, SRS011).
 - P7 DBC: add XCP CRO/DTO and CAN Receive frames (IRS009).
+- P8 XCP event channels at 1, 10, 100 and 1000 ms (SRS012); the library raises one event only.
+
+Design notes: trace application mode uses Simulink Coder custom-code entry/exit hooks calling the
+library GPIO HAL (SDD003 "documented HAL hook"); RGB intensity is software PWM (SSS009) with the
+rgb_led blocks at 1 ms driven by a duty computed in the 10 ms control rate.
 
 Anything that cannot be fixed goes in `TOFIX_<tool>.md` at the repo root.
 
