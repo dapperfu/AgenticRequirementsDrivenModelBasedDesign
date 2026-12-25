@@ -131,4 +131,4 @@ MATLAB `.m` files: lowerCamelCase, one public function per file, MATLAB smart in
 - [x] Add `models/DevkitBench/devkitBenchInit.m` with IRS011/IRS012 XCP objects
 - [x] Generate `DevkitBench.slx` from Path A blocks, rates, pins, and application subsystems through MATLAB MCP
 - [x] `slbuild` DevkitBench and produce elf, hex, a2l, and dbc with matching base names
-- [ ] Commit `_rtw` non-compiled sources plus a2l and dbc; leave elf and hex untracked
+- [x] Commit `_rtw` non-compiled sources plus a2l and dbc; leave elf and hex untracked
