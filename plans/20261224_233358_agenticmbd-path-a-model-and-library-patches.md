@@ -51,4 +51,4 @@ Anything that cannot be fixed goes in `TOFIX_<tool>.md` at the repo root.
 - [x] `checkA2lAddresses.m` comparing A2L addresses with ELF symbols
 - [x] Export StrictDoc requirements to ReqIF in `reqif/` (strictdoc export --formats reqif-sdoc)
 - [x] Import ReqIF with Requirements Toolbox (slreq.import) and link every AgenticMBD subsystem/block to its requirement; save `.slreqx`/`.slmx`
-- [ ] TOFIX files for any remaining tool stoppers
+- [x] TOFIX files for any remaining tool stoppers
