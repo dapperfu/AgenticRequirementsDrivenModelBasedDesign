@@ -49,6 +49,10 @@ set_param(m, 'SolverType', 'Fixed-step', 'Solver', 'FixedStepDiscrete', 'FixedSt
 set_param(m, 'SystemTargetFile', 'devkit_MPC5744P_tlc.tlc');
 set_param(m, 'DkRuntime', 'FreeRTOS', 'DkMemory', 'Flash', 'DkGenerateDbc', 'on');
 set_param(m, 'DefaultParameterBehavior', 'Inlined');
+% The library gives each rate task 512 words (2048 bytes). The 100 ms FFT locals alone were
+% 2176 bytes and overflowed into the next TCB, so large locals go to static memory (SRS001).
+% Reference: Req: SRS001, plans/20261225_094930_sil-test-failure-fixes.md
+set_param(m, 'MaxStackSize', '1024', 'MaxStackVariableSize', '256');
 % Scheduler-mode trace builds the FreeRTOS switch hooks (library patch P5, SSS013).
 if evalin('base', 'AM_TRACE_MODE') == 2
     set_param(m, 'CustomDefine', 'DK_TRACE_SCHEDULER=1');

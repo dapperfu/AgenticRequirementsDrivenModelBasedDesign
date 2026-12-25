@@ -16,7 +16,7 @@ against `AgenticMBD.elf`, design in `docs/design/`.
 
 - [x] Save this plan to `plans/`
 - [x] Heartbeat counter wraps modulo 256 in `buildAgenticMbd.m` (SRS010)
-- [ ] Cap model stack use with `MaxStackSize` in `buildAgenticMbd.m` (SRS001, SSS008)
+- [x] Cap model stack use with `MaxStackSize` in `buildAgenticMbd.m` (SRS001, SSS008)
 - [ ] Rebuild the model and commit the generated artifacts
 - [ ] Re-run the SIL suite against the new ELF
 - [ ] Write `BLOCKERS.md` for third-party tool changes the tests still need
