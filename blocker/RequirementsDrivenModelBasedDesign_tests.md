@@ -12,3 +12,12 @@ The firmware matches the model and design in each case.
 | SIL-01 looks for `hal_*(` calls. The library HAL prefix is `dk_` | SIL-01 | `build/src/AgenticMBD.c` calls the `dk_*` HAL |
 | SIL-06 expects an out-of-range calibration write to be accepted and then ignored. `dk_xcp_limits` refuses it with `ERR_OUT_OF_RANGE`, which also keeps the old value | SIL-06 (4) | The test and the design disagree. Accept either behaviour, or ask for a decision in `reqs` |
 | The GUI evidence directory already exists from an earlier run | `test_gui_periscope_tab_screenshots` `FileExistsError` | `mkdir` needs `exist_ok=True`, or the report needs cleaning |
+
+## SIL-10, SIL-12, SIL-30, SIL-34 (debugged 2026-12-25 with lldb on live qemu-system-e200)
+
+| Symptom | Tests | Evidence |
+|---|---|---|
+| The harness bridges only `canbus0`, which is FlexCAN_0. The test sends 0x200-0x202, but IRS005 has FlexCAN_1 receive 0x301 | SIL-12 `can1_rx_count` stays 0 | With `-M devkit-mpc5744p,canbus1=canbus1` and three 0x301 frames sent, lldb reads `can1_rx_count = 3`. With only canbus0 bridged it reads 0. Fix: bridge canbus1 and send 0x301 |
+| `reset_cause` reports power-on reset on a cold boot: DES F_POR, packed into the high half as 0x00010000. The test expects 0 | SIL-34 "unexpected reset" | lldb at boot: `reset_cause = 0x00010000`; after QMP `system_reset`: `0x00000001` (FES). Check that the cause did not change after boot, or check the watchdog bit. SIL-31's `!= 0` check is always true for the same reason |
+| After QMP `system_reset` the firmware's XCP slave starts disconnected. The `sig` fixture does not send `CONNECT` again | SIL-30: `XcpTimeout` on `SHORT_UPLOAD` when run alone, a stale 5000 under `-n 10` | lldb: `pwm_hz[0]` set to 5000, then `system_reset`, then `pwm_hz = {1000, 2000, 3000, 4000}`. The firmware restores the defaults |
+| The test waits 1 s of wall-clock time for a 100 ms virtual-time timeout (5 jobs x 20 ms). Under `-n 10` virtual time can fall behind wall time | SIL-10[1] fails only in the parallel run | Run alone: 2 passed. `dk_etimer_capture_read_duty` sets `fresh` only on ICF1. Fix: wait in virtual time (`capture --duration`) instead of `time.sleep` |
