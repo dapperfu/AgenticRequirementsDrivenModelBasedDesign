@@ -294,7 +294,14 @@ add_block([L 'FlexCAN Receive'], [s '/Can1Rx'], 'module', 'FlexCAN_1', 'id', '76
 add_block([L 'FlexCAN Transmit'], [s '/Can1Tx'], 'module', 'FlexCAN_1', 'id', '768', ...
     'extended', 'Standard (11-bit)', 'dlc', '8 bytes', 'sample_time', '0.02');
 add_line(s, 'Can1Rx/3', 'Can1Logic/1');
-terms(s, {'Can1Rx/1', 'Can1Rx/2', 'Can1Rx/4'});
+terms(s, {'Can1Rx/1', 'Can1Rx/2'});
+% Receive overruns: Can1Rx status is DK_E_OVERFLOW (5) when a frame was lost in the mailbox (SIL-12).
+% Reference: Req: IRS011
+mlFcn(s, 'Can1Overflow', ['function n = f(status)\npersistent c\nif isempty(c)\n    c = uint32(0);\nend\n' ...
+    'if status == uint8(5)\n    c = c + uint32(1);\nend\nn = c;'], {}, {'n', 'uint32'});
+add_line(s, 'Can1Rx/4', 'Can1Overflow/1');
+meas(s, 'Can1Overflow', 1, 'can1_rx_overflow');
+term(s, 'Can1Overflow/1');
 % Data output names the DBC receive frame (IRS009).
 % Reference: Req: IRS009, plans/20261225_014957_library-tofix-closeout.md
 nameLine(s, 'Can1Rx', 1, 'Can1RxApp');
